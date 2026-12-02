@@ -411,6 +411,8 @@
                         </ul>
                     </li>
                             <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">Direct Bonded Copper (DBC)</a></li>
+                            <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">Active Metal Brazing (AMB)</a></li>
+                            <li><a class=\"dropdown-item\" href=\"./amb-ceramic-substrate.html\">Active Metal Brazing (AMB)</a></li>
                                                         <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">High-Temp Co-Fired (HTCC)</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Bare Ceramic Substrates</a></li>
@@ -594,6 +596,7 @@
                                             <th scope="col" data-i18n="table_header_dpc">DPC Technology</th>
                                             <th scope="col" data-i18n="table_header_thick_film">Thick Film</th>
                                             <th scope="col" data-i18n="table_header_dbc">DBC</th>
+                                            <th scope="col">AMB</th>
                                         </tr>
                                     </thead>
                                     <tbody>
@@ -601,52 +604,64 @@
                                             <th scope="row" data-i18n="table_row1_parameter">Line/Space Resolution</th>
                                             <td data-i18n="table_row1_dpc">20-50 μm (High Precision)</td>
                                             <td data-i18n="table_row1_thick_film">100-200 μm (Moderate)</td>
-                                            <td data-i18n="table_row1_dbc">150-300 μm (Limited)</td>
+                                            <td data-i18n="table_row1_dbc">&ge;350–600 &mu;m (Etched gap)</td>
+                                            <td>&ge;350–600 &mu;m (Etched gap)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row2_parameter">Copper Adhesion</th>
                                             <td data-i18n="table_row2_dpc">Excellent (> 0.5 kgf/mm²)</td>
                                             <td data-i18n="table_row2_thick_film">Good (Depends on paste)</td>
-                                            <td data-i18n="table_row2_dbc">Excellent (Metallurgical bond)</td>
+                                            <td data-i18n="table_row2_dbc">Excellent (&ge;4 N/mm eutectic bond)</td>
+                                            <td>Highest (&ge;9 N/mm active braze on Si₃N₄/AlN)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row3_parameter">Thermal Conductivity</th>
                                             <td data-i18n="table_row3_dpc">High (Pure copper: 398 W/m·K)</td>
                                             <td data-i18n="table_row3_thick_film">Medium (Paste-dependent)</td>
                                             <td data-i18n="table_row3_dbc">High (Pure copper layer)</td>
+                                            <td>High (Pure Cu up to 0.80 mm on Si₃N₄ / AlN)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row4_parameter">Design Flexibility</th>
                                             <td data-i18n="table_row4_dpc">Very High (Photolithography-based)</td>
                                             <td data-i18n="table_row4_thick_film">Moderate (Screen printing)</td>
                                             <td data-i18n="table_row4_dbc">Limited (Bonded foil patterns)</td>
+                                            <td>Heavy-Cu planar &amp; asymmetric foils (Si₃N₄/AlN)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row5_parameter">Multi-layer Capability</th>
                                             <td data-i18n="table_row5_dpc">Yes (Built-up layers)</td>
                                             <td data-i18n="table_row5_thick_film">Limited (Multiple prints)</td>
                                             <td data-i18n="table_row5_dbc">No (Single layer typically)</td>
+                                            <td>No (Single/double-sided heavy Cu)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row6_parameter">Via Formation</th>
                                             <td data-i18n="table_row6_dpc">Excellent (Plated through vias)</td>
                                             <td data-i18n="table_row6_thick_film">Limited (Printed vias)</td>
                                             <td data-i18n="table_row6_dbc">Not applicable</td>
+                                            <td>Not applicable</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row7_parameter">Production Cost</th>
                                             <td data-i18n="table_row7_dpc">Medium-High (For complex designs)</td>
                                             <td data-i18n="table_row7_thick_film">Low (Mass production)</td>
                                             <td data-i18n="table_row7_dbc">Medium</td>
+                                            <td>Medium-High (Si₃N₄ / AlN + vacuum braze)</td>
                                         </tr>
                                         <tr>
                                             <th scope="row" data-i18n="table_row8_parameter">Best Applications</th>
                                             <td data-i18n="table_row8_dpc">High-frequency, high-density, optoelectronics</td>
                                             <td data-i18n="table_row8_thick_film">Cost-sensitive, medium complexity</td>
                                             <td data-i18n="table_row8_dbc">High-power, high-current modules</td>
+                                            <td>SiC traction inverters &amp; severe thermal cycling</td>
                                         </tr>
                                     </tbody>
                                 </table>
+                            </div>
+
+                            <div class="alert alert-light border p-3 mb-4 small text-secondary">
+                                <strong>Heavy-Copper Power Alternative:</strong> Need monolithic foil metallization on high-toughness Si₃N₄ or AlN instead of fine-line plated DPC? Explore our <a href="./amb-ceramic-substrate.html" class="fw-bold text-primary">AMB (Active Metal Brazing) specifications</a> (&ge;9 N/mm peel strength, up to 0.80 mm Cu) and <a href="./dbc-ceramic-substrate.html" class="fw-bold text-primary">DBC capabilities</a>.
                             </div>
 
                             <h2 data-i18n="article_section4_title">Applications of DPC Technology</h2>
@@ -941,7 +956,7 @@
                 <div class="col-lg-4 col-md-6">
                     <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="107" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
                     <p class="small text-slate-400 mb-3">
-                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
+                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, AMB, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
                     </p>
                     <div class="small text-slate-400">
                         <i class="fas fa-certificate text-info me-1"></i> ISO 14001:2015 Environmental Management
@@ -953,6 +968,8 @@
                     <ul class="jm-footer-links">
                         <li><a href="./dpc-ceramic-substrate.html">DPC Substrates</a></li>
                         <li><a href="./dbc-ceramic-substrate.html">DBC Substrates</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Substrates</a></li>
+                        <li><a href=\"./amb-ceramic-substrate.html\">AMB Substrates</a></li>
                                                 <li><a href="./htcc-ceramic-substrates.html">HTCC Packages</a></li>
                         <li><a href="./bare-ceramic-substrates.html">Bare Ceramics</a></li>
                     </ul>

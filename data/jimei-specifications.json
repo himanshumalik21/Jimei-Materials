@@ -4,10 +4,11 @@
     "name": "Jimei Materials Co., Ltd.",
     "legalNameEn": "Zhaoqing Jimei Silk Screen Printing Co., Ltd.",
     "establishedYear": 2016,
-    "positioning": "Advanced Ceramic Substrates & Ceramic Packaging Manufacturer",
+    "positioning": "Advanced Metallized Ceramics Manufacturer (DPC, DBC, AMB & HTCC)",
     "technologies": [
       "DPC",
       "DBC",
+      "AMB",
       "HTCC"
     ],
     "trustStats": {
@@ -127,29 +128,43 @@
     },
     "dbc": {
       "name": "Direct Bonded Copper (DBC)",
-      "positioning": "DBC = High-Current / Power Electronics Ceramic Substrate. Heavy copper foil (0.20 mm – 0.30 mm) eutectic-bonded to Al₂O₃ ceramic for high ampacity (>50A–150A+) and high-voltage dielectric isolation.",
+      "positioning": "DBC = High-Current / Power Electronics Ceramic Substrate. Heavy copper foil eutectic-bonded to Al₂O₃, ZTA (HPS), or AlN ceramic for high ampacity (>50A–150A+) and high-voltage dielectric isolation.",
       "leadTime": "Approximately 2 weeks (depending on design complexity, quantity, material and qualification requirements)",
       "leadTimeSummary": "~2 weeks",
+      "maxUsableSheetArea": "128 × 176 mm (Standard Cu Sheet)",
       "standardSubstrates": [
-        "Alumina (Al₂O₃)"
+        "Alumina (Al₂O₃)",
+        "Zirconia-Toughened Alumina — ZTA (HPS, 9% ZrO₂)",
+        "Aluminum Nitride (AlN)"
       ],
-      "availableCeramicThicknesses": [
-        "0.25 mm",
-        "0.38 mm",
-        "0.50 mm",
-        "0.635 mm",
-        "1.00 mm"
-      ],
-      "availableCopperThicknesses": [
-        "0.20 mm",
-        "0.25 mm",
-        "0.30 mm"
-      ],
+      "availableCeramicThicknesses": {
+        "Al2O3": ["0.25 mm (standard sheet)", "0.32 mm", "0.38 mm", "0.50 mm", "0.635 mm", "0.76 mm", "0.89 mm", "1.00 mm"],
+        "ZTA_HPS": ["0.25 mm (standard sheet)", "0.32 mm", "0.38 mm (standard sheet)"],
+        "AlN": ["0.38 mm", "0.50 mm", "0.635 mm", "1.00 mm"]
+      },
+      "availableCopperThicknesses": {
+        "Al2O3": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
+        "ZTA_HPS": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm", "0.50 mm", "0.60 mm"],
+        "AlN": ["0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
+        "standardSheetOptions": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm"]
+      },
       "surfaceFinishes": [
-        "OSP (Organic Solderability Preservative)",
-        "ENIG (Electroless Nickel Immersion Gold)"
+        "Electroless Nickel (Ni: 3–7 µm, 6%–10% P)",
+        "Silver Plating (Ag: 0.1–0.6 µm)",
+        "ENIG (Ni: 3–7 µm, 6%–10% P | Au: 0.01–0.13 µm)",
+        "ENEPIG (Ni: 3–7 µm, 6%–10% P | Pd: 0.05–0.15 µm | Au: 0.01–0.13 µm)"
       ],
-      "copperThickness": "0.20 mm, 0.25 mm, 0.30 mm (direct bonded oxygen-containing copper foil)",
+      "dfmDesignRules": {
+        "documentRef": "JM-DR-DBC-101 v1.01",
+        "edgeClearanceSetback": "0.20 mm (0.20 mm Cu), 0.25 mm (0.30 mm Cu), 0.30 mm (0.40 mm Cu)",
+        "minEtchedGapAndPitch": "0.35 mm gap / 0.70 mm pitch (0.127 mm Cu) up to 0.60 mm gap / 1.20 mm pitch (0.40 mm Cu)",
+        "patternRegistration": "≤ 0.10 mm top-to-bottom misalignment",
+        "etchToleranceAndUndercut": "±0.15 to ±0.25 mm base width tolerance; 0.10–0.20 mm lateral undercut (0.20–0.40 mm Cu)",
+        "solderMask": "Min line width 0.40 mm ± 0.20, registration ±0.20 mm; Standard ≤280°C/10s, High-Temp ≤400°C/300s",
+        "peelStrength": "≥ 4 N/mm (≥ 40 N/cm)",
+        "operatingTempRange": "-55°C to 850°C"
+      },
+      "copperThickness": "0.10 mm – 0.60 mm (material dependent; standard sheets 0.127 – 0.30 mm)",
       "primaryApplications": [
         "IGBT Power Modules (600V–1700V+ half-bridge & six-pack)",
         "SiC Power Modules (high-frequency, high Tj ≥175°C)",
@@ -159,6 +174,50 @@
         "Renewable Energy Inverters (Solar PV & Wind Converters)",
         "Power Supplies & Telecom UPS Rectifiers",
         "Welding Equipment & Induction Heating Power Stages"
+      ]
+    },
+    "amb": {
+      "name": "Active Metal Brazing (AMB)",
+      "positioning": "AMB = High-Reliability Brazed Power Ceramics. Active titanium-containing brazing alloy bonds heavy copper foil directly to AlN and Si₃N₄ for ≥9 N/mm peel strength, extreme thermal shock resistance, and high-power SiC/EV modules.",
+      "leadTime": "Approximately 2–3 weeks (depending on design complexity, quantity, material and qualification requirements)",
+      "leadTimeSummary": "~2–3 weeks",
+      "standardSubstrates": [
+        "Aluminum Nitride (AlN)",
+        "Silicon Nitride (Si₃N₄)"
+      ],
+      "availableCeramicThicknesses": {
+        "AlN": ["0.38 mm", "0.50 mm", "0.635 mm", "1.00 mm"],
+        "Si3N4": ["0.25 mm", "0.32 mm"]
+      },
+      "availableCopperThicknesses": {
+        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm"],
+        "Si3N4": ["0.20 mm", "0.30 mm", "0.40 mm", "0.80 mm (on 0.32 mm Si₃N₄)"]
+      },
+      "surfaceFinishes": [
+        "Electroless Nickel (Ni: 3–7 µm, 6%–10% P)",
+        "Silver Plating (Ag: 0.1–0.6 µm)",
+        "ENIG (Ni: 3–7 µm, 6%–10% P | Au: 0.05–0.15 µm)",
+        "ENEPIG (Ni: 3–7 µm, 6%–10% P | Pd: 0.05–0.15 µm | Au: 0.05–0.15 µm)"
+      ],
+      "dfmDesignRules": {
+        "documentRef": "JM-DR-AMB-101 v1.01",
+        "edgeClearanceSetback": "0.20 mm (0.20 mm Cu), 0.25 mm (0.30 mm Cu), 0.30 mm (0.40 mm Cu)",
+        "minEtchedGapAndPitch": "0.35 mm gap / 0.70 mm pitch (0.127 mm Cu) up to 0.60 mm gap / 1.20 mm pitch (0.40 mm Cu)",
+        "patternRegistration": "≤ 0.10 mm top-to-bottom misalignment",
+        "etchToleranceAndUndercut": "±0.15 to ±0.25 mm base width tolerance; 0.10–0.20 mm lateral undercut (0.20–0.40 mm Cu)",
+        "solderMask": "Min line width 0.40 mm ± 0.20, registration ±0.20 mm; Standard ≤280°C/10s, High-Temp ≤400°C/300s",
+        "surfaceRoughness": "Ra ≤ 0.8 µm, Rz ≤ 4 µm",
+        "warpageCamber": "≤ 3‰ (symmetric structure)",
+        "peelStrength": "≥ 9 N/mm (≥ 90 N/cm)",
+        "operatingTempRange": "-55°C to 650°C"
+      },
+      "primaryApplications": [
+        "800V SiC MOSFET EV Traction Inverters",
+        "High-Speed Rail & Heavy Traction Power Modules",
+        "Wind & Offshore Renewable Power Converters",
+        "Aerospace & Defense Actuation Power Drives",
+        "High-Power Industrial IGBT & SiC Modules",
+        "Extreme Thermal Cycling Semiconductor Heat Sinks"
       ]
     },
     "htcc": {
@@ -207,7 +266,6 @@
     "MIL-STD-883",
     "8+ years",
     "50+ countries",
-    "1,500 projects",
-    "AMB / Active Metal Brazing"
+    "1,500 projects"
   ]
 }

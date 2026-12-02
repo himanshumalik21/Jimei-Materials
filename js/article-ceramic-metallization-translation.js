@@ -67,7 +67,7 @@
             "article_subsection2_paragraph1": "Involves vacuum deposition techniques such as sputtering or evaporation to deposit thin layers of metals (e.g., titanium, tungsten, nickel, gold) onto ceramics. Thin film processes offer precise control over layer thickness and pattern resolution, ideal for microelectronics and high-frequency applications.",
             
             "article_subsection3_title": "3. Direct Bonded Copper (DBC)",
-            "article_subsection3_paragraph1": "A process where copper foil is bonded directly to ceramic substrates (usually Al₂O₃ or AlN) through high-temperature oxidation and diffusion. DBC substrates provide excellent thermal conductivity and high current-carrying capability, making them preferred for power modules and IGBT packaging.",
+            "article_subsection3_paragraph1": "A process where copper foil (0.10 mm – 0.60 mm depending on ceramic; 0.127–0.30 mm standard sheets) is bonded directly to Al₂O₃, ZTA (HPS), or AlN ceramic substrates through high-temperature eutectic melt bonding. DBC substrates provide excellent electrical isolation, robust ampacity, and reliable thermal dissipation, making them preferred for power modules and IGBT packaging.",
             
             "article_subsection4_title": "4. Direct Plated Copper (DPC)",
             "article_subsection4_paragraph1": "Uses photolithography and electroplating to deposit copper patterns onto ceramic surfaces. DPC enables fine line resolution and multilayer structures, supporting advanced packaging for semiconductor devices and laser diodes.",
@@ -228,7 +228,7 @@
         "article_subsection2_paragraph1": "涉及溅射或蒸发等真空沉积技术，在陶瓷上沉积薄层金属。薄膜工艺可精确控制层厚和图案分辨率，非常适合微电子和高频应用。",
             
         "article_subsection3_title": "3. 直接覆铜",
-        "article_subsection3_paragraph1": "通过高温氧化和扩散，将铜箔直接键合到陶瓷基板（通常为氧化铝或氮化铝）上的工艺。DBC基板具有优异的导热性和高载流能力，是功率模块和IGBT封装的首选。",
+        "article_subsection3_paragraph1": "通过高温共晶熔融键合工艺，将铜箔（根据陶瓷种类为0.10–0.60 mm；标准片材为0.127–0.30 mm）直接结合到Al₂O₃、ZTA（HPS）或AlN陶瓷基板上的工艺。DBC基板具有优异的电绝缘性、大载流能力和可靠的散热性能，是功率模块和IGBT封装的首选。",
             
         "article_subsection4_title": "4. 直接镀铜",
         "article_subsection4_paragraph1": "利用光刻和电镀技术在陶瓷表面沉积铜图案。DPC技术可实现细线分辨率和多层结构，支持半导体器件和激光二极管的先进封装。",
@@ -388,7 +388,7 @@
         "article_subsection2_paragraph1": "スパッタリングや蒸着などの真空堆積技術を用いて、セラミック上に金属（例：チタン、タングステン、ニッケル、金）の薄膜を堆積させます。薄膜プロセスは層厚とパターン解像度の精密な制御を提供し、マイクロエレクトロニクスや高周波アプリケーションに理想的です。",
         
         "article_subsection3_title": "3. 直接接合銅（DBC）",
-        "article_subsection3_paragraph1": "銅箔が高温酸化と拡散を介してセラミック基板（通常Al₂O₃またはAlN）に直接接合されるプロセスです。DBC基板は優れた熱伝導性と高い電流容量を提供し、パワーモジュールやIGBTパッケージングに好まれます。",
+        "article_subsection3_paragraph1": "高温共晶接合プロセスにより、銅箔（セラミックに応じて0.10–0.60 mm、標準シート0.127–0.30 mm）をAl₂O₃、ZTA（HPS）、またはAlNセラミック基板に直接接合するプロセスです。DBC基板は優れた電気絶縁性、高い電流容量、確実な放熱性を提供し、パワーモジュールやIGBTパッケージに採用されています。",
         
         "article_subsection4_title": "4. 直接鍍金銅（DPC）",
         "article_subsection4_paragraph1": "フォトリソグラフィと電気めっきを使用して、セラミック表面に銅パターンを堆積させます。DPCは微細線解像度と多層構造を可能にし、半導体デバイスやレーザーダイオードの先進的なパッケージングをサポートします。",
@@ -547,7 +547,7 @@
     "article_subsection2_paragraph1": "스퍼터링 또는 증발과 같은 진공 증착 기술을 사용하여 세라믹에 얇은 금속층(예: 티타늄, 텅스텐, 니켈, 금)을 증착합니다. 얇은 필름 공정은 층 두께 및 패턴 해상도를 정밀하게 제어할 수 있어 마이크로전자 및 고주파 애플리케이션에 이상적입니다.",
     
     "article_subsection3_title": "3. 직접 접합 동(DBC)",
-    "article_subsection3_paragraph1": "구리박을 고온 산화 및 확산을 통해 세라믹 기판(일반적으로 Al₂O₃ 또는 AlN)에 직접 접합하는 공정입니다. DBC 기판은 우수한 열전도성과 높은 전류 전달 능력을 제공하여 파워 모듈 및 IGBT 패키징에 선호됩니다.",
+    "article_subsection3_paragraph1": "고온 공융 접합을 통해 구리박(세라믹에 따라 0.10–0.60 mm; 표준 시트 0.127–0.30 mm)을 Al₂O₃, ZTA(HPS) 또는 AlN 세라믹 기판에 직접 접합하는 공정입니다. DBC 기판은 우수한 전기적 절연성, 높은 전류 용량 및 안정적인 방열 성능을 제공하여 파워 모듈 및 IGBT 패키징에 선호됩니다.",
     
     "article_subsection4_title": "4. 직접 도금 동(DPC)",
     "article_subsection4_paragraph1": "포토리소그래피 및 전해 도금을 사용하여 세라믹 표면에 구리 패턴을 증착합니다. DPC는 미세 선 해상도 및 다층 구조를 가능하게 하여 반도체 장치 및 레이저 다이오드를 위한 고급 패키징을 지원합니다.",
@@ -706,7 +706,7 @@
     "article_subsection2_paragraph1": "Beinhaltet Vakuumabscheidungstechniken wie Sputtern oder Verdampfung, um dünne Schichten von Metallen (z.B. Titan, Wolfram, Nickel, Gold) auf Keramiken abzuscheiden. Dünnschichtprozesse bieten präzise Kontrolle über Schichtdicke und Musterauflösung, ideal für Mikroelektronik und Hochfrequenzanwendungen.",
     
     "article_subsection3_title": "3. Direct Bonded Copper (DBC)",
-    "article_subsection3_paragraph1": "Ein Prozess, bei dem Kupferfolie direkt auf Keramiksubstrate (üblicherweise Al₂O₃ oder AlN) durch Hochtemperatur-Oxidation und Diffusion gebondet wird. DBC-Substrate bieten ausgezeichnete Wärmeleitfähigkeit und hohe Stromtragfähigkeit, was sie für Leistungsmodule und IGBT-Packaging bevorzugt.",
+    "article_subsection3_paragraph1": "Ein Prozess, bei dem Kupferfolie (0,10–0,60 mm je nach Keramik; Standard-Sheets 0,127–0,30 mm) durch Hochtemperatur-Eutektik-Bonding direkt auf Al₂O₃-, ZTA-(HPS)- oder AlN-Keramiksubstrate gebondet wird. DBC-Substrate bieten hohe Isolationsfestigkeit, hohe Stromtragfähigkeit und zuverlässige Wärmeableitung für Leistungsmodule und IGBT-Packaging.",
     
     "article_subsection4_title": "4. Direct Plated Copper (DPC)",
     "article_subsection4_paragraph1": "Verwendet Fotolithografie und Galvanik, um Kupfermuster auf Keramikoberflächen abzuscheiden. DPC ermöglicht Feinleiterauflösung und Mehrschichtstrukturen und unterstützt fortschrittliches Packaging für Halbleiterbauteile und Laserdioden.",

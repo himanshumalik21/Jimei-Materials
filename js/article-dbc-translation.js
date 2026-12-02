@@ -55,7 +55,7 @@
   "dbc_image_caption1": "Direct Bonded Copper substrate structure showing ceramic core and copper layers",
   
   "dbc_section1_title": "What is a DBC Substrate?",
-  "dbc_section1_paragraph1": "A DBC substrate is a composite material consisting of a ceramic base, typically alumina (Al₂O₃) or aluminum nitride (AlN), onto which pure copper is directly bonded using a high-temperature oxidation process. This unique structure combines the electrical insulation of ceramics with the excellent thermal and electrical conductivity of copper.",
+  "dbc_section1_paragraph1": "A DBC substrate is a composite material consisting of an alumina (Al₂O₃), zirconia-toughened alumina (ZTA / HPS), or aluminum nitride (AlN) ceramic base onto which pure copper is directly bonded using a high-temperature eutectic melt bonding process. This unique structure combines the electrical insulation of ceramics with the excellent thermal and electrical conductivity of copper.",
   
   "feature1_title": "Thermal Management",
   "feature2_title": "Electrical Insulation",
@@ -180,7 +180,7 @@
         "dbc_image_caption1": "直接覆铜陶瓷基板结构示意图：陶瓷核心与铜层",
   
         "dbc_section1_title": "什么是DBC基板？",
-        "dbc_section1_paragraph1": "DBC基板是一种复合材料，通常由氧化铝或氮化铝陶瓷基板与纯铜层通过高温氧化工艺直接键合而成。这种独特结构将陶瓷优异的电气绝缘性与铜卓越的热学和电学导电性集于一体。",
+        "dbc_section1_paragraph1": "DBC基板是一种复合材料，由氧化铝（Al₂O₃）、氧化锆增韧氧化铝（ZTA / HPS）或氮化铝（AlN）陶瓷基板与纯铜层通过高温共晶熔融键合工艺直接结合而成。这种独特结构将陶瓷优异的电气绝缘性与铜卓越的热学和电学导电性集于一体。",
   
         "feature1_title": "热管理",
         "feature2_title": "电气绝缘",
@@ -303,7 +303,7 @@
         "dbc_image_caption1": "セラミックコアと銅層を示す直接接合銅基板構造",
         
         "dbc_section1_title": "DBC基板とは？",
-        "dbc_section1_paragraph1": "DBC基板は、通常アルミナ（Al₂O₃）または窒化アルミニウム（AlN）からなるセラミック基板に、純粋な銅を高温酸化プロセスを使用して直接接合した複合材料です。このユニークな構造は、セラミックの電気絶縁性と銅の優れた熱・電気伝導性を組み合わせています。",
+        "dbc_section1_paragraph1": "DBC基板は、アルミナ（Al₂O₃）、ジルコニア強化アルミナ（ZTA / HPS）、または窒化アルミニウム（AlN）からなるセラミック基板に、純粋な銅を高温共晶接合プロセスを使用して直接接合した複合材料です。この構造は、セラミックの電気絶縁性と銅の優れた熱・電気伝導性を組み合わせています。",
         
         "feature1_title": "熱管理",
         "feature2_title": "電気絶縁",
@@ -427,7 +427,7 @@
     "dbc_image_caption1": "세라믹 코어와 구리층을 보여주는 직접 접합 동 기판 구조",
   
     "dbc_section1_title": "DBC 기판이란 무엇인가?",
-    "dbc_section1_paragraph1": "DBC 기판은 일반적으로 알루미나(Al₂O₃) 또는 질화알루미늄(AlN)인 세라믹 베이스에 순수 구리를 고온 산화 공정을 사용하여 직접 접합한 복합 재료입니다. 이 독특한 구조는 세라믹의 전기적 절연성과 구리의 우수한 열 및 전기 전도성을 결합합니다.",
+    "dbc_section1_paragraph1": "DBC 기판은 알루미나(Al₂O₃), 지르코니아 강화 알루미나(ZTA / HPS) 또는 질화알루미늄(AlN) 세라믹 베이스에 순수 구리를 고온 공융 접합 공정을 사용하여 직접 접합한 복합 재료입니다. 이 구조는 세라믹의 전기적 절연성과 구리의 우수한 열 및 전기 전도성을 결합합니다.",
   
     "feature1_title": "열 관리",
     "feature2_title": "전기적 절연",
@@ -550,7 +550,7 @@
     "dbc_image_caption1": "Direct Bonded Copper Substrat-Struktur zeigt Keramikkern und Kupferschichten",
   
     "dbc_section1_title": "Was ist ein DBC-Substrat?",
-    "dbc_section1_paragraph1": "Ein DBC-Substrat ist ein Verbundmaterial, das aus einer keramischen Basis, typischerweise Aluminiumoxid (Al₂O₃) oder Aluminiumnitrid (AlN), besteht, auf die reines Kupfer unter Verwendung eines Hochtemperatur-Oxidationsprozesses direkt gebondet wird. Diese einzigartige Struktur kombiniert die elektrische Isolierung von Keramik mit der ausgezeichneten thermischen und elektrischen Leitfähigkeit von Kupfer.",
+    "dbc_section1_paragraph1": "Ein DBC-Substrat ist ein Verbundmaterial, das aus einer keramischen Basis aus Aluminiumoxid (Al₂O₃), zirkonoxidverstärktem Aluminiumoxid (ZTA / HPS) oder Aluminiumnitrid (AlN) besteht, auf die reines Kupfer mittels Hochtemperatur-Eutektik-Bonding direkt gebondet wird. Diese Struktur kombiniert die elektrische Isolierung von Keramik mit der hohen thermischen und elektrischen Leitfähigkeit von Kupfer.",
   
     "feature1_title": "Wärmemanagement",
     "feature2_title": "Elektrische Isolierung",

@@ -393,6 +393,8 @@
                         </ul>
                     </li>
                             <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">Direct Bonded Copper (DBC)</a></li>
+                            <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">Active Metal Brazing (AMB)</a></li>
+                            <li><a class=\"dropdown-item\" href=\"./amb-ceramic-substrate.html\">Active Metal Brazing (AMB)</a></li>
                             <li><a class="dropdown-item active" href="./htcc-ceramic-substrates.html">High-Temp Co-Fired (HTCC)</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Bare Ceramic Substrates</a></li>
@@ -556,7 +558,7 @@
                             </p>
                         </div>
 
-                        <h2>3. HTCC vs. LTCC vs. DPC vs. DBC: Comprehensive Technology Comparison</h2>
+                        <h2>3. HTCC vs. LTCC vs. DPC vs. DBC vs. AMB: Comprehensive Technology Comparison</h2>
                         <p>
                             Selecting the proper ceramic technology requires balancing thermal dissipation, electrical conductivity, circuit density, and environmental hermeticity. The following engineering comparison outlines where HTCC excels relative to alternative metallization and co-fired platforms:
                         </p>
@@ -571,6 +573,7 @@
                                         <th scope="col">LTCC</th>
                                         <th scope="col">DPC</th>
                                         <th scope="col">DBC</th>
+                                        <th scope="col">AMB</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -581,6 +584,7 @@
                                         <td>850°C – 900°C</td>
                                         <td>Substrate pre-fired; room temp deposition</td>
                                         <td>1065°C – 1083°C (eutectic bond)</td>
+                                        <td>~780°C – 850°C (vacuum active braze)</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Conductor Metallurgy</th>
@@ -589,6 +593,7 @@
                                         <td>Silver (Ag), Gold (Au), Cu</td>
                                         <td>Electroplated Copper (Cu) + Ni/Au</td>
                                         <td>Oxygen-Free Copper Foil (OFC)</td>
+                                        <td>Oxygen-Free Cu + Active Ti-Ag Braze</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Conductor Sheet Resistance</th>
@@ -597,6 +602,7 @@
                                         <td>~2 – 4 mΩ/□ (low loss)</td>
                                         <td>&lt;1.5 mΩ/□ (ultra-low loss)</td>
                                         <td>&lt;0.5 mΩ/□ (heavy current)</td>
+                                        <td>&lt;0.3 mΩ/□ (up to 0.80 mm Cu on Si₃N₄)</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Thermal Conductivity (W/m·K)</th>
@@ -604,7 +610,8 @@
                                         <td>150 – 180</td>
                                         <td>2 – 4</td>
                                         <td>24 – 170 (matrix dependent)</td>
-                                        <td>24 (Al₂O₃ base)</td>
+                                        <td>24 (Al₂O₃) &middot; 26 (ZTA) &middot; 170 (AlN)</td>
+                                        <td>80 (Si₃N₄) &middot; 170 (AlN)</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Hermetic Package Cavities</th>
@@ -612,6 +619,7 @@
                                         <td><strong>Monolithic & Brazed Lids</strong></td>
                                         <td>Monolithic (lower braze strength)</td>
                                         <td>Surface Mount / Encapsulation Dam</td>
+                                        <td>Not applicable (Flat planar only)</td>
                                         <td>Not applicable (Flat planar only)</td>
                                     </tr>
                                     <tr>
@@ -621,6 +629,7 @@
                                         <td>&lt;1×10⁻⁷ atm·cc/s</td>
                                         <td>Module level (gasket/resin)</td>
                                         <td>Module level (gasket/resin)</td>
+                                        <td>Module level (gasket/resin)</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Dielectric Constant (εr @ 1 MHz)</th>
@@ -628,7 +637,8 @@
                                         <td>8.5 – 9.0</td>
                                         <td>5.5 – 7.8</td>
                                         <td>9.6 – 9.9</td>
-                                        <td>9.6</td>
+                                        <td>9.8–10 (Al₂O₃) &middot; 7.5–9.0 (AlN)</td>
+                                        <td>8.3–9.6 (Si₃N₄) &middot; 7.5–9.0 (AlN)</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Standard Lead Time</th>
@@ -637,6 +647,7 @@
                                         <td>4 – 6 weeks</td>
                                         <td>~2 weeks</td>
                                         <td>~2 weeks</td>
+                                        <td>~2–3 weeks</td>
                                     </tr>
                                     <tr>
                                         <th scope="row">Primary Engineering Use</th>
@@ -645,6 +656,7 @@
                                         <td>RF filters, low-loss passive integration</td>
                                         <td>Optoelectronic submounts, high-frequency circuits</td>
                                         <td>Automotive traction, high-power IGBT inverters</td>
+                                        <td>800V SiC EV traction &amp; severe thermal cycling (&ge;9 N/mm peel)</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -794,7 +806,7 @@
                                 <div class="col-md-4">
                                     <div class="card h-100 border-0 bg-light p-3">
                                         <h6 class="fw-bold mb-1"><a href="./ceramic-metallization-processes.html" class="text-decoration-none text-dark">Ceramic Metallization Processes</a></h6>
-                                        <p class="small text-muted mb-0">Comparison of DPC, DBC, and refractory metallization mechanisms.</p>
+                                        <p class="small text-muted mb-0">Comparison of DPC, DBC, AMB, and refractory metallization mechanisms.</p>
                                     </div>
                                 </div>
                                 <div class="col-md-4">
@@ -819,7 +831,7 @@
                 <div class="col-lg-4 col-md-6">
                     <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="107" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
                     <p class="small text-slate-400 mb-3">
-                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
+                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, AMB, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
                     </p>
                     <div class="small text-slate-400">
                         <i class="fas fa-certificate text-info me-1"></i> ISO 14001:2015 & ISO 9001:2015 Certified
@@ -831,6 +843,8 @@
                     <ul class="jm-footer-links">
                         <li><a href="./dpc-ceramic-substrate.html">DPC Substrates</a></li>
                         <li><a href="./dbc-ceramic-substrate.html">DBC Substrates</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Substrates</a></li>
+                        <li><a href=\"./amb-ceramic-substrate.html\">AMB Substrates</a></li>
                         <li><a href="./htcc-ceramic-substrates.html">HTCC Packages</a></li>
                         <li><a href="./bare-ceramic-substrates.html">Bare Ceramics</a></li>
                     </ul>
