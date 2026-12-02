@@ -3,7 +3,14 @@
    A restrained, high-precision aesthetic for advanced ceramic substrate manufacturing
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
 :root {
+  --primary: #0f2038;
+  --secondary: #0284c7;
+  --accent: #ea580c;
+  --light: #f8fafc;
+  --dark: #0f172a;
   --jm-navy: #0f2038;
   --jm-navy-light: #183354;
   --jm-navy-dark: #0a1526;
@@ -29,22 +36,110 @@
   --jm-hero-gradient: linear-gradient(135deg, #0a1526 0%, #0f2038 50%, #183354 100%);
   --jm-tech-badge-bg: rgba(2, 132, 199, 0.08);
   --jm-tech-badge-border: rgba(2, 132, 199, 0.25);
-  --jm-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --jm-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --jm-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
 
 /* Base refinement */
+html,
 body {
+  font-family: var(--jm-font-sans);
   color: var(--jm-slate-700);
   background-color: #ffffff;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.65;
+  overflow-x: hidden;
 }
+
+/* Utility Helpers Used Across Templates */
+.max-w-700 { max-width: 700px; }
+.max-w-800 { max-width: 800px; }
+.leading-relaxed { line-height: 1.75; }
+.text-navy { color: var(--jm-navy) !important; }
+.text-slate-200 { color: var(--jm-slate-200) !important; }
+.text-slate-300 { color: var(--jm-slate-300) !important; }
+.text-slate-400 { color: var(--jm-slate-400) !important; }
+.text-slate-700 { color: var(--jm-slate-700) !important; }
+.text-slate-800 { color: var(--jm-slate-800) !important; }
 
 /* Typography Overrides */
 h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display-5 {
+  font-family: var(--jm-font-sans);
   color: var(--jm-navy);
   font-weight: 700;
   letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+/* High-contrast guards for dark surfaces (sections, cards, heroes, headers) */
+.bg-dark h1:not(.text-info):not(.text-warning):not(.text-primary):not(.text-success),
+.bg-dark h2:not(.text-info):not(.text-warning):not(.text-primary):not(.text-success),
+.bg-dark h3:not(.text-info):not(.text-warning):not(.text-primary):not(.text-success),
+.bg-dark h4:not(.text-info):not(.text-warning):not(.text-primary):not(.text-success),
+.cta-section h2,
+.cta-section h3,
+.page-header h1,
+.page-header h2,
+.page-header h3,
+.bare-hero h1,
+.bare-hero h2,
+.material-header h2,
+.material-header h3,
+.material-header p {
+  color: #ffffff !important;
+}
+
+.bg-dark .bg-white h1, .bg-dark .bg-white h2, .bg-dark .bg-white h3, .bg-dark .bg-white h4,
+.bg-dark .bg-light h1, .bg-dark .bg-light h2, .bg-dark .bg-light h3, .bg-dark .bg-light h4 {
+  color: var(--jm-navy) !important;
+}
+
+.bg-dark .text-muted,
+.cta-section .text-muted,
+.jm-footer .text-muted {
+  color: var(--jm-slate-300) !important;
+}
+
+.bg-dark .bg-white .text-muted,
+.bg-dark .bg-light .text-muted {
+  color: #6c757d !important;
+}
+
+/* Standardize legacy .page-header & .bare-hero flush under sticky navbar */
+.page-header,
+.bare-hero {
+  background: var(--jm-hero-gradient) !important;
+  color: #ffffff !important;
+  margin-top: 0 !important;
+  padding: 4rem 0 3.25rem !important;
+}
+
+.page-header p.lead,
+.bare-hero p.lead {
+  color: var(--jm-slate-200) !important;
+}
+
+.page-header .article-meta {
+  background: rgba(15, 32, 56, 0.52) !important;
+  border-left: 4px solid var(--jm-cyan-light) !important;
+  color: #f1f5f9 !important;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Normalize nav hover vs legacy CSS & preserve compact buttons */
+.navbar-jm .nav-link::after {
+  display: none !important;
+}
+
+.navbar-jm .nav-link:hover {
+  transform: none !important;
+}
+
+.btn-sm {
+  min-height: auto;
+  min-width: auto;
 }
 
 /* Header & Navigation */
@@ -690,10 +785,41 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
   font-weight: 600;
 }
 
+/* Floating Back to Top Button */
+#btn-back-to-top {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--jm-navy);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1030;
+  box-shadow: 0 6px 18px rgba(15, 32, 56, 0.25);
+  transition: all 0.2s ease;
+}
+
+#btn-back-to-top:hover {
+  background: var(--jm-cyan-dark);
+  transform: translateY(-2px);
+}
+
+#btn-back-to-top.show {
+  display: flex;
+}
+
 /* Responsive adjustments */
 @media (max-width: 991.98px) {
-  .jm-hero {
-    padding: 3.5rem 0 3rem;
+  .jm-hero,
+  .page-header,
+  .bare-hero {
+    padding: 3.25rem 0 2.75rem !important;
+    margin-top: 0 !important;
   }
   .navbar-jm .nav-link {
     padding: 0.65rem 0.5rem !important;
