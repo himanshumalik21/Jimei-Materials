@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AMB vs. DBC Ceramic Substrates for 800V SiC &amp; EV Power Modules | Jimei Materials</title>
+    <meta name="description" content="Engineering comparison of Active Metal Brazing (AMB) vs. Direct Bonded Copper (DBC) ceramic substrates: peel strength (≥9 vs ≥4 N/mm), Si3N4 vs AlN vs ZTA vs Al2O3, copper thickness up to 0.80 mm, and 800V SiC EV inverter design rules.">
+    <meta name="keywords" content="AMB vs DBC ceramic substrate, Active Metal Brazing vs Direct Bonded Copper, Si3N4 AMB substrate, AlN AMB vs AlN DBC, ZTA HPS DBC substrate, 800V SiC MOSFET ceramic substrate, EV traction inverter ceramic substrate, DC fast charging power module substrate, rail traction IGBT substrate, copper peel strength 9 N/mm, 0.80 mm heavy copper AMB, SAM ultrasonic inspection ceramic substrate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Jimei Materials">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html">
+    <meta property="og:title" content="AMB vs. DBC Ceramic Substrates for 800V SiC &amp; EV Power Modules">
+    <meta property="og:description" content="Quantitative comparison of Si3N4/AlN AMB (≥9 N/mm peel, up to 0.80 mm Cu) and Al2O3/ZTA/AlN DBC (1065°C eutectic, ≥4 N/mm peel) for power electronics.">
+    <meta property="og:image" content="https://jimei-materials.com/img/BareCeramic/SN/SN1.webp">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+
+    <!-- Google Fonts & CSS -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/industrial-theme.css">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MF30RCX51H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MF30RCX51H', {
+            'anonymize_ip': true,
+            'allow_google_signals': false,
+            'restricted_data_processing': true
+        });
+    </script>
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "TechArticle",
+                "@id": "https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html#article",
+                "headline": "AMB vs. DBC Ceramic Substrates for 800V SiC MOSFETs & EV Traction Inverters",
+                "description": "Engineering guide comparing Active Metal Brazing (AMB) and Direct Bonded Copper (DBC) ceramic substrates across Al2O3, ZTA (HPS), AlN, and Si3N4.",
+                "datePublished": "2026-12-02",
+                "dateModified": "2026-12-02",
+                "author": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials Co., Ltd.",
+                    "url": "https://jimei-materials.com/"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials Co., Ltd.",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://jimei-materials.com/img/logo.webp"
+                    }
+                },
+                "mainEntityOfPage": "https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html",
+                "image": [
+                    "https://jimei-materials.com/img/BareCeramic/SN/SN1.webp",
+                    "https://jimei-materials.com/img/MetalCeramics/DBC/DBC2.webp"
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What is the main difference between AMB and DBC ceramic substrates?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "DBC bonds oxygen-free copper to oxide ceramics (Al2O3, ZTA) or surface-oxidized AlN via a 1065°C–1085°C copper-oxygen eutectic melt with peel strength ≥4 N/mm. AMB screen-prints an active Ti/Zr-bearing brazing paste onto non-oxide ceramics (Si3N4 or AlN) in a vacuum furnace, creating a chemical reaction layer with peel strength ≥9 N/mm and supporting copper up to 0.80 mm on 0.32 mm Si3N4."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Why is Si3N4 AMB preferred for 800V SiC EV traction inverters?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Silicon Nitride (Si3N4) combines 600–800 MPa flexural strength, 6.0–7.0 MPa·m^(1/2) fracture toughness, 80 W/m·K thermal conductivity, and a 2.6 ppm/K CTE close to SiC chips. This allows thinner 0.25–0.32 mm ceramic cores paired with 0.20–0.80 mm copper without brittle cracking under severe EV power cycling."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "When should engineers select ZTA (HPS) DBC over AlN or Si3N4 AMB?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "ZTA (9% ZrO2-toughened alumina, 600 to ≥700 MPa flexural strength, 24–26 W/m·K thermal conductivity) DBC handles 0.10–0.60 mm copper at lower material cost than Si3N4 AMB, making it an ideal upgrade from standard Al2O3 DBC for industrial drives, solar inverters, and 400V power modules."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What surface finishes and design rules apply to Jimei AMB and DBC boards?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Both platforms support Electroless Ni (3–7 µm, 6%–10% P), Silver (0.1–0.6 µm), ENIG, ENEPIG, and optional 280°C standard or 400°C high-temp solder mask. Etched trace gaps scale from 0.35 mm (0.127 mm Cu) to 0.60 mm (0.40 mm Cu) with ≤0.10 mm top-to-bottom registration."
+                        }
+                    }
+                ]
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://jimei-materials.com/technical-resources.html" },
+                    { "@type": "ListItem", "position": 3, "name": "AMB vs. DBC for 800V SiC Power", "item": "https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html" }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="d-flex flex-column h-100">
+    <!-- Topbar -->
+    <div class="jm-topbar py-1 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fas fa-check-circle text-info me-1"></i> ISO 9001 &amp; ISO 14001 Direct Manufacturer</span>
+                <span><i class="fas fa-industry text-info me-1"></i> Zhaoqing HQ &bull; Shenzhen, Fujian &amp; Hebei Plants</span>
+            </div>
+            <div>
+                <a href="mailto:sales@jimei-materials.com" class="me-3"><i class="fas fa-envelope text-info me-1"></i> sales@jimei-materials.com</a>
+                <a href="tel:+8614745373293"><i class="fas fa-phone-alt text-info me-1"></i> +86-147-4537-3293</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-jm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html" aria-label="Jimei Materials Home">
+                <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials Logo" width="107" height="52" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="techDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Technologies</a>
+                        <ul class="dropdown-menu" aria-labelledby="techDropdown">
+                            <li><a class="dropdown-item" href="./dpc-ceramic-substrate.html">Direct Plated Copper (DPC)</a></li>
+                            <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">Direct Bonded Copper (DBC)</a></li>
+                            <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">Active Metal Brazing (AMB)</a></li>
+                            <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">High-Temp Co-Fired (HTCC)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Bare Ceramic Substrates</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="appDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Applications</a>
+                        <ul class="dropdown-menu" aria-labelledby="appDropdown">
+                            <li><a class="dropdown-item" href="./applications.html"><i class="fas fa-th-large me-2 text-primary"></i><strong>Applications Hub</strong><br><small class="text-muted">Overview &amp; Matrix</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./semiconductor-advanced-packaging.html"><i class="fas fa-microchip me-2 text-primary"></i>Semiconductor Packaging</a></li>
+                            <li><a class="dropdown-item" href="./power-electronics-ceramic-substrates.html"><i class="fas fa-charging-station me-2 text-primary"></i>Power Electronics &amp; EV</a></li>
+                            <li><a class="dropdown-item" href="./rf-microwave-ceramic-substrates.html"><i class="fas fa-broadcast-tower me-2 text-primary"></i>RF, Microwave &amp; mmWave</a></li>
+                            <li><a class="dropdown-item" href="./optoelectronics-laser-submounts.html"><i class="fas fa-lightbulb me-2 text-primary"></i>Laser &amp; Optical Submounts</a></li>
+                            <li><a class="dropdown-item" href="./thermoelectric-tec-ceramic-substrates.html"><i class="fas fa-snowflake me-2 text-primary"></i>Thermoelectric (TEC/TEG)</a></li>
+                            <li><a class="dropdown-item" href="./htcc-hermetic-packages.html"><i class="fas fa-shield-alt me-2 text-primary"></i>Hermetic Packages (HTCC)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./products.html">Products &amp; Comparison</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mfgDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Manufacturing &amp; QC</a>
+                        <ul class="dropdown-menu" aria-labelledby="mfgDropdown">
+                            <li><a class="dropdown-item" href="./manufacturing.html"><i class="fas fa-industry me-2 text-primary"></i><strong>Manufacturing Process</strong><br><small class="text-muted">How We Make It</small></a></li>
+                            <li><a class="dropdown-item" href="./capabilities.html"><i class="fas fa-sliders-h me-2 text-primary"></i><strong>Technical Capabilities</strong><br><small class="text-muted">What We Can Manufacture</small></a></li>
+                            <li><a class="dropdown-item" href="./quality.html"><i class="fas fa-shield-alt me-2 text-primary"></i><strong>Quality Assurance</strong><br><small class="text-muted">How We Verify It</small></a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="./technical-resources.html">Resources</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-jm-primary btn-sm" href="./contact.html"><i class="fas fa-file-invoice me-1"></i> Request a Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-shrink-0">
+        <!-- Breadcrumb -->
+        <div class="container jm-breadcrumb">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="./technical-resources.html">Resources</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">AMB vs. DBC for 800V SiC Power</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Hero -->
+        <section class="jm-hero">
+            <div class="container position-relative">
+                <div class="row align-items-center">
+                    <div class="col-lg-9">
+                        <div class="jm-hero-eyebrow"><i class="fas fa-bolt"></i> Power Electronics Engineering Guide</div>
+                        <h1>AMB vs. DBC Ceramic Substrates for 800V SiC &amp; EV Traction Inverters</h1>
+                        <div class="jm-hero-pills">
+                            <span class="jm-hero-pill hero-pill-dpc">Peel Strength: &ge;9 N/mm (AMB) vs &ge;4 N/mm (DBC)</span>
+                            <span class="jm-hero-pill">Si₃N₄ &bull; AlN &bull; ZTA (HPS) &bull; Al₂O₃</span>
+                            <span class="jm-hero-pill">Cu Foil up to 0.80 mm</span>
+                        </div>
+                        <p class="lead mb-0">
+                            How to select between Active Metal Brazing (AMB) and Direct Bonded Copper (DBC) when designing 800V Silicon Carbide (SiC) traction inverters, DC fast-charging piles, rail drives, and industrial IGBT modules—based on Jimei Materials' Fujian manufacturing specifications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Guide Content -->
+        <section class="py-5 bg-white">
+            <div class="container py-2" style="max-width: 980px;">
+                <h2 class="h3 fw-bold mb-3">1. Interfacial Bonding Physics: Why AMB Doubles Peel Resistance</h2>
+                <p class="text-secondary leading-relaxed">
+                    In <strong>Direct Bonded Copper (DBC)</strong> manufacturing, oxygen-free copper foil is brought into direct contact with <strong>Alumina (Al₂O₃)</strong>, <strong>Zirconia-Toughened Alumina (ZTA / HPS)</strong>, or pre-oxidized <strong>Aluminum Nitride (AlN)</strong> at <strong>1,065°C – 1,085°C</strong>. Controlled Cu₂O formation produces a liquid copper-oxygen eutectic phase that wets the ceramic grain boundaries, delivering reliable <strong>&ge;4 N/mm (&ge;40 N/cm)</strong> peel strength and a wide operating window (-55°C to 850°C) ideal for industrial IGBT and renewable inverters.
+                </p>
+                <p class="text-secondary leading-relaxed">
+                    In contrast, <strong>Active Metal Brazing (AMB)</strong> screen-prints an active brazing paste containing reactive elements (such as <strong>Ti and Zr</strong>) between copper foil and non-oxide ceramics—specifically <strong>Silicon Nitride (Si₃N₄)</strong> and <strong>AlN</strong>—followed by high-temperature vacuum brazing. Because Ti and Zr react chemically with nitride surfaces to form a continuous reaction layer (e.g., TiN / TiSiₓ), AMB eliminates oxidation reliance and achieves interfacial peel strength of <strong>&ge;9 N/mm (&ge;90 N/cm)</strong>. That chemical bond dramatically slows thermal-cycling copper lift under repetitive SiC switching spikes.
+                </p>
+
+                <h2 class="h3 fw-bold mt-5 mb-3">2. Quantitative Comparison: Al₂O₃ &amp; ZTA DBC vs. AlN &amp; Si₃N₄ AMB</h2>
+                <div class="table-responsive mb-4">
+                    <table class="table jm-spec-table align-middle">
+                        <thead>
+                            <tr>
+                                <th>Parameter</th>
+                                <th>Al₂O₃ (DBC)</th>
+                                <th>ZTA / HPS (DBC)</th>
+                                <th>AlN (DBC / AMB)</th>
+                                <th class="col-hero">Si₃N₄ (AMB)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="jm-spec-label">Thermal Conductivity</td>
+                                <td>24 W/m&middot;K</td>
+                                <td>24 – 26 W/m&middot;K</td>
+                                <td class="fw-bold">170 W/m&middot;K (up to 230)</td>
+                                <td class="col-hero">80 W/m&middot;K</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Flexural Strength</td>
+                                <td>&ge;450 MPa</td>
+                                <td>600 to &ge;700 MPa</td>
+                                <td>350 – 600 MPa</td>
+                                <td class="col-hero fw-bold">600 – 800 MPa</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Fracture Toughness</td>
+                                <td>3.8 – 4.2 MPa&middot;m<sup>1/2</sup></td>
+                                <td>4.5 – 5.0 MPa&middot;m<sup>1/2</sup></td>
+                                <td>3.0 – 3.4 MPa&middot;m<sup>1/2</sup></td>
+                                <td class="col-hero fw-bold">6.0 – 7.0 MPa&middot;m<sup>1/2</sup></td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">CTE (ppm/K)</td>
+                                <td>6.8 – 7.1</td>
+                                <td>6.8 – 7.1</td>
+                                <td>4.7</td>
+                                <td class="col-hero fw-bold">2.6 (closest Si/SiC match)</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Ceramic Thicknesses</td>
+                                <td>0.25 – 1.00 mm</td>
+                                <td>0.25, 0.32, 0.38 mm</td>
+                                <td>0.38, 0.50, 0.635, 1.00 mm</td>
+                                <td class="col-hero">0.25, 0.32 mm</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Copper Foil Range</td>
+                                <td>0.10 – 0.50 mm</td>
+                                <td>0.10 – 0.60 mm</td>
+                                <td>0.127 – 0.40 mm</td>
+                                <td class="col-hero fw-bold">0.20 – 0.80 mm</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Peel Strength</td>
+                                <td>&ge;4 N/mm</td>
+                                <td>&ge;4 N/mm</td>
+                                <td>&ge;4 (DBC) / &ge;9 N/mm (AMB)</td>
+                                <td class="col-hero fw-bold">&ge;9 N/mm</td>
+                            </tr>
+                            <tr>
+                                <td class="jm-spec-label">Breakdown Voltage</td>
+                                <td>&ge;20 kV/mm</td>
+                                <td>&ge;20 kV/mm</td>
+                                <td>&gt;15 kV/mm</td>
+                                <td class="col-hero">&gt;15 kV/mm</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 class="h3 fw-bold mt-5 mb-3">3. Shared Etching, Registration &amp; Surface Finish Rules</h2>
+                <p class="text-secondary leading-relaxed">
+                    Both Jimei DBC (<code>JM-DR-DBC-101</code>) and AMB (<code>JM-DR-AMB-101</code>) circuit boards follow strict wet-etching and plating tolerances across a <code>128 &times; 176 mm</code> usable standard panel area:
+                </p>
+                <div class="row g-3 mb-4 small text-secondary">
+                    <div class="col-md-6">
+                        <div class="p-3 bg-light border rounded h-100">
+                            <strong class="text-dark d-block mb-2">Etching &amp; Geometric Clearances</strong>
+                            <ul class="mb-0 ps-3">
+                                <li><strong>Cu-to-Edge Setback:</strong> 0.20 mm (0.20 Cu) &middot; 0.25 mm (0.30 Cu) &middot; 0.30 mm (0.40 Cu)</li>
+                                <li><strong>Min Etched Gap / Pitch:</strong> 0.35 / 0.70 mm (0.127 Cu) up to 0.60 / 1.20 mm (0.40 Cu)</li>
+                                <li><strong>Pattern Registration:</strong> &le; 0.10 mm top-to-bottom alignment</li>
+                                <li><strong>Camber / Roughness:</strong> Symmetric camber &le; 3&permil;; Ra &le; 0.8 &mu;m, Rz &le; 4 &mu;m</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-3 bg-light border rounded h-100">
+                            <strong class="text-dark d-block mb-2">Surface Finishes &amp; Solder Mask</strong>
+                            <ul class="mb-0 ps-3">
+                                <li><strong>Electroless Ni / Ag:</strong> Ni 3–7 &mu;m (6%–10% P); Silver 0.1–0.6 &mu;m</li>
+                                <li><strong>ENIG / ENEPIG:</strong> Au 0.01–0.13 &mu;m (DBC) or 0.05–0.15 &mu;m (AMB); Pd 0.05–0.15 &mu;m</li>
+                                <li><strong>Solder Mask:</strong> Standard (&le;280°C/10s) &amp; High-Temp (&le;400°C/300s); 0.40 &plusmn; 0.20 mm line</li>
+                                <li><strong>Verification:</strong> SAM ultrasonic void scanning, 95% wetting, 1000 cN wire-bond shear</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="h3 fw-bold mt-5 mb-3">4. Selection Framework by Application</h2>
+                <ul class="text-secondary leading-relaxed">
+                    <li><strong>800V SiC EV Traction Inverters &amp; Rail Propulsion:</strong> Specify <strong>0.32 mm Si₃N₄ AMB</strong> with 0.30–0.80 mm Cu for maximum fracture toughness and thermal shock endurance.</li>
+                    <li><strong>DC Fast-Charging Piles, RF Power &amp; Laser Modules:</strong> Specify <strong>AlN AMB</strong> (or AlN DBC) where 170 W/m&middot;K heat flux spreading governs peak die temperature.</li>
+                    <li><strong>Industrial Motor Drives, Solar Inverters &amp; HVDC / SVG:</strong> Specify <strong>ZTA (HPS) DBC</strong> for upgraded mechanical toughness with 0.10–0.60 mm copper, or <strong>96% Al₂O₃ DBC</strong> for cost-optimized volume builds.</li>
+                </ul>
+
+                <div class="mt-5 p-4 bg-light border rounded d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <div>
+                        <h4 class="h5 fw-bold mb-1">Need DFM Feedback on Your Power Substrate Stack-Up?</h4>
+                        <p class="small text-muted mb-0">Explore full specifications on our <a href="./amb-ceramic-substrate.html">AMB</a> and <a href="./dbc-ceramic-substrate.html">DBC</a> product pages, or send Gerber/CAD files for review.</p>
+                    </div>
+                    <a href="./contact.html#rfq" class="btn btn-jm-primary">Request DBC / AMB Quote</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Industrial Footer -->
+    <footer class="jm-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="107" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
+                    <p class="small text-slate-400 mb-3">
+                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, AMB, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
+                    </p>
+                    <div class="small text-slate-400"><i class="fas fa-certificate text-info me-1"></i> ISO 9001:2015 &amp; ISO 14001:2015 Certified</div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Technologies</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./dpc-ceramic-substrate.html">DPC Substrates</a></li>
+                        <li><a href="./dbc-ceramic-substrate.html">DBC Substrates</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Substrates</a></li>
+                        <li><a href="./htcc-ceramic-substrates.html">HTCC Packages</a></li>
+                        <li><a href="./bare-ceramic-substrates.html">Bare Ceramics</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Process &amp; Quality</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./manufacturing.html">1. Process (How We Make It)</a></li>
+                        <li><a href="./capabilities.html">2. Capabilities (What We Can Make)</a></li>
+                        <li><a href="./quality.html">3. Quality (How We Verify It)</a></li>
+                        <li><a href="./products.html">Technology Comparison Matrix</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Direct Contact</h5>
+                    <div class="jm-footer-contact-item"><i class="fas fa-envelope"></i><div><div class="text-white small fw-bold">Sales &amp; RFQ</div><a href="mailto:sales@jimei-materials.com">sales@jimei-materials.com</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-phone-alt"></i><div><div class="text-white small fw-bold">Direct Phone</div><a href="tel:+8614745373293">+86-147-4537-3293</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-map-marker-alt"></i><div class="small"><span class="text-white fw-bold">Factory Address:</span><br>First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, 518104, China</div></div>
+                </div>
+            </div>
+            <div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+                <div>&copy; 2026 Jimei Materials Co., Ltd. All Rights Reserved.</div>
+                <div class="d-flex gap-3">
+                    <a href="./privacy-policy.html">Privacy Policy</a>
+                    <a href="./terms-of-service.html">Terms of Service</a>
+                    <a href="./sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>
+</html>

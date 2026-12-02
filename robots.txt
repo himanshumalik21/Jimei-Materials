@@ -58,6 +58,14 @@ User-agent: PerplexityBot
 Allow: /
 Crawl-delay: 2
 
+User-agent: OAI-SearchBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: ClaudeBot
+Allow: /
+Crawl-delay: 2
+
 User-agent: Diffbot
 Allow: /
 Crawl-delay: 2

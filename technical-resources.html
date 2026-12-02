@@ -3,11 +3,11 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Ceramic Substrate Engineering Resource Center | Technical Guides | Jimei Materials</title>
+    <title>Ceramic Substrate Engineering Resource Center | DPC, DBC, AMB, HTCC &amp; Structural Ceramics | Jimei Materials</title>
 
     <!-- Critical Meta Tags for SEO -->
-    <meta name="description" content="Technical documentation library for ceramic substrate engineering: DBC (Direct Bonded Copper), DPC (Direct Plated Copper), and HTCC (High-Temperature Co-fired Ceramic) design guidelines, application notes, and material selection tools for power electronics, RF, and thermal management systems.">
-    <meta name="keywords" content="ceramic substrate design guidelines, DBC technical data sheet, DPC application notes, HTCC design manual, thermal interface material selection, power module layout guide, RF substrate design rules, semiconductor packaging technical resources, AlN thermal properties, alumina dielectric constant, ceramic metallization specifications, multilayer ceramic fabrication, hermetic sealing standards, thermal management white papers, material compatibility guide, reliability testing methods, design for manufacturability, ceramic substrate CAD files, simulation models, failure analysis reports">
+    <meta name="description" content="Engineering guides, design rules, and whitepapers for DPC, DBC, AMB, HTCC metallized ceramic substrates, AN-170/200/230 AlN ceramics, AlN powders, and CIM/CIP structural ceramics from Jimei Materials.">
+    <meta name="keywords" content="ceramic substrate design guidelines, AMB vs DBC ceramic substrate, DPC application notes, HTCC design manual, Si3N4 AMB substrate, ZTA DBC substrate, AN-170 AN-200 AN-230 AlN, aluminum nitride powder, ceramic injection molding CIM, cold isostatic pressing CIP 370mm, power module layout guide, 800V SiC EV inverter substrate, PVD CVD ALD AlN heater shaft">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Jimei Materials">
@@ -326,33 +326,77 @@
                     "width": 160,
                     "height": 45
                 },
-                "address": {
-                    "@type": "PostalAddress",
-                    "streetAddress": "First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District",
-                    "addressLocality": "Shenzhen",
-                    "addressCountry": "China"
-                },
+                "address": [
+                    {
+                        "@type": "PostalAddress",
+                        "name": "Corporate Headquarters (Zhaoqing)",
+                        "streetAddress": "No. 10 Meiting Road, Industrial Park, Duanzhou",
+                        "addressLocality": "Zhaoqing",
+                        "addressRegion": "Guangdong",
+                        "postalCode": "526020",
+                        "addressCountry": "CN"
+                    },
+                    {
+                        "@type": "PostalAddress",
+                        "name": "Shenzhen Manufacturing Subsidiary (DPC)",
+                        "streetAddress": "First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District",
+                        "addressLocality": "Shenzhen",
+                        "addressRegion": "Guangdong",
+                        "postalCode": "518104",
+                        "addressCountry": "CN"
+                    }
+                ],
                 "contactPoint": {
                     "@type": "ContactPoint",
                     "contactType": "Technical Support",
                     "email": "sales@jimei-materials.com",
                     "telephone": "+86-147-4537-3293",
-                    "availableLanguage": ["en", "zh"]
+                    "availableLanguage": ["English", "Chinese"]
                 }
             },
             {
-                "@type": "WebSite",
-                "@id": "https://jimei-materials.com/#website",
-                "name": "JIMEI Ceramic Substrates",
-                "url": "https://jimei-materials.com",
+                "@type": "CollectionPage",
+                "@id": "https://jimei-materials.com/technical-resources.html#collection",
+                "name": "Jimei Materials Technical Engineering Resource Center",
+                "description": "Engineering guides, design rules, and application notes covering DPC, DBC, AMB, HTCC, AlN powders, and Dry-Pressed/CIM/CIP precision structural ceramics.",
+                "url": "https://jimei-materials.com/technical-resources.html",
                 "publisher": {
                     "@id": "https://jimei-materials.com/#organization"
-                },
-                "potentialAction": {
-                    "@type": "SearchAction",
-                    "target": "https://jimei-materials.com/search?q={search_term_string}",
-                    "query-input": "required name=search_term_string"
                 }
+            },
+            {
+                "@type": "ItemList",
+                "name": "Engineering Guides & Technical Articles",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "DPC Technology Explained", "url": "https://jimei-materials.com/dpc-technology-explained.html" },
+                    { "@type": "ListItem", "position": 2, "name": "AMB vs. DBC Ceramic Substrates for 800V SiC & EV Power Modules", "url": "https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html" },
+                    { "@type": "ListItem", "position": 3, "name": "Understanding DBC Substrates", "url": "https://jimei-materials.com/understanding-dbc-substrates.html" },
+                    { "@type": "ListItem", "position": 4, "name": "Understanding HTCC Ceramic Packaging", "url": "https://jimei-materials.com/understanding-htcc-ceramic-packaging.html" },
+                    { "@type": "ListItem", "position": 5, "name": "Precision Structural Ceramics: AlN (AN-170/200/230), Powders, CIM & CIP", "url": "https://jimei-materials.com/precision-structural-ceramics-aln-cim-cip.html" },
+                    { "@type": "ListItem", "position": 6, "name": "Bare Ceramic Substrates Explained", "url": "https://jimei-materials.com/bare-ceramic-substrates-explained.html" },
+                    { "@type": "ListItem", "position": 7, "name": "Ceramic Metallization Processes Compared", "url": "https://jimei-materials.com/ceramic-metallization-processes.html" }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Which ceramic metallization technologies does Jimei Materials manufacture?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Headquartered in Zhaoqing with manufacturing subsidiaries in Shenzhen (DPC), Fujian (AlN, Al2O3, Fine Ceramic, DBC, AMB, AlN Powder), and Hebei (HTCC), Jimei Materials manufactures all four primary ceramic metallization technologies—DPC, DBC, AMB, and HTCC—plus bare and precision structural ceramics."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How do engineers choose between DPC, DBC, AMB, and HTCC substrates?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Select DPC for fine 20 µm circuitry, 50 µm solid copper-filled vias, RF/mmWave, and laser submounts; DBC for high-current industrial IGBTs, drives, and solar inverters (0.10–0.60 mm Cu, ≥4 N/mm peel); AMB for 800V SiC EV traction inverters requiring ≥9 N/mm peel and up to 0.80 mm Cu on Si3N4 or AlN; and HTCC for hermetic multilayer cavities (<1×10^-8 atm·cc/s)."
+                        }
+                    }
+                ]
             }
         ]
     }
@@ -548,7 +592,7 @@
                         </div>
                     </div>
                     <div class="row g-4">
-                        <div class="col-lg-4 col-md-6">
+                        <div class="col-lg-3 col-md-6">
                             <article class="resource-card h-100">
                                 <div class="position-relative">
                                     <img src="img/MetalCeramics/DBC/DBC3.webp" class="resource-img" alt="DBC Substrate Applications in Power Electronics" width="400" height="200" loading="lazy">
@@ -556,7 +600,7 @@
                                 </div>
                                 <div class="resource-content">
                                     <h4 class="h5 fw-bold mb-2"><a href="./understanding-dbc-substrates.html" class="text-decoration-none text-dark">Understanding DBC Substrates: Fundamentals &amp; Design</a></h4>
-                                    <p class="small text-muted mb-3">In-depth technical analysis of 1065°C eutectic copper bonding, Al₂O₃/ZTA/AlN selection, copper foil sizing (0.10–0.60 mm; std 0.127–0.30 mm), and stress-relief dimple rules.</p>
+                                    <p class="small text-muted mb-3">1065°C eutectic copper bonding, Al₂O₃/ZTA/AlN selection, copper foil sizing (0.10–0.60 mm), and stress-relief dimples.</p>
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="text-muted small"><i class="far fa-clock me-1"></i> 8 min read</span>
                                         <a href="./understanding-dbc-substrates.html" class="btn btn-sm btn-primary">Read Guide</a>
@@ -564,23 +608,39 @@
                                 </div>
                             </article>
                         </div>
-                        <div class="col-lg-4 col-md-6">
+                        <div class="col-lg-3 col-md-6">
                             <article class="resource-card h-100">
                                 <div class="position-relative">
                                     <img src="img/BareCeramic/SN/SN1.webp" class="resource-img" alt="Active Metal Brazing Si3N4 and AlN Substrates" width="400" height="200" loading="lazy">
                                     <span class="resource-badge bg-warning text-dark">AMB Technology</span>
                                 </div>
                                 <div class="resource-content">
-                                    <h4 class="h5 fw-bold mb-2"><a href="./amb-ceramic-substrate.html" class="text-decoration-none text-dark">AMB (Active Metal Brazing): Si₃N₄ &amp; AlN Design Rules</a></h4>
-                                    <p class="small text-muted mb-3">Engineering specifications for vacuum active brazing (&ge;9 N/mm peel strength, 0.127–0.80 mm Cu on Si₃N₄ &amp; AlN) for 800V SiC EV traction and rail inverters.</p>
+                                    <h4 class="h5 fw-bold mb-2"><a href="./amb-ceramic-substrate.html" class="text-decoration-none text-dark">AMB (Active Metal Brazing): Si₃N₄ &amp; AlN Profile</a></h4>
+                                    <p class="small text-muted mb-3">Vacuum active brazing specs (&ge;9 N/mm peel strength, 0.127–0.80 mm Cu on Si₃N₄ &amp; AlN) for 800V SiC traction drives.</p>
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="text-muted small"><i class="far fa-clock me-1"></i> 7 min read</span>
-                                        <a href="./amb-ceramic-substrate.html" class="btn btn-sm btn-primary">View AMB Guide</a>
+                                        <a href="./amb-ceramic-substrate.html" class="btn btn-sm btn-primary">View Specs</a>
                                     </div>
                                 </div>
                             </article>
                         </div>
-                        <div class="col-lg-4 col-md-12">
+                        <div class="col-lg-3 col-md-6">
+                            <article class="resource-card h-100">
+                                <div class="position-relative">
+                                    <img src="img/MetalCeramics/DBC/DBC2.webp" class="resource-img" alt="AMB vs DBC Ceramic Substrates Comparison" width="400" height="200" loading="lazy">
+                                    <span class="resource-badge bg-warning text-dark">Comparison Guide</span>
+                                </div>
+                                <div class="resource-content">
+                                    <h4 class="h5 fw-bold mb-2"><a href="./amb-vs-dbc-sic-power-substrates.html" class="text-decoration-none text-dark">AMB vs. DBC for 800V SiC &amp; EV Modules</a></h4>
+                                    <p class="small text-muted mb-3">Quantitative engineering comparison: Si₃N₄/AlN AMB vs. ZTA/Al₂O₃ DBC peel strength, CTE, copper sizing &amp; finishes.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-muted small"><i class="far fa-clock me-1"></i> 9 min read</span>
+                                        <a href="./amb-vs-dbc-sic-power-substrates.html" class="btn btn-sm btn-primary">Read Guide</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
                             <article class="resource-card h-100">
                                 <div class="position-relative">
                                     <img src="img/Factory/factory3.webp" class="resource-img" alt="EV Inverter Ceramic Substrates" width="400" height="200" loading="lazy">
@@ -588,7 +648,7 @@
                                 </div>
                                 <div class="resource-content">
                                     <h4 class="h5 fw-bold mb-2"><a href="./power-electronics-ceramic-substrates.html" class="text-decoration-none text-dark">Power Electronics &amp; EV Inverters Pillar Guide</a></h4>
-                                    <p class="small text-muted mb-3">Engineering design guide selecting between DBC (Al₂O₃/ZTA/AlN) and AMB (Si₃N₄/AlN) for 800V SiC/GaN traction inverters, heavy copper ampacity, and isolation.</p>
+                                    <p class="small text-muted mb-3">Architecture selection between DBC and AMB for 800V SiC/GaN traction inverters, DC fast chargers &amp; high-voltage isolation.</p>
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="text-muted small"><i class="far fa-clock me-1"></i> 11 min read</span>
                                         <a href="./power-electronics-ceramic-substrates.html" class="btn btn-sm btn-primary">Read Guide</a>
@@ -641,14 +701,30 @@
                     </div>
                 </div>
 
-                <!-- Section 4: Materials & Processing -->
+                <!-- Section 4: Materials & Structural Ceramics -->
                 <div>
                     <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-4">
-                        <h3 class="h4 fw-bold text-secondary mb-0"><i class="fas fa-gem me-2"></i>4. Ceramic Materials & Secondary Processing Guides</h3>
-                        <a href="./bare-ceramic-substrates.html" class="btn btn-outline-secondary btn-sm">Bare Ceramic Profile &rarr;</a>
+                        <h3 class="h4 fw-bold text-secondary mb-0"><i class="fas fa-gem me-2"></i>4. Ceramic Materials, Structural Ceramics &amp; Processing Guides</h3>
+                        <a href="./bare-ceramic-substrates.html" class="btn btn-outline-secondary btn-sm">Bare &amp; Structural Profile &rarr;</a>
                     </div>
                     <div class="row g-4">
-                        <div class="col-lg-6">
+                        <div class="col-lg-4 col-md-6">
+                            <article class="resource-card h-100">
+                                <div class="position-relative">
+                                    <img src="img/BareCeramic/AlN/AlN1.webp" class="resource-img" alt="Precision Structural Ceramics AN-170 AN-200 AN-230 CIM CIP" width="400" height="200" loading="lazy">
+                                    <span class="resource-badge">Structural Ceramics</span>
+                                </div>
+                                <div class="resource-content">
+                                    <h4 class="h5 fw-bold mb-2"><a href="./precision-structural-ceramics-aln-cim-cip.html" class="text-decoration-none text-dark">Structural Ceramics: AlN (AN-170/200/230), Powders, CIM &amp; CIP</a></h4>
+                                    <p class="small text-muted mb-3">Fujian AlN powder &amp; ceramic grades, Dry Pressing, CIM ESS pad rings, and CIP plates up to 370 mm for PVD/CVD/ALD &amp; medical heaters.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-muted small"><i class="far fa-clock me-1"></i> 8 min read</span>
+                                        <a href="./precision-structural-ceramics-aln-cim-cip.html" class="btn btn-sm btn-primary">Read Guide</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
                             <article class="resource-card h-100">
                                 <div class="position-relative">
                                     <img src="img/BareCeramic/Alumina/Alumina4.webp" class="resource-img" alt="Bare Ceramic Substrates for Laser Diodes" width="400" height="200" loading="lazy">
@@ -656,7 +732,7 @@
                                 </div>
                                 <div class="resource-content">
                                     <h4 class="h5 fw-bold mb-2"><a href="./bare-ceramic-substrates-explained.html" class="text-decoration-none text-dark">Bare Ceramic Substrates Explained</a></h4>
-                                    <p class="small text-muted mb-3">Comprehensive material comparison: 96% Al₂O₃ vs 99.6% Al₂O₃ vs AlN (≥170 W/m·K) vs Si₃N₄, laser contouring tolerances (±0.05 mm), and double-side polishing (Ra &lt; 0.05 µm).</p>
+                                    <p class="small text-muted mb-3">Material comparison across 96%/99.6% Al₂O₃, AlN (&ge;170 W/m·K), Si₃N₄ &amp; ZrO₂, laser tolerances (&plusmn;0.05 mm), and Ra &le; 0.05 µm polishing.</p>
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="text-muted small"><i class="far fa-clock me-1"></i> 6 min read</span>
                                         <a href="./bare-ceramic-substrates-explained.html" class="btn btn-sm btn-primary">Read Guide</a>
@@ -664,7 +740,7 @@
                                 </div>
                             </article>
                         </div>
-                        <div class="col-lg-6">
+                        <div class="col-lg-4 col-md-12">
                             <article class="resource-card h-100">
                                 <div class="position-relative">
                                     <img src="img/FeaturedProducts/FeaturedProducts3.webp" class="resource-img" alt="Ceramic Metallization Process Diagram" width="400" height="200" loading="lazy">
@@ -672,7 +748,7 @@
                                 </div>
                                 <div class="resource-content">
                                     <h4 class="h5 fw-bold mb-2"><a href="./ceramic-metallization-processes.html" class="text-decoration-none text-dark">Ceramic Metallization Processes Compared</a></h4>
-                                    <p class="small text-muted mb-3">Comparative analysis of Thin Film PVD, Thick Film screen printing, Direct Bonded Copper (DBC), and Direct Plated Copper (DPC) metallization mechanisms and adhesion physics.</p>
+                                    <p class="small text-muted mb-3">Comparative physics of Thin Film PVD, Thick Film, DBC (1065°C), DPC (20 µm), and Active Metal Brazing (AMB, &ge;9 N/mm).</p>
                                     <div class="d-flex justify-content-between align-items-center">
                                         <span class="text-muted small"><i class="far fa-clock me-1"></i> 12 min read</span>
                                         <a href="./ceramic-metallization-processes.html" class="btn btn-sm btn-primary">Read Guide</a>
