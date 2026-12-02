@@ -143,9 +143,9 @@
         "AlN": ["0.38 mm", "0.50 mm", "0.635 mm", "1.00 mm"]
       },
       "availableCopperThicknesses": {
-        "Al2O3": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
+        "Al2O3": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm", "0.50 mm (on 0.76/1.00 mm Al₂O₃)"],
         "ZTA_HPS": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm", "0.50 mm", "0.60 mm"],
-        "AlN": ["0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
+        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
         "standardSheetOptions": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm"]
       },
       "surfaceFinishes": [
@@ -190,8 +190,8 @@
         "Si3N4": ["0.25 mm", "0.32 mm"]
       },
       "availableCopperThicknesses": {
-        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm"],
-        "Si3N4": ["0.20 mm", "0.30 mm", "0.40 mm", "0.80 mm (on 0.32 mm Si₃N₄)"]
+        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm (on 1.00 mm AlN)"],
+        "Si3N4": ["0.20 mm", "0.30 mm", "0.40 mm", "0.50 mm (on 0.32 mm Si₃N₄)", "0.80 mm (on 0.32 mm Si₃N₄)"]
       },
       "surfaceFinishes": [
         "Electroless Nickel (Ni: 3–7 µm, 6%–10% P)",
@@ -244,15 +244,36 @@
       ]
     },
     "bareCeramics": {
-      "name": "Bare Ceramic Substrates",
-      "positioning": "Partner-sourced technical ceramic raw plates with in-house precision laser cutting, CNC diamond grinding, polishing, and ultrasonic cleaning.",
+      "name": "Bare Ceramic Substrates, AlN Powders & Precision Structural Ceramics",
+      "positioning": "Qualified technical ceramic raw plates, AlN powders (AN-170/AN-200/AN-230 grades), and Dry-Pressed, CIM, and CIP structural components up to 370 mm diameter with CNC grinding, laser cutting, polishing (Ra ≤ 0.05 µm), and ultrasonic cleaning.",
       "capacity": "Capacity: up to 500,000 bare ceramic substrates per month",
+      "alnGrades": [
+        "AN-170 (170 W/m·K)",
+        "AN-200 (200 W/m·K)",
+        "AN-230 (230 W/m·K)",
+        "High-purity AlN Ceramic Powders"
+      ],
+      "formingProcesses": [
+        "Tape Casting (thin substrates)",
+        "Dry Pressing (insulating spacers, stepped rings, heat-spreader blocks)",
+        "Ceramic Injection Molding / CIM (complex 3D net-shape volume parts, ESS battery AlN pad rings)",
+        "Cold Isostatic Pressing / CIP (600 × 1,000 mm chamber; plates up to 370 mm dia., 99% purity, 0.02 mm flatness, 0.03 mm parallelism)"
+      ],
+      "structuralProducts": [
+        "AlN Heating Plates (medical scanning & thermal testing)",
+        "AlN Heater Shafts (PVD, CVD, ALD & Etch wafer processing tools)",
+        "AlN Evaporation Crucibles (PVD thin-film metal evaporation)",
+        "AlN Ceramic Pad Rings (CIM-molded for Energy Storage Battery / ESS modules)",
+        "AlN Insulating Plates (high-power IGBT modules)",
+        "Electrostatic & Vacuum Ceramic Chucks, Flip-Chip Bonding Heaters, OLED Evaporation Fixtures"
+      ],
       "materials": [
-        "Alumina (Al₂O₃ 96% and 99.6%)",
-        "Aluminum Nitride (AlN, thermal conductivity ≥170 W/m·K)",
-        "Silicon Nitride (Si₃N₄, high fracture toughness and flexural strength)",
+        "Alumina (Al₂O₃ 96% and 99.6%, Ra 0.05–0.1 µm)",
+        "Zirconia-Toughened Alumina (ZTA)",
+        "Aluminum Nitride (AlN AN-170/AN-200/AN-230, 170–230 W/m·K & raw powders)",
+        "Silicon Nitride (Si₃N₄, high fracture toughness 6.0–7.0 MPa·m¹/²)",
         "Silicon Carbide (SiC, extreme hardness and thermal conductivity)",
-        "Zirconia (ZrO₂ / Y-TZP, high mechanical strength and wear resistance)"
+        "Zirconia (ZrO₂ / Y-TZP, flexural strength ≥1,000 MPa)"
       ]
     }
   },
