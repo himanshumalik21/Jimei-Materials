@@ -535,6 +535,13 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
   border-bottom: 2px solid var(--jm-border);
 }
 
+.jm-spec-table thead.table-dark th,
+.jm-spec-table tr.table-dark th {
+  background-color: var(--jm-navy) !important;
+  color: #ffffff !important;
+  border-bottom: 2px solid var(--jm-navy-light);
+}
+
 .jm-spec-table td {
   padding: 0.85rem 1rem;
   border-bottom: 1px solid var(--jm-border);
