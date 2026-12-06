@@ -50,28 +50,6 @@
 <priority>0.90</priority>
 </url>
 
-<!-- Process -> Capability -> Quality Industrial Hierarchy -->
-<url>
-<loc>https://jimei-materials.com/manufacturing.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.90</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/capabilities.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.90</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/quality.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.90</priority>
-</url>
-
 <!-- Precision Ceramic Products & Guides -->
 <url>
 <loc>https://jimei-materials.com/precision-ceramic-products.html</loc>
@@ -143,56 +121,6 @@
 <lastmod>2026-09-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
-</url>
-
-<!-- Applications Architecture -->
-<url>
-<loc>https://jimei-materials.com/applications.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.95</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/semiconductor-advanced-packaging.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/power-electronics-ceramic-substrates.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/rf-microwave-ceramic-substrates.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/optoelectronics-laser-submounts.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/thermoelectric-tec-ceramic-substrates.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
-</url>
-
-<url>
-<loc>https://jimei-materials.com/htcc-hermetic-packages.html</loc>
-<lastmod>2026-09-29</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.85</priority>
 </url>
 
 <!-- Technical Applications -->

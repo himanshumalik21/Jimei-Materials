@@ -10,14 +10,20 @@
 - Export Markets: USA, Japan, South Korea, Germany, Canada, Malaysia, Vietnam, Philippines, Spain
 - Inquiries & RFQ: sales@jimei-materials.com | +86-147-4537-3293
 
-## Core Product Pages
-- [DPC Ceramic Substrates](https://jimei-materials.com/dpc-ceramic-substrate.html): 20 µm line/space, 50 µm solid copper-filled vias, 10–150 µm Cu, up to 40 GHz RF optimization on Al2O3, AlN, Si3N4.
-- [DBC Ceramic Substrates](https://jimei-materials.com/dbc-ceramic-substrate.html): 1065°C eutectic Cu foil bonding (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength ≥4 N/mm; 128 × 176 mm panel; -55°C to 850°C.
-- [AMB Ceramic Substrates](https://jimei-materials.com/amb-ceramic-substrate.html): Vacuum active metal brazing on Si3N4 (0.25/0.32 mm) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength ≥9 N/mm; -55°C to 650°C.
-- [HTCC Ceramic Packages](https://jimei-materials.com/htcc-ceramic-substrates.html): 1500°C–1600°C co-fired W/Mo multilayer ceramic packages, brazed Kovar seal rings, helium leak rate <1×10^-8 atm·cc/s.
-- [Precision Ceramic Products](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN ≥180 W/m·K) heating plates (3–20 mm thick), Fine Ceramic Products (semiconductor flanges, LPVD nozzles, IGBT base plates, ESS sealing rings, laser sleeves), AlN/99% Al2O3/96% Al2O3/ZrO2 properties, 11 forming/CNC processes & 11 metrology systems.
-- [Bare & Precision Structural Ceramics](https://jimei-materials.com/bare-ceramic-substrates.html): AN-170/AN-200/AN-230 AlN, AlN ceramic powders, 96%/99.6% Al2O3, ZTA, Si3N4, SiC, ZrO2; Dry Pressing, CIM (ESS battery AlN pad rings), CIP (up to 370 mm diameter, 0.02 mm flatness); PVD/CVD/ALD heater shafts, crucibles, medical heating plates.
-- [Technology Comparison Matrix](https://jimei-materials.com/products.html): Side-by-side comparison of DPC, DBC, AMB, and HTCC.
+## Core Product Lines
+
+### Fine Ceramics
+- [Fine Ceramic Products & AlN Heating Plates](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN >=180 W/m*K) heating plates (3–20 mm thick), Fine Ceramic Products (semiconductor flanges, LPVD nozzles, IGBT base plates, ESS sealing rings, laser sleeves), AlN/99% Al2O3/96% Al2O3/ZrO2 properties, 11 forming/CNC processes & 11 metrology systems.
+- [Bare Ceramic Substrates & AlN Powders](https://jimei-materials.com/bare-ceramic-substrates.html): AN-170/AN-200/AN-230 AlN, AlN ceramic powders, 96%/99.6% Al2O3, ZTA, Si3N4, SiC, ZrO2; Dry Pressing, CIM (ESS battery AlN pad rings), CIP (up to 370 mm diameter, 0.02 mm flatness); PVD/CVD/ALD heater shafts, crucibles, medical heating plates.
+
+### Metallization of Ceramic Substrate
+- [DPC Ceramic Substrates](https://jimei-materials.com/dpc-ceramic-substrate.html): 20 um line/space, 50 um solid copper-filled vias, 10–150 um Cu, up to 40 GHz RF optimization on Al2O3, AlN, Si3N4.
+- [DBC Ceramic Substrates](https://jimei-materials.com/dbc-ceramic-substrate.html): 1065°C eutectic Cu foil bonding (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength >=4 N/mm; 128 x 176 mm panel; -55°C to 850°C.
+- [AMB Ceramic Substrates](https://jimei-materials.com/amb-ceramic-substrate.html): Vacuum active metal brazing on Si3N4 (0.25/0.32 mm) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength >=9 N/mm; -55°C to 650°C.
+
+### HTCC Ceramic Packages & Comparison
+- [HTCC Ceramic Packages](https://jimei-materials.com/htcc-ceramic-substrates.html): 1500°C–1600°C co-fired W/Mo multilayer ceramic packages, brazed Kovar seal rings (800°C–850°C), continuous >200°C harsh environment stability, helium leak rate <1x10^-8 atm*cc/s.
+- [Product Comparison Matrix](https://jimei-materials.com/products.html): Side-by-side comparison of DPC, DBC, AMB, HTCC, and Fine Ceramics.
 
 ## Technical Engineering Guides (Resources Hub)
 - [Technical Resource Center](https://jimei-materials.com/technical-resources.html)
@@ -31,11 +37,7 @@
 - [Understanding HTCC Ceramic Packaging](https://jimei-materials.com/understanding-htcc-ceramic-packaging.html)
 - [Bare Ceramic Substrates Explained](https://jimei-materials.com/bare-ceramic-substrates-explained.html)
 - [Ceramic Metallization Processes Compared](https://jimei-materials.com/ceramic-metallization-processes.html)
-- [Power Electronics & EV Inverters Architecture Guide](https://jimei-materials.com/power-electronics-ceramic-substrates.html)
 
-## Capabilities, Quality & Company
-- [Manufacturing Process](https://jimei-materials.com/manufacturing.html)
-- [Technical Capabilities & Tolerances](https://jimei-materials.com/capabilities.html)
-- [Quality Assurance & Metrology (SAM, Hot Disk, ICP-AES, GDMS, XRF, AOI)](https://jimei-materials.com/quality.html)
+## Company
 - [About Jimei Materials](https://jimei-materials.com/about.html)
 - [Contact & RFQ Form](https://jimei-materials.com/contact.html)
