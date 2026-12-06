@@ -13,7 +13,7 @@
 ## Core Product Lines
 
 ### Ceramic Powder & Ceramic Substrate
-- [Ceramic Powder (AlN & Technical Grades)](https://jimei-materials.com/bare-ceramic-substrates.html#ceramic-powder): High-purity in-house Aluminum Nitride (AlN) ceramic powders and technical oxide formulations for tape casting, sintering, and TIM fillers.
+- [Ceramic Powder (AlN High-Purity, Granulated & Spherical Fillers)](https://jimei-materials.com/ceramic-powder.html): Automated carbothermal reduction & SHS AlN synthesis (1,000 tons/yr): High-Purity H-E/H-G/H-B (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm), Granulation HGS-80 (5 wt% Y2O3, D50 80–90 um), and Spherical Filler F10–F150 (5–155 um).
 - [Ceramic Substrate (Bare AlN, Al2O3, ZTA, Si3N4, SiC, ZrO2)](https://jimei-materials.com/bare-ceramic-substrates.html): AN-170/AN-200/AN-230 AlN, 96%/99.6% Al2O3, ZTA, Si3N4, SiC, ZrO2 uncoated wafers and blanks; Dry Pressing, CIM, CIP up to 370 mm diameter, 0.02 mm flatness, Ra <= 0.05 um.
 
 ### Fine Ceramics
