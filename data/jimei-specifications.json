@@ -3,7 +3,6 @@
   "company": {
     "name": "Jimei Materials Co., Ltd.",
     "legalNameEn": "Jimei Materials Co., Ltd.",
-    "establishedYear": 2016,
     "positioning": "Advanced Metallized Ceramics Manufacturer (DPC, DBC, AMB & HTCC)",
     "technologies": [
       "DPC",
@@ -15,23 +14,72 @@
       "skilledProfessionals": "250+",
       "countriesServed": "30+",
       "projectsCompleted": "5,000+",
-      "establishedStatement": "Established in 2016",
       "automotivePartnerships": "Experience supporting Tier-1 automotive supply chains"
     },
     "targetExportMarkets": [
-      { "country": "United States", "code": "US", "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)", "hubs": "Silicon Valley, Austin, Dallas, Phoenix, Boston" },
-      { "country": "Japan", "code": "JP", "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)", "hubs": "Tokyo, Osaka, Kyushu" },
-      { "country": "South Korea", "code": "KR", "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)", "hubs": "Seoul, Pangyo, Gyeonggi-do" },
-      { "country": "Germany", "code": "DE", "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)", "hubs": "Munich, Stuttgart, Dresden Silicon Saxony" },
-      { "country": "Canada", "code": "CA", "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)", "hubs": "Ontario Tech Corridor, Vancouver" },
-      { "country": "Malaysia", "code": "MY", "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)", "hubs": "Penang, Kulim Hi-Tech Park OSAT Hubs" },
-      { "country": "Vietnam", "code": "VN", "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)", "hubs": "Bac Ninh, Hanoi, Saigon Hi-Tech Park" },
-      { "country": "Philippines", "code": "PH", "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)", "hubs": "Cavite, Laguna, Clark Semiconductor Parks" },
-      { "country": "Spain", "code": "ES", "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)", "hubs": "Barcelona, Madrid Power Electronics Corridors" }
+      {
+        "country": "United States",
+        "code": "US",
+        "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)",
+        "hubs": "Silicon Valley, Austin, Dallas, Phoenix, Boston"
+      },
+      {
+        "country": "Japan",
+        "code": "JP",
+        "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)",
+        "hubs": "Tokyo, Osaka, Kyushu"
+      },
+      {
+        "country": "South Korea",
+        "code": "KR",
+        "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)",
+        "hubs": "Seoul, Pangyo, Gyeonggi-do"
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)",
+        "hubs": "Munich, Stuttgart, Dresden Silicon Saxony"
+      },
+      {
+        "country": "Canada",
+        "code": "CA",
+        "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)",
+        "hubs": "Ontario Tech Corridor, Vancouver"
+      },
+      {
+        "country": "Malaysia",
+        "code": "MY",
+        "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)",
+        "hubs": "Penang, Kulim Hi-Tech Park OSAT Hubs"
+      },
+      {
+        "country": "Vietnam",
+        "code": "VN",
+        "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)",
+        "hubs": "Bac Ninh, Hanoi, Saigon Hi-Tech Park"
+      },
+      {
+        "country": "Philippines",
+        "code": "PH",
+        "leadTimeAir": "2-4 business days (est. air courier transit, subject to customs)",
+        "hubs": "Cavite, Laguna, Clark Semiconductor Parks"
+      },
+      {
+        "country": "Spain",
+        "code": "ES",
+        "leadTimeAir": "3-5 business days (est. air courier transit, subject to customs)",
+        "hubs": "Barcelona, Madrid Power Electronics Corridors"
+      }
     ],
     "exportCompliance": {
       "packaging": "JEDEC J-STD-033 compliant vacuum-sealed moisture barrier ESD bags with desiccant & humidity indicator cards",
-      "incoterms": ["EXW", "FOB Shenzhen/Hong Kong", "CIF", "DAP"],
+      "incoterms": [
+        "EXW",
+        "FOB Shenzhen/Hong Kong",
+        "CIF",
+        "DAP"
+      ],
       "documentation": "Lot Certificate of Analysis (COA), XRF plating thickness verification, 100% electrical test reports"
     },
     "certifications": [
@@ -139,15 +187,61 @@
         "Aluminum Nitride (AlN)"
       ],
       "availableCeramicThicknesses": {
-        "Al2O3": ["0.25 mm (standard sheet)", "0.32 mm", "0.38 mm", "0.50 mm", "0.635 mm", "0.76 mm", "0.89 mm", "1.00 mm"],
-        "ZTA_HPS": ["0.25 mm (standard sheet)", "0.32 mm", "0.38 mm (standard sheet)"],
-        "AlN": ["0.38 mm", "0.50 mm", "0.635 mm", "1.00 mm"]
+        "Al2O3": [
+          "0.25 mm (standard sheet)",
+          "0.32 mm",
+          "0.38 mm",
+          "0.50 mm",
+          "0.635 mm",
+          "0.76 mm",
+          "0.89 mm",
+          "1.00 mm"
+        ],
+        "ZTA_HPS": [
+          "0.25 mm (standard sheet)",
+          "0.32 mm",
+          "0.38 mm (standard sheet)"
+        ],
+        "AlN": [
+          "0.38 mm",
+          "0.50 mm",
+          "0.635 mm",
+          "1.00 mm"
+        ]
       },
       "availableCopperThicknesses": {
-        "Al2O3": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm", "0.50 mm (on 0.76/1.00 mm Al₂O₃)"],
-        "ZTA_HPS": ["0.10 mm", "0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm", "0.50 mm", "0.60 mm"],
-        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm"],
-        "standardSheetOptions": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm"]
+        "Al2O3": [
+          "0.10 mm",
+          "0.127 mm",
+          "0.20 mm",
+          "0.25 mm",
+          "0.30 mm",
+          "0.40 mm",
+          "0.50 mm (on 0.76/1.00 mm Al₂O₃)"
+        ],
+        "ZTA_HPS": [
+          "0.10 mm",
+          "0.127 mm",
+          "0.20 mm",
+          "0.25 mm",
+          "0.30 mm",
+          "0.40 mm",
+          "0.50 mm",
+          "0.60 mm"
+        ],
+        "AlN": [
+          "0.127 mm",
+          "0.20 mm",
+          "0.25 mm",
+          "0.30 mm",
+          "0.40 mm"
+        ],
+        "standardSheetOptions": [
+          "0.127 mm",
+          "0.20 mm",
+          "0.25 mm",
+          "0.30 mm"
+        ]
       },
       "surfaceFinishes": [
         "Electroless Nickel (Ni: 3–7 µm, 6%–10% P)",
@@ -187,12 +281,32 @@
         "Silicon Nitride (Si₃N₄)"
       ],
       "availableCeramicThicknesses": {
-        "AlN": ["0.38 mm", "0.50 mm", "0.635 mm", "1.00 mm"],
-        "Si3N4": ["0.25 mm", "0.32 mm"]
+        "AlN": [
+          "0.38 mm",
+          "0.50 mm",
+          "0.635 mm",
+          "1.00 mm"
+        ],
+        "Si3N4": [
+          "0.25 mm",
+          "0.32 mm"
+        ]
       },
       "availableCopperThicknesses": {
-        "AlN": ["0.127 mm", "0.20 mm", "0.25 mm", "0.30 mm", "0.40 mm (on 1.00 mm AlN)"],
-        "Si3N4": ["0.20 mm", "0.30 mm", "0.40 mm", "0.50 mm (on 0.32 mm Si₃N₄)", "0.80 mm (on 0.32 mm Si₃N₄)"]
+        "AlN": [
+          "0.127 mm",
+          "0.20 mm",
+          "0.25 mm",
+          "0.30 mm",
+          "0.40 mm (on 1.00 mm AlN)"
+        ],
+        "Si3N4": [
+          "0.20 mm",
+          "0.30 mm",
+          "0.40 mm",
+          "0.50 mm (on 0.32 mm Si₃N₄)",
+          "0.80 mm (on 0.32 mm Si₃N₄)"
+        ]
       },
       "surfaceFinishes": [
         "Electroless Nickel (Ni: 3–7 µm, 6%–10% P)",
@@ -283,11 +397,16 @@
         "diameterMm": "100–400",
         "thicknessMm": "3–20",
         "thermalConductivityWmK": "≥180",
-        "applications": ["PVD", "CVD", "ETCH", "Lithography developer tools"]
+        "applications": [
+          "PVD",
+          "CVD",
+          "ETCH",
+          "Lithography developer tools"
+        ]
       },
-      "componentFamiliesCount": 16,
       "formingAndMachiningProcessesCount": 11,
-      "metrologyInstrumentsCount": 11
+      "metrologyInstrumentsCount": 11,
+      "productLine": "Fine Ceramic Products"
     }
   },
   "prohibitedClaims": [

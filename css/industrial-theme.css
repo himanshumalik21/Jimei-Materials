@@ -3,12 +3,18 @@
    A restrained, high-precision aesthetic for advanced ceramic substrate manufacturing
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
-
 :root {
   --primary: #0f2038;
   --secondary: #0284c7;
   --accent: #ea580c;
+  --bs-primary: #0f2038;
+  --bs-primary-rgb: 15, 32, 56;
+  --bs-secondary: #475569;
+  --bs-secondary-rgb: 71, 85, 105;
+  --bs-info: #0284c7;
+  --bs-info-rgb: 2, 132, 199;
+  --bs-link-color: #0369a1;
+  --bs-link-hover-color: #0f2038;
   --light: #f8fafc;
   --dark: #0f172a;
   --jm-navy: #0f2038;
@@ -846,6 +852,43 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
   display: flex;
 }
 
+/* Harmonize Bootstrap utility classes with Jimei Brand Navy & Precision Cyan */
+.text-primary { color: var(--jm-navy) !important; }
+.text-info { color: var(--jm-cyan) !important; }
+.bg-primary { background-color: var(--jm-navy) !important; }
+.bg-primary-subtle {
+  background-color: var(--jm-tech-badge-bg) !important;
+  color: var(--jm-cyan-dark) !important;
+  border: 1px solid var(--jm-tech-badge-border);
+}
+.btn-primary {
+  background-color: var(--jm-navy) !important;
+  border-color: var(--jm-navy) !important;
+  color: #ffffff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--jm-navy-light) !important;
+  border-color: var(--jm-navy-light) !important;
+  color: #ffffff !important;
+}
+.btn-outline-primary {
+  color: var(--jm-navy) !important;
+  border-color: var(--jm-navy) !important;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary.active {
+  background-color: var(--jm-navy) !important;
+  border-color: var(--jm-navy) !important;
+  color: #ffffff !important;
+}
+.border-primary { border-color: var(--jm-cyan) !important; }
+
+section[id] {
+  scroll-margin-top: 120px;
+}
+
 /* Responsive adjustments */
 @media (max-width: 991.98px) {
   .jm-hero,
@@ -856,5 +899,8 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
   }
   .navbar-jm .nav-link {
     padding: 0.65rem 0.5rem !important;
+  }
+  section[id] {
+    scroll-margin-top: 84px;
   }
 }
