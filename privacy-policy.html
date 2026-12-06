@@ -288,39 +288,56 @@
     <a href="#main-content" class="skip-to-content visually-hidden-focusable">Skip to main content</a>
 
     <!-- Navigation - Consistent with other pages -->
+        <!-- Topbar -->
+    <div class="jm-topbar py-1 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fas fa-check-circle text-info me-1"></i> ISO 9001 &amp; ISO 14001 Certified Ceramic Substrate Manufacturer</span>
+                <span><i class="fas fa-microchip text-info me-1"></i> Specializing in DPC, DBC, AMB, HTCC &amp; Precision Ceramics</span>
+            </div>
+            <div>
+                <a href="mailto:sales@jimei-materials.com" class="me-3"><i class="fas fa-envelope text-info me-1"></i> sales@jimei-materials.com</a>
+                <a href="tel:+8614745373293"><i class="fas fa-phone-alt text-info me-1"></i> +86-147-4537-3293</a>
+            </div>
+        </div>
+    </div>
+
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg navbar-light navbar-jm sticky-top">
         <div class="container">
             <a class="navbar-brand" href="./index.html" aria-label="Jimei Materials Home">
                 <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials Logo" width="110" height="52" class="navbar-logo">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" 
-                    aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
+
             <div class="collapse navbar-collapse" id="navbarMain">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="techDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Technologies</a>
                         <ul class="dropdown-menu" aria-labelledby="techDropdown">
-                            <li><a class="dropdown-item d-flex justify-content-between align-items-center" href="./dpc-ceramic-substrate.html">Direct Plated Copper (DPC)</a></li>
+                            <li><a class="dropdown-item" href="./dpc-ceramic-substrate.html">Direct Plated Copper (DPC)</a></li>
                             <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">Direct Bonded Copper (DBC)</a></li>
                             <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">Active Metal Brazing (AMB)</a></li>
-                                                        <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">High-Temp Co-Fired (HTCC)</a></li>
+                            <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">High-Temp Co-Fired (HTCC)</a></li>
                             <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./precision-ceramic-products.html">Precision Ceramic Products</a></li>
                             <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Bare Ceramic Substrates</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="appDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Applications</a>
                         <ul class="dropdown-menu" aria-labelledby="appDropdown">
-                            <li><a class="dropdown-item" href="./applications.html"><i class="fas fa-th-large me-2 text-primary"></i><strong>Applications Hub</strong><br><small class="text-muted">Overview & Matrix</small></a></li>
+                            <li><a class="dropdown-item" href="./applications.html"><i class="fas fa-th-large me-2 text-primary"></i><strong>Applications Hub</strong><br><small class="text-muted">Overview &amp; Matrix</small></a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="./semiconductor-advanced-packaging.html"><i class="fas fa-microchip me-2 text-primary"></i>Semiconductor Packaging</a></li>
-                            <li><a class="dropdown-item" href="./power-electronics-ceramic-substrates.html"><i class="fas fa-charging-station me-2 text-primary"></i>Power Electronics & EV</a></li>
-                            <li><a class="dropdown-item" href="./rf-microwave-ceramic-substrates.html"><i class="fas fa-broadcast-tower me-2 text-primary"></i>RF, Microwave & mmWave</a></li>
-                            <li><a class="dropdown-item" href="./optoelectronics-laser-submounts.html"><i class="fas fa-lightbulb me-2 text-primary"></i>Laser & Optical Submounts</a></li>
+                            <li><a class="dropdown-item" href="./power-electronics-ceramic-substrates.html"><i class="fas fa-charging-station me-2 text-primary"></i>Power Electronics &amp; EV</a></li>
+                            <li><a class="dropdown-item" href="./rf-microwave-ceramic-substrates.html"><i class="fas fa-broadcast-tower me-2 text-primary"></i>RF, Microwave &amp; mmWave</a></li>
+                            <li><a class="dropdown-item" href="./optoelectronics-laser-submounts.html"><i class="fas fa-lightbulb me-2 text-primary"></i>Laser &amp; Optical Submounts</a></li>
                             <li><a class="dropdown-item" href="./thermoelectric-tec-ceramic-substrates.html"><i class="fas fa-snowflake me-2 text-primary"></i>Thermoelectric (TEC/TEG)</a></li>
                             <li><a class="dropdown-item" href="./htcc-hermetic-packages.html"><i class="fas fa-shield-alt me-2 text-primary"></i>Hermetic Packages (HTCC)</a></li>
                         </ul>
@@ -338,12 +355,19 @@
                             <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="./manufacturing.html">Manufacturing</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mfgDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Manufacturing &amp; QC</a>
+                        <ul class="dropdown-menu" aria-labelledby="mfgDropdown">
+                            <li><a class="dropdown-item" href="./manufacturing.html"><i class="fas fa-industry me-2 text-primary"></i><strong>Manufacturing Process</strong><br><small class="text-muted">How We Make It</small></a></li>
+                            <li><a class="dropdown-item" href="./capabilities.html"><i class="fas fa-sliders-h me-2 text-primary"></i><strong>Technical Capabilities</strong><br><small class="text-muted">What We Can Manufacture</small></a></li>
+                            <li><a class="dropdown-item" href="./quality.html"><i class="fas fa-shield-alt me-2 text-primary"></i><strong>Quality Assurance</strong><br><small class="text-muted">How We Verify It</small></a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a class="nav-link" href="./technical-resources.html">Resources</a></li>
                     <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
                     <li class="nav-item ms-lg-3">
-                        <a class="btn btn-jm-primary btn-sm" href="./contact.html"><i class="fas fa-file-invoice me-1"></i> Request Quote</a>
+                        <a class="btn btn-jm-primary btn-sm" href="./contact.html"><i class="fas fa-file-invoice me-1"></i> Request a Quote</a>
                     </li>
                 </ul>
             </div>
@@ -519,39 +543,42 @@
     </main>
 
     <!-- Footer -->
-    <!-- Industrial Footer -->
+        <!-- Industrial Footer -->
     <footer class="jm-footer">
         <div class="container">
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6">
                     <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="110" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
                     <p class="small text-slate-400 mb-3">
-                        Jimei Materials is a specialized manufacturer of advanced ceramic substrates and ceramic metallization solutions. We engineer precision DPC, DBC, AMB, and HTCC substrates for semiconductor packaging, power electronics, RF/microwave, and harsh-environment applications.
+                        Jimei Materials Co., Ltd. is a direct manufacturer of advanced ceramic substrates and precision structural ceramics. We engineer DPC, DBC, AMB, and HTCC metallized substrates, AlN heating plates, bare ceramic wafers, and AlN powders for semiconductor, power electronics, RF, and laser applications.
                     </p>
                     <div class="small text-slate-400">
-                        <i class="fas fa-certificate text-info me-1"></i> ISO 14001:2015 Environmental Management
+                        <i class="fas fa-certificate text-info me-1"></i> ISO 9001:2015 &amp; ISO 14001:2015 Certified
                     </div>
                 </div>
 
-                <div class="col-lg-2 col-md-6">
-                    <h5>Technologies</h5>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Products &amp; Technologies</h5>
                     <ul class="jm-footer-links">
-                        <li><a href="./dpc-ceramic-substrate.html">DPC Substrates</a></li>
-                        <li><a href="./dbc-ceramic-substrate.html">DBC Substrates</a></li>
-                        <li><a href="./amb-ceramic-substrate.html">AMB Substrates</a></li>
-                                                <li><a href="./htcc-ceramic-substrates.html">HTCC Packages</a></li>
-                        <li><a href="./bare-ceramic-substrates.html">Bare Ceramics</a></li>
+                        <li><a href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates (20 &mu;m)</a></li>
+                        <li><a href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates (Power)</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Ceramic Substrates (Si&#8323;N&#8324; &amp; AlN)</a></li>
+                        <li><a href="./htcc-ceramic-substrates.html">HTCC Hermetic Ceramic Packages</a></li>
+                        <li><a href="./precision-ceramic-products.html">Precision Ceramic Products &amp; AlN Heaters</a></li>
+                        <li><a href="./bare-ceramic-substrates.html">Bare Ceramic Substrates &amp; AlN Powders</a></li>
+                        <li><a href="./products.html">Technology Comparison Matrix</a></li>
                     </ul>
                 </div>
 
-                <div class="col-lg-3 col-md-6">
-                    <h5>Manufacturing & QC</h5>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Engineering &amp; QC</h5>
                     <ul class="jm-footer-links">
-                        <li><a href="./manufacturing.html">Manufacturing Capabilities</a></li>
-                        <li><a href="./manufacturing.html#sputtering">Thin-Film Sputtering</a></li>
-                        <li><a href="./manufacturing.html#photolithography">Photolithography (20µm)</a></li>
-                        <li><a href="./manufacturing.html#testing">100% Electrical Testing</a></li>
-                        <li><a href="./products.html">Technology Comparison Matrix</a></li>
+                        <li><a href="./manufacturing.html">Manufacturing Process</a></li>
+                        <li><a href="./capabilities.html">Technical Capabilities</a></li>
+                        <li><a href="./quality.html">Quality Assurance &amp; Metrology</a></li>
+                        <li><a href="./applications.html">Industry Applications</a></li>
+                        <li><a href="./technical-resources.html">Engineering Resource Hub</a></li>
+                        <li><a href="./about.html">About Jimei Materials</a></li>
                     </ul>
                 </div>
 
@@ -560,7 +587,7 @@
                     <div class="jm-footer-contact-item">
                         <i class="fas fa-envelope"></i>
                         <div>
-                            <div class="text-white small fw-bold">Sales & RFQ</div>
+                            <div class="text-white small fw-bold">Sales &amp; Engineering RFQ</div>
                             <a href="mailto:sales@jimei-materials.com">sales@jimei-materials.com</a>
                         </div>
                     </div>
@@ -582,7 +609,7 @@
             </div>
 
             <div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
-                <div>© 2026 Jimei Materials Co., Ltd. All Rights Reserved.</div>
+                <div>&copy; 2026 Jimei Materials Co., Ltd. All Rights Reserved.</div>
                 <div class="d-flex gap-3">
                     <a href="./privacy-policy.html">Privacy Policy</a>
                     <a href="./terms-of-service.html">Terms of Service</a>
