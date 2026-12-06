@@ -45,7 +45,9 @@ document.addEventListener("DOMContentLoaded", function () {
       const normalized = techParam.toLowerCase();
       for (const opt of techSelect.options) {
         if (opt.value && (opt.value.toLowerCase() === normalized ||
-            (normalized === "precisionceramics" && opt.value.startsWith("Precision Ceramic Products")))) {
+            (normalized === "precisionceramics" && (opt.value.startsWith("Fine Ceramics") || opt.value.startsWith("Precision Ceramic"))) ||
+            (normalized === "ceramicpowder" && opt.value.startsWith("Ceramic Powder")) ||
+            (normalized === "ceramicsubstrate" && opt.value.startsWith("Ceramic Substrate")))) {
           techSelect.value = opt.value;
           break;
         }
