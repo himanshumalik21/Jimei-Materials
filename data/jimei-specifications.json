@@ -276,6 +276,18 @@
         "Silicon Carbide (SiC, extreme hardness and thermal conductivity)",
         "Zirconia (ZrO₂ / Y-TZP, flexural strength ≥1,000 MPa)"
       ]
+    },
+    "precisionCeramics": {
+      "catalogUrl": "https://jimei-materials.com/precision-ceramic-products.html",
+      "alnHeatingPlates": {
+        "diameterMm": "100–400",
+        "thicknessMm": "3–20",
+        "thermalConductivityWmK": "≥180",
+        "applications": ["PVD", "CVD", "ETCH", "Lithography developer tools"]
+      },
+      "componentFamiliesCount": 16,
+      "formingAndMachiningProcessesCount": 11,
+      "metrologyInstrumentsCount": 11
     }
   },
   "prohibitedClaims": [

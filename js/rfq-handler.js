@@ -36,6 +36,29 @@ document.addEventListener("DOMContentLoaded", function () {
   const rfqForm = document.getElementById("rfqForm") || document.getElementById("form");
   if (!rfqForm) return;
 
+  // Pre-fill technology & product from query parameters (e.g., ?technology=PrecisionCeramics&product=...)
+  const techParam = urlParams.get("technology");
+  const productParam = urlParams.get("product");
+  if (techParam) {
+    const techSelect = rfqForm.querySelector('select[name="technology"]');
+    if (techSelect) {
+      const normalized = techParam.toLowerCase();
+      for (const opt of techSelect.options) {
+        if (opt.value && (opt.value.toLowerCase() === normalized ||
+            (normalized === "precisionceramics" && opt.value.startsWith("Precision Ceramic Products")))) {
+          techSelect.value = opt.value;
+          break;
+        }
+      }
+    }
+  }
+  if (productParam) {
+    const specsBox = rfqForm.querySelector('textarea[name="technical_specs"]');
+    if (specsBox && !specsBox.value) {
+      specsBox.value = `Product Inquiry: ${productParam.replace(/-/g, " ")}\n`;
+    }
+  }
+
   const submitBtn = rfqForm.querySelector('button[type="submit"]');
   const alertContainer = document.getElementById("rfqAlertContainer") || createAlertContainer(rfqForm);
   const pageLoadTime = Date.now();

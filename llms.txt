@@ -15,11 +15,15 @@
 - [DBC Ceramic Substrates](https://jimei-materials.com/dbc-ceramic-substrate.html): 1065°C eutectic Cu foil bonding (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength ≥4 N/mm; 128 × 176 mm panel; -55°C to 850°C.
 - [AMB Ceramic Substrates](https://jimei-materials.com/amb-ceramic-substrate.html): Vacuum active metal brazing on Si3N4 (0.25/0.32 mm) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength ≥9 N/mm; -55°C to 650°C.
 - [HTCC Ceramic Packages](https://jimei-materials.com/htcc-ceramic-substrates.html): 1500°C–1600°C co-fired W/Mo multilayer ceramic packages, brazed Kovar seal rings, helium leak rate <1×10^-8 atm·cc/s.
+- [Precision Ceramic Products](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN ≥180 W/m·K) heating plates (3–20 mm thick), 16 precision structural components (semiconductor flanges, LPVD nozzles, IGBT base plates, ESS sealing rings, laser sleeves), AlN/99% Al2O3/96% Al2O3/ZrO2 properties, 11 forming/CNC processes & 11 metrology systems.
 - [Bare & Precision Structural Ceramics](https://jimei-materials.com/bare-ceramic-substrates.html): AN-170/AN-200/AN-230 AlN, AlN ceramic powders, 96%/99.6% Al2O3, ZTA, Si3N4, SiC, ZrO2; Dry Pressing, CIM (ESS battery AlN pad rings), CIP (up to 370 mm diameter, 0.02 mm flatness); PVD/CVD/ALD heater shafts, crucibles, medical heating plates.
 - [Technology Comparison Matrix](https://jimei-materials.com/products.html): Side-by-side comparison of DPC, DBC, AMB, and HTCC.
 
 ## Technical Engineering Guides (Resources Hub)
 - [Technical Resource Center](https://jimei-materials.com/technical-resources.html)
+- [AlN Ceramic Heating Plates for PVD, CVD & Etch Equipment](https://jimei-materials.com/aln-heating-plates-semiconductor-pvd-cvd-etch.html)
+- [AlN vs. 99% Al2O3 vs. 96% Al2O3 vs. ZrO2 Engineering Selection Guide](https://jimei-materials.com/aln-vs-alumina-vs-zirconia-precision-ceramics-guide.html)
+- [Precision Ceramic Forming, CNC Machining & Metrology Guide](https://jimei-materials.com/precision-ceramic-forming-machining-metrology-guide.html)
 - [AMB vs. DBC for 800V SiC & EV Power Modules](https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html)
 - [Precision Structural Ceramics: AlN Grades (AN-170/200/230), Powders, CIM & CIP](https://jimei-materials.com/precision-structural-ceramics-aln-cim-cip.html)
 - [Understanding DBC Substrates](https://jimei-materials.com/understanding-dbc-substrates.html)

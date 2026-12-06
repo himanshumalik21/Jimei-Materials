@@ -72,6 +72,35 @@
 <priority>0.90</priority>
 </url>
 
+<!-- Precision Ceramic Products & Guides -->
+<url>
+<loc>https://jimei-materials.com/precision-ceramic-products.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.95</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/aln-heating-plates-semiconductor-pvd-cvd-etch.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/aln-vs-alumina-vs-zirconia-precision-ceramics-guide.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/precision-ceramic-forming-machining-metrology-guide.html</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+
 <!-- Bare Ceramics -->
 <url>
 <loc>https://jimei-materials.com/bare-ceramic-substrates.html</loc>
