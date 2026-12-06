@@ -3,11 +3,9 @@
 > Direct manufacturer of metallized ceramic substrates (DPC, DBC, AMB, HTCC), technical ceramic substrates & powders (AlN AN-170/200/230, Al2O3, ZTA, Si3N4, ZrO2), and precision structural ceramics.
 
 - Website: https://jimei-materials.com/
-- Headquarters: No. 10 Meiting Road, Industrial Park, Duanzhou, Zhaoqing, Guangdong 526020, China
-- Manufacturing Subsidiaries:
-  - Shenzhen, Guangdong: Direct Plated Copper (DPC), Class 1,000/10,000 cleanrooms, laser micromachining, double-side lapping & polishing (Ra ≤ 0.05 µm)
-  - Fujian: Aluminum Nitride (AlN) Ceramic Substrates, Alumina (Al2O3) Ceramic Substrates, Fine Structural Ceramics (Dry Pressing, CIM, CIP up to 370 mm), Direct Bonded Copper (DBC), Active Metal Brazing (AMB), and Aluminum Nitride Powder
-  - Hebei: High-Temperature Co-Fired Ceramics (HTCC) multilayer hermetic packages
+- Manufacturer: Jimei Materials Co., Ltd.
+- Facility Address: First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, Guangdong 518104, China
+- Manufacturing Scope: Direct Plated Copper (DPC, Class 1,000/10,000 cleanrooms), Direct Bonded Copper (DBC), Active Metal Brazing (AMB), High-Temperature Co-Fired Ceramics (HTCC), Aluminum Nitride (AlN) & Alumina (Al2O3) Ceramic Substrates, Aluminum Nitride Powder, and Fine Structural Ceramics (Dry Pressing, CIM, CIP up to 370 mm)
 - Certifications: ISO 9001:2015, ISO 14001:2015
 - Export Markets: USA, Japan, South Korea, Germany, Canada, Malaysia, Vietnam, Philippines, Spain
 - Inquiries & RFQ: sales@jimei-materials.com | +86-147-4537-3293
