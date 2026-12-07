@@ -14,7 +14,7 @@
 
 ### Ceramic Powder & Ceramic Substrate
 - [Ceramic Powder (AlN High-Purity, Granulated & Spherical Fillers)](https://jimei-materials.com/ceramic-powder.html): Automated carbothermal reduction & SHS AlN synthesis (1,000 tons/yr): High-Purity H-E/H-G/H-B (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm), Granulation HGS-80 (5 wt% Y2O3, D50 80–90 um), and Spherical Filler F10–F150 (5–155 um).
-- [Ceramic Substrate (Bare AlN, Al2O3, ZTA, Si3N4, SiC, ZrO2)](https://jimei-materials.com/bare-ceramic-substrates.html): AN-170/AN-200/AN-230 AlN, 96%/99.6% Al2O3, ZTA, Si3N4, SiC, ZrO2 uncoated wafers and blanks; Dry Pressing, CIM, CIP up to 370 mm diameter, 0.02 mm flatness, Ra <= 0.05 um.
+- [Ceramic Substrate (AlN-170/200/230, 96%/99.6% Al2O3, ZTA, Si3N4)](https://jimei-materials.com/bare-ceramic-substrates.html): Tape-cast (0.15–2.0 mm) and dry-pressed (up to phi 300 mm, 1.5–20 mm) AlN-170/200/230 (LFA 203.8 & 232.1 W/m*K), 96%/99.6% Al2O3, ZTA (>=600 MPa), and Si3N4 (>=700 MPa, 0.2–0.32 mm) ceramic substrates with Ra <= 0.03 um optical polish and ±0.02 mm laser micro-via drilling.
 
 ### Fine Ceramics
 - [Fine Ceramics (AlN Heating Plates & Structural Parts)](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN >=180 W/m*K) heating plates (3–20 mm thick), Fine Ceramic Products (semiconductor flanges, LPVD nozzles, IGBT base plates, ESS sealing rings, laser sleeves), AlN/99% Al2O3/96% Al2O3/ZrO2 properties, 11 forming/CNC processes & 11 metrology systems.
