@@ -909,6 +909,15 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
   box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
 }
 
+.jm-icon-box-3x {
+  width: 96px;
+  height: 96px;
+  border-radius: 18px;
+  font-size: 3rem;
+  border-width: 2px;
+  box-shadow: 0 6px 16px rgba(2, 132, 199, 0.1);
+}
+
 section[id] {
   scroll-margin-top: 120px;
 }
