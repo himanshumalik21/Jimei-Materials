@@ -57,6 +57,18 @@
       });
     });
 
+    // 4. Track Engineering FAQ Accordion Expansion for Content Intent Insights
+    document.querySelectorAll(".accordion-button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.classList.contains("collapsed")) {
+          sendEvent("faq_expand", {
+            question: (btn.textContent || "").trim().slice(0, 100),
+            source_page: pagePath
+          });
+        }
+      });
+    });
+
     // 4. Scroll Depth Milestones (50% and 90%) for content optimization auditing
     var fired50 = false;
     var fired90 = false;

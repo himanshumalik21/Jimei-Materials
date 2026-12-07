@@ -885,6 +885,30 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
 }
 .border-primary { border-color: var(--jm-cyan) !important; }
 
+/* Standardized Feature & Application Icon Boxes */
+.jm-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--jm-tech-badge-bg);
+  border: 1px solid var(--jm-tech-badge-border);
+  color: var(--jm-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.jm-icon-box-2x {
+  width: 76px;
+  height: 76px;
+  border-radius: 14px;
+  font-size: 2rem;
+  border-width: 1.5px;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
+}
+
 section[id] {
   scroll-margin-top: 120px;
 }
@@ -902,5 +926,16 @@ section[id] {
   }
   section[id] {
     scroll-margin-top: 84px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .jm-hero h1 {
+    font-size: 1.85rem;
+  }
+  .jm-spec-table th,
+  .jm-spec-table td {
+    padding: 0.65rem 0.6rem;
+    font-size: 0.8rem;
   }
 }

@@ -27,6 +27,9 @@
     <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
     <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
 
+    <!-- Preload Hero Image for LCP -->
+    <link rel="preload" as="image" href="img/powder/aln_powder_hero.webp" fetchpriority="high">
+
     <!-- Fonts & CSS (Jimei Materials Design System) -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -103,6 +106,10 @@
                     "@type": "Brand",
                     "name": "Jimei Materials"
                 },
+                "manufacturer": {
+                    "@id": "https://jimei-materials.com/#organization"
+                },
+                "category": "Technical Ceramics / Aluminum Nitride Powders",
                 "image": "https://jimei-materials.com/img/powder/aln_powder_hero.webp",
                 "description": "High-purity Aluminum Nitride (AlN) powders (H-E, H-G, H-B), 5 wt% Y2O3 granulation powder (HGS-80), and spherical AlN filler powders (F10–F150) for tape-cast ceramic substrates, electrostatic chucks, and thermally conductive TIMs.",
                 "material": "Aluminum Nitride (AlN)"
@@ -115,7 +122,15 @@
                         "name": "What is the difference between High-Purity AlN (H-E, H-G, H-B), Granulation Powder (HGS-80), and Spherical Filler Powder (F10–F150)?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "H-E, H-G, and H-B are fine sub-micron/micron High-Purity AlN powders (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm) engineered for high-thermal-conductivity AlN ceramic substrates and transparent ceramics. HGS-80 is spray-granulated AlN pre-compounded with 5 wt% Y2O3 sintering aid (D50 80–90 um) for electrostatic chucks (ESC) and dry pressing. F10–F150 are spherical/near-spherical AlN filler powders (D50 5–155 um) engineered for high loading in TIM silicone pads, epoxy molding compounds, and thermally conductive plastics."
+                            "text": "H-E, H-G, and H-B are fine 1.2–1.5 um High-Purity AlN powders (O < 0.75–0.90 wt%, Fe < 5–30 ppm) engineered for high-thermal-conductivity AlN ceramic substrates and transparent ceramics. HGS-80 is spray-granulated AlN pre-compounded with 5 wt% Y2O3 sintering aid (D50 80–90 um, Hall flow < 100 s/50g) for electrostatic chucks (ESC) and dry pressing. F10–F150 are spherical/near-spherical AlN filler powders (D50 5–155 um) engineered for high packing fraction in TIM silicone pads, epoxy molding compounds, and thermally conductive plastics."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Why does oxygen and iron purity matter in Aluminum Nitride (AlN) ceramic powder?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Dissolved lattice oxygen creates aluminum vacancies inside AlN grains that strongly scatter phonons and reduce thermal conductivity, while trace Fe and Si metals compromise dielectric breakdown voltage and wafer-chamber purity. Jimei Materials H-E grade limits oxygen below 0.75 wt% and iron below 5 ppm, enabling 170–230 W/m·K sintered thermal conductivity."
                         }
                     },
                     {
@@ -123,7 +138,15 @@
                         "name": "How are Jimei Materials AlN ceramic powders synthesized and quality verified?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Jimei Materials synthesizes AlN powder using automated carbothermal reduction and self-propagating high-temperature synthesis (SHS) followed by closed-loop airflow milling, supporting 1,000 tons/year of high-purity AlN powder. Every production lot is tested via ICP spectrometry, Oxygen/Nitrogen/Hydrogen (O/N/H) analyzer, Carbon-Sulfur analyzer, laser particle size analyzer, and BET specific surface area instrumentation."
+                            "text": "Jimei Materials synthesizes AlN powder using automated carbothermal reduction and self-propagating high-temperature synthesis (SHS) followed by closed-loop airflow milling, supporting 1,000 tons/year of high-purity AlN powder. Every production lot is tested via ICP spectrometry, O/N/H analyzer, Carbon-Sulfur analyzer, laser particle size analyzer, and BET specific surface area instrumentation."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can Spherical AlN Filler grades (F10–F150) be blended for high TIM thermal conductivity?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Combining coarse spherical grades (such as F80, F100, or F150) with medium (F30, F50) and fine (F10) fractions increases total volume solids loading in silicone gels, thermal gap pads, and epoxy molding compounds while keeping viscosity manageable for dispensing and molding."
                         }
                     }
                 ]
@@ -230,7 +253,7 @@
                     </div>
                     <div class="col-lg-5">
                         <div class="bg-white rounded shadow p-2">
-                            <img src="img/powder/aln_powder_hero.webp" alt="Aluminum Nitride (AlN) ceramic powder and microscopic grain morphology across H-series, HGS-80, and F-series grades" class="img-fluid rounded" width="1200" height="920" fetchpriority="high">
+                            <img src="img/powder/aln_powder_hero.webp" alt="Aluminum Nitride (AlN) ceramic powder and microscopic grain morphology across H-series, HGS-80, and F-series grades" class="img-fluid rounded" width="1200" height="920" fetchpriority="high" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -298,79 +321,67 @@
                     </table>
                 </div>
 
-                <!-- 8 Application Sector Cards -->
+                <!-- Uniform 8 Application Sector Cards with Centered 2X Icons -->
                 <div class="row g-4">
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card h-100">
-                            <div class="p-3 bg-white border-bottom text-center" style="height: 170px;">
-                                <img src="img/BareCeramic/AlN/AlN1.webp" alt="High thermal conductivity AlN ceramic substrates sintered from H-E/H-G powder" class="img-fluid h-100" style="object-fit: contain;" width="700" height="700" loading="lazy">
-                            </div>
-                            <div class="p-3">
-                                <h3 class="h6 fw-bold mb-1">AlN Ceramic Substrates</h3>
-                                <p class="small text-muted mb-0">Tape-cast &amp; sintered AlN wafers (170&ndash;230 W/m&middot;K) for DPC, DBC, and AMB power &amp; RF electronics.</p>
-                            </div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: AlN Ceramic Substrates">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-layer-group"></i></div>
+                            <h3 class="h6 fw-bold mb-2">AlN Ceramic Substrates</h3>
+                            <p class="small text-muted mb-0">Tape-cast &amp; sintered AlN wafers (170&ndash;230 W/m&middot;K) for DPC, DBC, and AMB power &amp; RF electronics.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card h-100">
-                            <div class="p-3 bg-white border-bottom text-center" style="height: 170px;">
-                                <img src="img/precision-ceramics/intro_heating_plate.webp" alt="AlN ceramic heating plates and semiconductor chamber heaters" class="img-fluid h-100" style="object-fit: contain;" width="1020" height="930" loading="lazy">
-                            </div>
-                            <div class="p-3">
-                                <h3 class="h6 fw-bold mb-1">Heating Plates &amp; Heaters</h3>
-                                <p class="small text-muted mb-0">Uniform-grain AlN heaters &amp; 100&ndash;400 mm wafer heating plates for PVD, CVD, and etch equipment.</p>
-                            </div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Heating Plates & Heaters">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-fire-alt"></i></div>
+                            <h3 class="h6 fw-bold mb-2">Heating Plates &amp; Heaters</h3>
+                            <p class="small text-muted mb-0">Uniform-grain AlN heaters &amp; 100&ndash;400 mm wafer heating plates for PVD, CVD, and etch equipment.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card h-100">
-                            <div class="p-3 bg-white border-bottom text-center" style="height: 170px;">
-                                <img src="img/powder/aln_structural_parts.webp" alt="Dry-pressed and CIP machined AlN structural components" class="img-fluid h-100 w-100" style="object-fit: cover; border-radius: 6px;" width="1200" height="750" loading="lazy">
-                            </div>
-                            <div class="p-3">
-                                <h3 class="h6 fw-bold mb-1">AlN Ceramic Structures &amp; ESC</h3>
-                                <p class="small text-muted mb-0">Electrostatic chuck (ESC) bodies, focus rings, crucibles, and net-shape pressed parts from HGS-80 granulate.</p>
-                            </div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: AlN Ceramic Structures & ESC">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-cubes"></i></div>
+                            <h3 class="h6 fw-bold mb-2">AlN Ceramic Structures &amp; ESC</h3>
+                            <p class="small text-muted mb-0">Electrostatic chuck (ESC) bodies, focus rings, crucibles, and net-shape pressed parts from HGS-80 granulate.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card p-4 h-100 bg-white">
-                            <div class="jm-icon-box mb-3"><i class="fas fa-layer-group"></i></div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Thermal Interface Materials">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-grip-horizontal"></i></div>
                             <h3 class="h6 fw-bold mb-2">Thermal Interface Materials</h3>
                             <p class="small text-muted mb-0">Spherical F10&ndash;F150 bimodal filler blends maximizing packing fraction in silicone gels, gap pads, and underfills.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card p-4 h-100 bg-white">
-                            <div class="jm-icon-box mb-3"><i class="fas fa-broadcast-tower"></i></div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Microwave & RF Packaging">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-broadcast-tower"></i></div>
                             <h3 class="h6 fw-bold mb-2">Microwave &amp; RF Packaging</h3>
                             <p class="small text-muted mb-0">Low dielectric loss and high volume resistivity supporting 5G/6G phased-array radar and RF encapsulants.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card p-4 h-100 bg-white">
-                            <div class="jm-icon-box mb-3"><i class="fas fa-microchip"></i></div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Semiconductor Tooling">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-microchip"></i></div>
                             <h3 class="h6 fw-bold mb-2">Semiconductor Tooling</h3>
                             <p class="small text-muted mb-0">Ultra-low Fe/Si metallic impurity control preventing wafer contamination inside plasma processing chambers.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card p-4 h-100 bg-white">
-                            <div class="jm-icon-box mb-3"><i class="fas fa-jet-fighter"></i></div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Aerospace High-Temp Systems">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-jet-fighter"></i></div>
                             <h3 class="h6 fw-bold mb-2">Aerospace High-Temp Systems</h3>
                             <p class="small text-muted mb-0">High thermal shock stability and inorganic refractory behavior for avionics sensors and propulsion hardware.</p>
                         </div>
                     </div>
 
                     <div class="col-lg-3 col-md-6">
-                        <div class="jm-card p-4 h-100 bg-white">
-                            <div class="jm-icon-box mb-3"><i class="fas fa-temperature-high"></i></div>
+                        <div class="jm-card p-4 h-100 bg-white text-center align-items-center ga-product-card" data-name="App: Industrial Heat Exchangers">
+                            <div class="jm-icon-box jm-icon-box-2x mx-auto mb-3"><i class="fas fa-temperature-high"></i></div>
                             <h3 class="h6 fw-bold mb-2">Industrial Heat Exchangers</h3>
                             <p class="small text-muted mb-0">Corrosion-resistant AlN thermal exchange structures and chemically inert melt-handling crucibles.</p>
                         </div>
@@ -395,14 +406,14 @@
 
                 <!-- Brand-aligned Capacity & Process Flow Chart -->
                 <div class="bg-light rounded border p-3 mb-4 text-center shadow-sm">
-                    <img src="img/powder/ceramic_powder_capacity_flow.webp" alt="Jimei Materials AlN Powder Production Capacity and Synthesis Flow" class="img-fluid rounded" width="1400" height="533" loading="lazy">
+                    <img src="img/powder/ceramic_powder_capacity_flow.webp" alt="Jimei Materials AlN Powder Production Capacity and Synthesis Flow" class="img-fluid rounded" width="1400" height="533" loading="lazy" decoding="async">
                 </div>
 
                 <!-- 4 Workshop Equipment Photos -->
                 <div class="row g-4">
                     <div class="col-lg-3 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/vacuum_sintering_furnace.webp" alt="Vacuum Sintering Furnace for AlN ceramic synthesis" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="756" loading="lazy">
+                            <img src="img/powder/vacuum_sintering_furnace.webp" alt="Vacuum Sintering Furnace for AlN ceramic synthesis" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="756" loading="lazy" decoding="async">
                             <div class="p-3 text-center">
                                 <h3 class="h6 fw-bold mb-1">Vacuum Sintering Furnace</h3>
                                 <p class="small text-muted mb-0">High-temperature atmosphere &amp; nitridation control</p>
@@ -411,7 +422,7 @@
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/roller_kiln.webp" alt="Continuous Roller Kiln line for AlN synthesis" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="701" loading="lazy">
+                            <img src="img/powder/roller_kiln.webp" alt="Continuous Roller Kiln line for AlN synthesis" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="701" loading="lazy" decoding="async">
                             <div class="p-3 text-center">
                                 <h3 class="h6 fw-bold mb-1">Roller Kiln</h3>
                                 <p class="small text-muted mb-0">Continuous calcination &amp; decarburization processing</p>
@@ -420,7 +431,7 @@
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/automatic_batching_line.webp" alt="Automatic Batching Line for raw precursor mixing" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="841" loading="lazy">
+                            <img src="img/powder/automatic_batching_line.webp" alt="Automatic Batching Line for raw precursor mixing" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="841" loading="lazy" decoding="async">
                             <div class="p-3 text-center">
                                 <h3 class="h6 fw-bold mb-1">Automatic Batching Line</h3>
                                 <p class="small text-muted mb-0">Automated weighing, dispersion &amp; closed feeding</p>
@@ -429,7 +440,7 @@
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/diaphragm_filter_press.webp" alt="Programmable Diaphragm Filter Press for slurry processing" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="747" loading="lazy">
+                            <img src="img/powder/diaphragm_filter_press.webp" alt="Programmable Diaphragm Filter Press for slurry processing" class="img-fluid border-bottom" style="height: 190px; width: 100%; object-fit: cover;" width="1000" height="747" loading="lazy" decoding="async">
                             <div class="p-3 text-center">
                                 <h3 class="h6 fw-bold mb-1">Programmable Diaphragm Filter Press</h3>
                                 <p class="small text-muted mb-0">Automated solid-liquid separation &amp; cake dewatering</p>
@@ -454,7 +465,7 @@
                 <div class="row g-4">
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/icp_spectrometer.webp" alt="ICP Spectrometer for trace metallic impurity analysis" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="662" loading="lazy">
+                            <img src="img/powder/icp_spectrometer.webp" alt="ICP Spectrometer for trace metallic impurity analysis" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="662" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">ICP Spectrometer</h3>
                                 <p class="small text-muted mb-0">Quantifies Fe (&lt;5 ppm), Si (&lt;30 ppm), Ca (&lt;400 ppm), and Y&#8322;O&#8323; doping concentration across every production lot.</p>
@@ -463,7 +474,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/laser_psd_analyzer.webp" alt="Laser Particle Size Analyzer for D50 and PSD profiling" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="654" loading="lazy">
+                            <img src="img/powder/laser_psd_analyzer.webp" alt="Laser Particle Size Analyzer for D50 and PSD profiling" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="654" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">Laser Particle Size Analyzer</h3>
                                 <p class="small text-muted mb-0">Measures wet/dry particle size distribution curves (D10, D50, D90) from sub-micron AlN to 155 &mu;m fillers.</p>
@@ -472,7 +483,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/onh_analyzer.webp" alt="Oxygen Nitrogen Hydrogen (O/N/H) Analyzer" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="674" loading="lazy">
+                            <img src="img/powder/onh_analyzer.webp" alt="Oxygen Nitrogen Hydrogen (O/N/H) Analyzer" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="674" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">Oxygen, Nitrogen &amp; Hydrogen Analyzer</h3>
                                 <p class="small text-muted mb-0">Verifies lattice and surface oxygen (&lt;0.75 wt% on H-E) alongside nitrogen stoichiometry critical for thermal conductivity.</p>
@@ -481,7 +492,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/carbon_sulfur_analyzer.webp" alt="Carbon-Sulfur Analyzer for residual carbon verification" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="681" loading="lazy">
+                            <img src="img/powder/carbon_sulfur_analyzer.webp" alt="Carbon-Sulfur Analyzer for residual carbon verification" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="681" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">Carbon-Sulfur Analyzer</h3>
                                 <p class="small text-muted mb-0">Controls residual free carbon (&lt;400 ppm) following carbothermal reduction and decarburization steps.</p>
@@ -490,7 +501,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/bet_surface_analyzer.webp" alt="Fully Automatic Specific Surface Area and Aperture Analyzer (BET)" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="682" loading="lazy">
+                            <img src="img/powder/bet_surface_analyzer.webp" alt="Fully Automatic Specific Surface Area and Aperture Analyzer (BET)" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="682" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">Automatic Specific Surface Area (BET) Analyzer</h3>
                                 <p class="small text-muted mb-0">Controls SSA consistency (2.3&ndash;2.9 m&sup2;/g) to ensure predictable sintering shrinkage and slurry rheology.</p>
@@ -499,7 +510,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="jm-card h-100">
-                            <img src="img/powder/powder_characteristic_tester.webp" alt="Powder Comprehensive Characteristic Tester for tap density and flowability" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="713" loading="lazy">
+                            <img src="img/powder/powder_characteristic_tester.webp" alt="Powder Comprehensive Characteristic Tester for tap density and flowability" class="img-fluid border-bottom" style="height: 200px; width: 100%; object-fit: cover;" width="1000" height="713" loading="lazy" decoding="async">
                             <div class="p-3">
                                 <h3 class="h6 fw-bold mb-1">Powder Comprehensive Characteristic Tester</h3>
                                 <p class="small text-muted mb-0">Measures bulk density, tap density, repose angle, and Hall flow rate (&lt;100 s/50g) for pressing and TIM formulations.</p>
@@ -518,7 +529,7 @@
                         <span class="badge jm-badge-cyan mb-2">Substrate &amp; Transparent Ceramic Feedstock</span>
                         <h2 class="h2 fw-bold mb-3">High-Purity AlN Powder (H-E, H-G, H-B)</h2>
                         <p class="text-secondary small mb-3">
-                            Synthesized specifically for high-thermal-conductivity AlN ceramic substrates (170&ndash;230 W/m&middot;K), transparent ceramics, and precision electronic packaging feedstocks.
+                            Synthesized specifically for high-thermal-conductivity <a href="./bare-ceramic-substrates.html" class="text-decoration-none fw-semibold">AlN ceramic substrates</a> (170&ndash;230 W/m&middot;K), transparent ceramics, and precision electronic packaging feedstocks.
                         </p>
                         <ul class="list-unstyled small text-secondary space-y-2 mb-3">
                             <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i><strong>Ultra-High Purity:</strong> Trace metallic impurities controlled down to Fe &lt; 5 ppm and Si &lt; 30 ppm (H-E).</li>
@@ -560,19 +571,19 @@
                 <div class="row g-3">
                     <div class="col-12">
                         <div class="jm-card p-3 bg-light">
-                            <img src="img/powder/psd_h_e.webp" alt="H-E AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_h_e.webp" alt="H-E AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">Grade H-E &mdash; Morphology and Particle Size Distribution Curve (D50: 1.3&ndash;1.4 &mu;m, O &lt; 0.75 wt%)</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_h_g.webp" alt="H-G AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_h_g.webp" alt="H-G AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">Grade H-G &mdash; Morphology and PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_h_b.webp" alt="H-B AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_h_b.webp" alt="H-B AlN Powder SEM Morphology and Particle Size Distribution Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">Grade H-B &mdash; Morphology and PSD Curve</div>
                         </div>
                     </div>
@@ -585,19 +596,23 @@
             <div class="container">
                 <div class="row g-4 align-items-start mb-4">
                     <div class="col-lg-5">
-                        <span class="badge jm-badge-amber mb-2">Spray-Granulated Press Feedstock</span>
+                        <span class="badge jm-badge-cyan mb-2">Spray-Granulated Press Feedstock</span>
                         <h2 class="h2 fw-bold mb-3">AlN Granulation Powder (HGS-80)</h2>
                         <p class="text-secondary small mb-3">
-                            Ready-to-press spray-granulated Aluminum Nitride pre-compounded with <strong>5 wt% Y&#8322;O&#8323;</strong> sintering aid for repeatable green density and low-defect sintering.
+                            Ready-to-press spray-granulated Aluminum Nitride pre-compounded with <strong>5 wt% Y&#8322;O&#8323;</strong> sintering aid for repeatable green density across <a href="./precision-ceramic-products.html" class="text-decoration-none fw-semibold">Fine Ceramics &amp; structural parts</a>.
                         </p>
                         <ul class="list-unstyled small text-secondary space-y-2 mb-3">
                             <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i><strong>Uniform Sintering Aid Dispersion:</strong> Homogeneous 5 wt% Y&#8322;O&#8323; coating eliminates local voids and warping during densification.</li>
                             <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i><strong>Superior Flowability:</strong> Free-flowing spherical granules (Hall flow rate &lt; 100 s/50g) for high-speed automated cavity filling.</li>
                             <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i><strong>High Green Compact Formability:</strong> Engineered for dry pressing and cold isostatic pressing (CIP) of large structural blocks.</li>
                         </ul>
-                        <div class="p-3 bg-white rounded border small">
+                        <div class="p-3 bg-white rounded border small mb-3">
                             <strong class="d-block text-navy mb-1">Target Applications:</strong>
                             1. Electrostatic chuck (ESC) ceramic bodies for wafer fabs &bull; 2. Precision AlN ceramic structural parts &bull; 3. Dry pressing tablets &amp; preforms
+                        </div>
+                        <div class="jm-card p-2 bg-white">
+                            <img src="img/powder/aln_structural_parts.webp" alt="Precision dry-pressed and CIP AlN ceramic structural parts produced from HGS-80 granulation powder" class="img-fluid rounded border mb-1" width="1200" height="750" loading="lazy" decoding="async">
+                            <div class="small fw-semibold text-center text-muted">Sintered AlN Structural Parts &amp; Preforms (Formed via HGS-80)</div>
                         </div>
                     </div>
                     <div class="col-lg-7">
@@ -621,7 +636,7 @@
                             </table>
                         </div>
                         <div class="jm-card p-3 bg-white">
-                            <img src="img/powder/psd_hgs_80.webp" alt="HGS-80 Granulated AlN Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_hgs_80.webp" alt="HGS-80 Granulated AlN Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">Grade HGS-80 &mdash; Granule Morphology &amp; PSD Curve (D50: 80&ndash;90 &mu;m)</div>
                         </div>
                     </div>
@@ -679,7 +694,7 @@
 
                 <!-- Brand-aligned Portfolio Comparison Chart -->
                 <div class="bg-light rounded border p-3 mb-5 text-center shadow-sm">
-                    <img src="img/powder/ceramic_powder_portfolio_comparison.webp" alt="Jimei AlN Powder Portfolio D50 Spectrum and Oxygen/Iron Purity Limits" class="img-fluid rounded" width="1400" height="517" loading="lazy">
+                    <img src="img/powder/ceramic_powder_portfolio_comparison.webp" alt="Jimei AlN Powder Portfolio D50 Spectrum and Oxygen/Iron Purity Limits" class="img-fluid rounded" width="1400" height="517" loading="lazy" decoding="async">
                 </div>
 
                 <!-- F-Series Morphology & PSD Grid -->
@@ -687,37 +702,37 @@
                 <div class="row g-3 mb-4">
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f30.webp" alt="F30 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f30.webp" alt="F30 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F30 (D50: 25&ndash;35 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f50.webp" alt="F50 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f50.webp" alt="F50 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F50 (D50: 45&ndash;55 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f80.webp" alt="F80 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f80.webp" alt="F80 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F80 (D50: 75&ndash;85 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f100.webp" alt="F100 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f100.webp" alt="F100 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F100 (D50: 95&ndash;105 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f120.webp" alt="F120 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f120.webp" alt="F120 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F120 (D50: 115&ndash;125 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="jm-card p-3 bg-light h-100">
-                            <img src="img/powder/psd_f150.webp" alt="F150 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy">
+                            <img src="img/powder/psd_f150.webp" alt="F150 Spherical AlN Filler Powder SEM Morphology and PSD Curve" class="img-fluid rounded border mb-2 bg-white" width="1400" height="453" loading="lazy" decoding="async">
                             <div class="small fw-bold text-center text-navy">F150 (D50: 145&ndash;155 &mu;m) &mdash; Morphology &amp; PSD Curve</div>
                         </div>
                     </div>
@@ -731,6 +746,71 @@
                         </div>
                         <div class="col-md-6">
                             <strong>2. Thermally Conductive Engineering Plastics:</strong> Blended into LCP, PPS, PA, and PEI matrices for high-heat-dissipation connectors, EV housing covers, and LED thermal frames.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visible Engineering FAQ Accordion (Matches FAQPage Schema) -->
+        <section id="faq" class="py-5 bg-light border-bottom">
+            <div class="container">
+                <div class="text-center max-w-800 mx-auto mb-4">
+                    <span class="badge jm-badge-cyan mb-2">Engineering FAQ</span>
+                    <h2 class="h2 fw-bold">Frequently Asked Questions &mdash; Ceramic Powder</h2>
+                    <p class="text-muted">Answers on AlN grade selection, impurity limits, synthesis repeatability, and TIM particle-packing blends.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="accordion shadow-sm" id="powderFaqAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="pFaqHeading1">
+                                    <button class="accordion-button fw-bold text-navy" type="button" data-bs-toggle="collapse" data-bs-target="#pFaqCollapse1" aria-expanded="true" aria-controls="pFaqCollapse1">
+                                        What is the difference between High-Purity AlN (H-E, H-G, H-B), Granulation Powder (HGS-80), and Spherical Filler Powder (F10&ndash;F150)?
+                                    </button>
+                                </h3>
+                                <div id="pFaqCollapse1" class="accordion-collapse collapse show" aria-labelledby="pFaqHeading1" data-bs-parent="#powderFaqAccordion">
+                                    <div class="accordion-body small text-secondary">
+                                        <strong>H-E, H-G, and H-B</strong> are fine 1.2&ndash;1.5 &mu;m High-Purity AlN powders (O &lt; 0.75&ndash;0.90 wt%, Fe &lt; 5&ndash;30 ppm) engineered for high-thermal-conductivity AlN ceramic substrates and transparent ceramics. <strong>HGS-80</strong> is spray-granulated AlN pre-compounded with 5 wt% Y&#8322;O&#8323; sintering aid (D50 80&ndash;90 &mu;m, Hall flow &lt; 100 s/50g) for electrostatic chucks (ESC) and dry pressing. <strong>F10&ndash;F150</strong> are spherical/near-spherical AlN filler powders (D50 5&ndash;155 &mu;m) engineered for high packing fraction in TIM silicone pads, epoxy molding compounds, and thermally conductive plastics.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="pFaqHeading2">
+                                    <button class="accordion-button collapsed fw-bold text-navy" type="button" data-bs-toggle="collapse" data-bs-target="#pFaqCollapse2" aria-expanded="false" aria-controls="pFaqCollapse2">
+                                        Why does oxygen and iron purity matter in Aluminum Nitride (AlN) ceramic powder?
+                                    </button>
+                                </h3>
+                                <div id="pFaqCollapse2" class="accordion-collapse collapse" aria-labelledby="pFaqHeading2" data-bs-parent="#powderFaqAccordion">
+                                    <div class="accordion-body small text-secondary">
+                                        Dissolved lattice oxygen creates aluminum vacancies inside AlN grains that strongly scatter phonons and degrade thermal conductivity, while trace Fe and Si impurities lower dielectric breakdown strength and semiconductor process cleanliness. Jimei Materials H-E grade limits oxygen below 0.75 wt% and iron below 5 ppm, supporting sintered <a href="./bare-ceramic-substrates.html" class="fw-semibold text-primary">AN-170 / AN-200 / AN-230 AlN substrates</a> up to 230 W/m&middot;K.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="pFaqHeading3">
+                                    <button class="accordion-button collapsed fw-bold text-navy" type="button" data-bs-toggle="collapse" data-bs-target="#pFaqCollapse3" aria-expanded="false" aria-controls="pFaqCollapse3">
+                                        How are Jimei Materials AlN ceramic powders synthesized and quality verified?
+                                    </button>
+                                </h3>
+                                <div id="pFaqCollapse3" class="accordion-collapse collapse" aria-labelledby="pFaqHeading3" data-bs-parent="#powderFaqAccordion">
+                                    <div class="accordion-body small text-secondary">
+                                        Jimei Materials synthesizes AlN powder using automated carbothermal reduction and self-propagating high-temperature synthesis (SHS) followed by closed-loop airflow milling, supporting 1,000 tons/year of high-purity AlN powder. Every production lot undergoes COA verification via ICP spectrometry, O/N/H analyzer, Carbon-Sulfur analyzer, laser PSD analyzer, and BET specific surface area testing.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="pFaqHeading4">
+                                    <button class="accordion-button collapsed fw-bold text-navy" type="button" data-bs-toggle="collapse" data-bs-target="#pFaqCollapse4" aria-expanded="false" aria-controls="pFaqCollapse4">
+                                        Can Spherical AlN Filler grades (F10&ndash;F150) be blended for high TIM thermal conductivity?
+                                    </button>
+                                </h3>
+                                <div id="pFaqCollapse4" class="accordion-collapse collapse" aria-labelledby="pFaqHeading4" data-bs-parent="#powderFaqAccordion">
+                                    <div class="accordion-body small text-secondary">
+                                        Yes. Multimodal blending of coarse spherical grades (F80, F100, F150) with medium (F30, F50) and fine (F10) fractions increases total volume solids loading in silicone gels, thermal gap pads, and epoxy molding compounds while maintaining low compound viscosity. See also our <a href="./aln-heating-plates-semiconductor-pvd-cvd-etch.html" class="fw-semibold text-primary">AlN Semiconductor Heating Plates Guide</a> and <a href="./precision-structural-ceramics-aln-cim-cip.html" class="fw-semibold text-primary">CIM/CIP AlN Engineering Guide</a>.
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
