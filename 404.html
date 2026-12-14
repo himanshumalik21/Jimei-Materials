@@ -26,6 +26,35 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="css/industrial-theme.css">
 
+    <!-- Smart Legacy / Case-Insensitive Fallback Redirects before 404 Logging -->
+    <script>
+        (function () {
+            var rawPath = (window.location.pathname || "/").toLowerCase().replace(/\/+$/, "");
+            var routeMap = {
+                "/ceramic-powder": "/ceramic-powder.html",
+                "/aln-powder": "/ceramic-powder.html",
+                "/ceramic-substrate": "/bare-ceramic-substrates.html",
+                "/ceramic-substrates": "/bare-ceramic-substrates.html",
+                "/fine-ceramics": "/precision-ceramic-products.html",
+                "/fine-ceramic-products": "/precision-ceramic-products.html",
+                "/dpc": "/dpc-ceramic-substrate.html",
+                "/dbc": "/dbc-ceramic-substrate.html",
+                "/amb": "/amb-ceramic-substrate.html",
+                "/htcc": "/htcc-ceramic-substrates.html",
+                "/resources": "/technical-resources.html",
+                "/faq": "/products.html",
+                "/privacy": "/privacy-policy.html",
+                "/terms": "/terms-of-service.html",
+                "/direct_plated_copper.html": "/dpc-ceramic-substrate.html",
+                "/direct_bonded_copper.html": "/dbc-ceramic-substrate.html",
+                "/high_temperature_co-fired_ceramic.html": "/htcc-ceramic-substrates.html"
+            };
+            if (routeMap[rawPath]) {
+                window.location.replace("https://jimei-materials.com" + routeMap[rawPath]);
+            }
+        })();
+    </script>
+
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MF30RCX51H"></script>
     <script>
@@ -35,8 +64,12 @@
         gtag('config', 'G-MF30RCX51H', {
             'page_title': "Page Not Found (404) | Jimei Materials",
             'page_location': window.location.href,
-            'page_path': "/404.html",
+            'page_path': window.location.pathname || "/404.html",
             'anonymize_ip': true
+        });
+        gtag('event', 'page_not_found', {
+            'requested_path': window.location.pathname,
+            'referrer': document.referrer || 'direct'
         });
     </script>
 </head>
@@ -125,57 +158,75 @@
                 </div>
 
                 <div class="row g-4">
-                    <div class="col-md-4 col-sm-6">
+                    <div class="col-lg-3 col-md-6">
                         <div class="jm-card p-4 h-100">
-                            <span class="badge jm-badge-cyan mb-2">Fine-Line Flagship</span>
+                            <span class="badge jm-badge-cyan mb-2">Raw Materials</span>
+                            <h3 class="h5 fw-bold mb-2">Ceramic Powder</h3>
+                            <p class="small text-muted mb-3">High-Purity AlN (H-E/H-G/H-B), 5 wt% Y&#8322;O&#8323; Granulation (HGS-80), and Spherical Fillers (F10&ndash;F150).</p>
+                            <a href="./ceramic-powder.html" class="small fw-bold text-primary mt-auto">Ceramic Powder Specs &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="jm-card p-4 h-100">
+                            <span class="badge jm-badge-cyan mb-2">Bare Wafers</span>
+                            <h3 class="h5 fw-bold mb-2">Ceramic Substrate</h3>
+                            <p class="small text-muted mb-3">Tape-cast &amp; dry-pressed AlN-170/200/230, 96%/99.6% Al&#8322;O&#8323;, ZTA, and AMB Si&#8323;N&#8324; blanks.</p>
+                            <a href="./bare-ceramic-substrates.html" class="small fw-bold text-primary mt-auto">Ceramic Substrate Specs &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="jm-card p-4 h-100">
+                            <span class="badge jm-badge-cyan mb-2">Precision Parts</span>
+                            <h3 class="h5 fw-bold mb-2">Fine Ceramics</h3>
+                            <p class="small text-muted mb-3">100&ndash;400 mm AlN heating plates (&ge;180 W/m&middot;K), CIM/CIP structural ceramics, and custom parts.</p>
+                            <a href="./precision-ceramic-products.html" class="small fw-bold text-primary mt-auto">Fine Ceramics Specs &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="jm-card p-4 h-100">
+                            <span class="badge bg-dark text-white mb-2">Decision Matrix</span>
+                            <h3 class="h5 fw-bold mb-2">Product Comparison</h3>
+                            <p class="small text-muted mb-3">Side-by-side selection across all product lines &mdash; or browse our <a href="./technical-resources.html" class="text-primary">Technical Library</a>.</p>
+                            <a href="./products.html" class="small fw-bold text-primary mt-auto">View Comparison Matrix &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="jm-card p-4 h-100">
+                            <span class="badge jm-badge-cyan mb-2">Metallization</span>
                             <h3 class="h5 fw-bold mb-2">DPC Substrates</h3>
-                            <p class="small text-muted mb-3">Direct Plated Copper with 20 µm lithography and solid copper-filled vias on Al₂O₃/AlN.</p>
-                            <a href="./dpc-ceramic-substrate.html" class="small fw-bold text-primary">DPC Specifications &amp; DFM →</a>
+                            <p class="small text-muted mb-3">Direct Plated Copper with 20 &mu;m lithography and solid copper-filled vias on Al&#8322;O&#8323;/AlN.</p>
+                            <a href="./dpc-ceramic-substrate.html" class="small fw-bold text-primary mt-auto">DPC Specifications &amp; DFM &rarr;</a>
                         </div>
                     </div>
 
-                    <div class="col-md-4 col-sm-6">
+                    <div class="col-lg-3 col-md-6">
                         <div class="jm-card p-4 h-100">
-                            <span class="badge jm-badge-amber mb-2">High-Current Power</span>
+                            <span class="badge jm-badge-cyan mb-2">Metallization</span>
                             <h3 class="h5 fw-bold mb-2">DBC Substrates</h3>
-                            <p class="small text-muted mb-3">Direct Bonded Copper (0.10–0.60 mm foil on Al₂O₃, ZTA, AlN; &ge;4 N/mm peel) for IGBT modules &amp; industrial drives.</p>
-                            <a href="./dbc-ceramic-substrate.html" class="small fw-bold text-primary">DBC Specifications &amp; DFM →</a>
+                            <p class="small text-muted mb-3">Direct Bonded Copper (0.10&ndash;0.60 mm foil on Al&#8322;O&#8323;, ZTA, AlN; &ge;4 N/mm peel) for IGBT drives.</p>
+                            <a href="./dbc-ceramic-substrate.html" class="small fw-bold text-primary mt-auto">DBC Specifications &amp; DFM &rarr;</a>
                         </div>
                     </div>
 
-                    <div class="col-md-4 col-sm-6">
+                    <div class="col-lg-3 col-md-6">
                         <div class="jm-card p-4 h-100">
-                            <span class="badge jm-badge-amber mb-2">SiC Traction &amp; Extreme Cycling</span>
+                            <span class="badge jm-badge-cyan mb-2">Metallization</span>
                             <h3 class="h5 fw-bold mb-2">AMB Substrates</h3>
-                            <p class="small text-muted mb-3">Active Metal Brazed Si₃N₄ &amp; AlN substrates (0.127–0.80 mm Cu, &ge;9 N/mm peel) for EV traction &amp; severe thermal cycling.</p>
-                            <a href="./amb-ceramic-substrate.html" class="small fw-bold text-primary">AMB Specifications &amp; DFM →</a>
+                            <p class="small text-muted mb-3">Active Metal Brazed Si&#8323;N&#8324; &amp; AlN substrates (0.127&ndash;0.80 mm Cu, &ge;9 N/mm peel) for 800V SiC inverters.</p>
+                            <a href="./amb-ceramic-substrate.html" class="small fw-bold text-primary mt-auto">AMB Specifications &amp; DFM &rarr;</a>
                         </div>
                     </div>
 
-                    <div class="col-md-4 col-sm-6">
+                    <div class="col-lg-3 col-md-6">
                         <div class="jm-card p-4 h-100">
                             <span class="badge bg-secondary text-white mb-2">Hermetic Multilayer</span>
                             <h3 class="h5 fw-bold mb-2">HTCC Packages</h3>
-                            <p class="small text-muted mb-3">Monolithic multilayer ceramic packaging co-fired at 1500°C–1600°C with brazed Kovar seal rings.</p>
-                            <a href="./htcc-ceramic-substrates.html" class="small fw-bold text-primary">HTCC Specifications &amp; DFM →</a>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="jm-card p-4 h-100">
-                            <span class="badge bg-dark text-white mb-2">Substrate Base</span>
-                            <h3 class="h5 fw-bold mb-2">Bare Technical Ceramics</h3>
-                            <p class="small text-muted mb-3">Alumina, Aluminum Nitride (≥170 W/m·K), and Silicon Nitride with custom laser machining.</p>
-                            <a href="./bare-ceramic-substrates.html" class="small fw-bold text-primary">Bare Ceramic Plates →</a>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 col-sm-6">
-                        <div class="jm-card p-4 h-100">
-                            <span class="badge jm-badge-cyan mb-2">Selection Matrix</span>
-                            <h3 class="h5 fw-bold mb-2">Technology Comparison</h3>
-                            <p class="small text-muted mb-3">Side-by-side engineering comparison of DPC, DBC, AMB, and HTCC metallization parameters — or explore our <a href="./technical-resources.html" class="text-primary">Technical Library</a>.</p>
-                            <a href="./products.html" class="small fw-bold text-primary">View Comparison Matrix →</a>
+                            <p class="small text-muted mb-3">Monolithic multilayer ceramic packaging co-fired at 1500&deg;C&ndash;1600&deg;C with brazed Kovar seal rings.</p>
+                            <a href="./htcc-ceramic-substrates.html" class="small fw-bold text-primary mt-auto">HTCC Specifications &amp; DFM &rarr;</a>
                         </div>
                     </div>
                 </div>
