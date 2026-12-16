@@ -1,0 +1,99 @@
+name: IndexNow Auto-Submit
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+      - "sitemap_index.xml"
+      - "js/**"
+      - "css/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Wait for GitHub Pages deployment
+        run: sleep 60
+
+      - name: Submit changed canonical URLs to IndexNow
+        shell: python3 {0}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          import glob
+          import json
+          import os
+          import re
+          import subprocess
+          import urllib.request
+
+          HOST = "jimei-materials.com"
+          KEY = "4f26ded9846ef25eddc94b420d7b11c7"
+          KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
+
+          sitemap_urls = set()
+          for sm in ["sitemap.xml"] + sorted(glob.glob("sitemap-*.xml")):
+              if os.path.exists(sm):
+                  with open(sm, "r", encoding="utf-8") as f:
+                      sitemap_urls.update(re.findall(r"<loc>([^<]+)</loc>", f.read()))
+
+          urls_to_submit = []
+          if os.environ.get("EVENT_NAME") == "workflow_dispatch":
+              urls_to_submit = sorted(sitemap_urls)
+          else:
+              diff = subprocess.check_output(
+                  ["git", "diff", "--name-only", "--diff-filter=AM", "HEAD~1", "HEAD"],
+                  text=True,
+              ).splitlines()
+              changed_html = [p for p in diff if p.endswith(".html")]
+              for path in changed_html:
+                  if path == "index.html":
+                      url = f"https://{HOST}/"
+                  elif path.endswith("/index.html"):
+                      url = f"https://{HOST}/{path[:-10]}"
+                  else:
+                      url = f"https://{HOST}/{path}"
+                  if url in sitemap_urls:
+                      urls_to_submit.append(url)
+              if not urls_to_submit and any(
+                  p.startswith(("js/", "css/")) or p.startswith("sitemap")
+                  for p in diff
+              ):
+                  urls_to_submit = sorted(sitemap_urls)
+
+          if not urls_to_submit:
+              print("No indexable canonical URLs changed; skipping IndexNow ping.")
+              raise SystemExit(0)
+
+          payload = json.dumps({
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": KEY_LOCATION,
+              "urlList": urls_to_submit,
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={
+                  "Content-Type": "application/json; charset=utf-8",
+                  "User-Agent": "JimeiMaterials-GitHubActions-IndexNow/1.0",
+              },
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"IndexNow POST status={resp.status} for {len(urls_to_submit)} URL(s):")
+              for u in urls_to_submit:
+                  print(" -", u)
