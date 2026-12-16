@@ -195,20 +195,53 @@ document.addEventListener("DOMContentLoaded", function () {
         rfqForm.reset();
         rfqForm.classList.remove("was-validated");
 
-        // Fire GA4 Conversion Key Event
+        // Fire Standardized Equal-Weightage Conversion Events (organic_conversion + generate_lead)
+        const baseCtx = (window.JimeiTaxonomy && typeof window.JimeiTaxonomy.getContext === "function")
+          ? window.JimeiTaxonomy.getContext()
+          : {
+              product_line: "corporate",
+              product_id: pagePath.replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "") || "index",
+              page_slug: pagePath.replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "") || "index",
+              content_type: "product_detail",
+              market_region: "OTHER",
+              page_locale: document.documentElement.getAttribute("lang") || "en-US",
+              traffic_intent: "direct"
+            };
+        const leadProductLine = (window.JimeiTaxonomy && typeof window.JimeiTaxonomy.mapSelectToProductLine === "function")
+          ? window.JimeiTaxonomy.mapSelectToProductLine(tech, baseCtx.product_line)
+          : baseCtx.product_line;
+        const conversionPayload = {
+          product_line: leadProductLine !== "corporate" && leadProductLine !== "multi_product" ? leadProductLine : baseCtx.product_line,
+          landing_product_line: baseCtx.product_line,
+          lead_product_line: leadProductLine,
+          product_id: baseCtx.product_id,
+          page_slug: baseCtx.page_slug,
+          content_type: baseCtx.content_type,
+          market_region: baseCtx.market_region,
+          page_locale: baseCtx.page_locale,
+          traffic_intent: baseCtx.traffic_intent,
+          conversion_type: "rfq_submit",
+          ceramic_material: material,
+          project_stage: stage,
+          is_organic_search: baseCtx.traffic_intent === "organic_search",
+          is_ai_search: baseCtx.traffic_intent === "ai_search_referral",
+          value: 1,
+          currency: "USD",
+          technology: tech,
+          source_page: pagePath
+        };
+
+        if (window.JimeiAnalytics && typeof window.JimeiAnalytics.emitEvent === "function") {
+          window.JimeiAnalytics.emitEvent("organic_conversion", conversionPayload);
+        } else if (typeof gtag === "function") {
+          gtag("event", "organic_conversion", conversionPayload);
+        }
+
         if (typeof gtag === "function") {
-          gtag("event", "generate_lead", {
+          gtag("event", "generate_lead", Object.assign({
             event_category: "RFQ",
-            event_label: subjectPrefix,
-            value: 1,
-            currency: "USD",
-            technology: tech,
-            source_page: pagePath
-          });
-          gtag("event", "rfq_submit", {
-            technology: tech,
-            source_page: pagePath
-          });
+            event_label: subjectPrefix
+          }, conversionPayload));
         }
       } else {
         const msg = result.message || "Failed to transmit inquiry.";
