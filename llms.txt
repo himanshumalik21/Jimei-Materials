@@ -1,46 +1,45 @@
-# Shenzhen Jimei Technology Co., Ltd.
+# Shenzhen Jimei Technology Co., Ltd. (Jimei Materials)
 
-> Direct manufacturer of metallized ceramic substrates (DPC, DBC, AMB, HTCC), technical ceramic substrates & powders (AlN AN-170/200/230, Al2O3, ZTA, Si3N4, ZrO2), and precision structural ceramics.
+> Direct manufacturer giving equal engineering priority to 7 product lines: Ceramic Powder, Ceramic Substrate, Fine Ceramics, DPC Ceramic Substrates, DBC Ceramic Substrates, AMB Ceramic Substrates, and HTCC Ceramic Packages — serving OEM and OSAT buyers across the USA, Europe (EU + UK + EFTA), Japan, South Korea, and Canada.
 
-- Website: https://jimei-materials.com/
+- Canonical Site: https://jimei-materials.com/
 - Manufacturer: Shenzhen Jimei Technology Co., Ltd.
 - Facility Address: First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, 518104, China
-- Manufacturing Scope: Direct Plated Copper (DPC, Class 1,000/10,000 cleanrooms), Direct Bonded Copper (DBC), Active Metal Brazing (AMB), High-Temperature Co-Fired Ceramics (HTCC), Aluminum Nitride (AlN) & Alumina (Al2O3) Ceramic Substrates, Aluminum Nitride Powder, and Fine Structural Ceramics (Dry Pressing, CIM, CIP up to 370 mm)
 - Certifications: ISO 9001:2015, ISO 14001:2015
-- Export Markets: USA, Japan, South Korea, Germany, Canada, Malaysia, Vietnam, Philippines, Spain
-- Inquiries & RFQ: sales@jimei-materials.com | +86-147-4537-3293
+- Target Markets: USA, Germany & Europe (EU + UK + EFTA), Japan, South Korea, Canada
+- Inquiries & RFQ: sales@jimei-materials.com | +86-147-4537-3293 | [Contact & RFQ Form](https://jimei-materials.com/contact.html)
 
-## Core Product Lines
+## Equal-Weight Product Line Hubs (7 Canonical Categories)
 
-### Ceramic Powder & Ceramic Substrate
-- [Ceramic Powder (AlN High-Purity, Granulated & Spherical Fillers)](https://jimei-materials.com/ceramic-powder.html): Automated carbothermal reduction & SHS AlN synthesis (1,000 tons/yr): High-Purity H-E/H-G/H-B (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm), Granulation HGS-80 (5 wt% Y2O3, D50 80–90 um), and Spherical Filler F10–F150 (5–155 um).
-- [Ceramic Substrate (AlN-170/200/230, 96%/99.6% Al2O3, ZTA, Si3N4)](https://jimei-materials.com/bare-ceramic-substrates.html): Tape-cast (0.15–2.0 mm) and dry-pressed (up to phi 300 mm, 1.5–20 mm) AlN-170/200/230 (LFA 203.8 & 232.1 W/m*K), 96%/99.6% Al2O3, ZTA (>=600 MPa), and Si3N4 (>=700 MPa, 0.2–0.32 mm) ceramic substrates with Ra <= 0.03 um optical polish and ±0.02 mm laser micro-via drilling.
+1. [Ceramic Powder (`ceramic_powder`)](https://jimei-materials.com/ceramic-powder.html): High-purity Aluminum Nitride (AlN) synthesis (1,000 tons/yr) via carbothermal reduction & SHS — H-E/H-G/H-B raw powders (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm), HGS-80 granulated powder (5 wt% Y2O3, D50 80–90 um), and F10–F150 spherical TIM fillers (5–155 um).
+2. [Ceramic Substrate (`ceramic_substrate`)](https://jimei-materials.com/bare-ceramic-substrates.html): Uncoated tape-cast (0.15–2.0 mm) and dry-pressed (up to phi 300 mm, 1.5–20 mm) AlN-170/200/230 (LFA 203.8 & 232.1 W/m*K), 96%/99.6% Al2O3, ZTA (>=600 MPa), and Si3N4 (>=700 MPa, 0.2–0.32 mm) wafers with Ra <= 0.03 um optical polish and +-0.02 mm laser micro-via drilling.
+3. [Fine Ceramics (`fine_ceramics`)](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN >=180 W/m*K) wafer heating plates (3–20 mm thick), semiconductor PVD/CVD/ALD/Etch ESC & focus rings, ESS pad rings, IGBT insulators, and CNC-ground components across Dry Pressing, CIM, and CIP (up to 370 mm).
+4. [DPC Ceramic Substrates (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-ceramic-substrate.html): Direct Plated Copper (DPC) thin-film magnetron sputtering + Class 1,000/10,000 cleanroom photolithography delivering 20 um line/space, 50 um solid Cu-filled vias, 10–150 um Cu, ENIG/ENEPIG/AuSn finishes, and up to 40 GHz RF optimization on Al2O3, AlN, and Si3N4.
+5. [DBC Ceramic Substrates (`dbc_ceramic_substrates`)](https://jimei-materials.com/dbc-ceramic-substrate.html): Direct Bonded Copper (DBC / DCB) 1065°C gas-metal eutectic Cu foil bonding (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength >=4 N/mm; 128 x 176 mm cards; -55°C to 850°C for IGBTs & industrial drives.
+6. [AMB Ceramic Substrates (`amb_ceramic_substrates`)](https://jimei-materials.com/amb-ceramic-substrate.html): Active Metal Brazing (AMB) vacuum titanium-alloy brazing on Si3N4 (0.25/0.32 mm, 600–800 MPa) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength >=9 N/mm; -55°C to 650°C for 800V SiC EV traction & rail modules.
+7. [HTCC Ceramic Packages (`htcc_ceramic_packages`)](https://jimei-materials.com/htcc-ceramic-substrates.html): High-Temperature Co-Fired Ceramic (HTCC) multilayer Al2O3/AlN packages co-fired at 1500°C–1600°C with W/Mo conductors, brazed Kovar seal rings (800°C–850°C), continuous >200°C harsh environment stability, and helium leak rate <1x10^-8 atm*cc/s.
 
-### Fine Ceramics
-- [Fine Ceramics (AlN Heating Plates & Structural Parts)](https://jimei-materials.com/precision-ceramic-products.html): 100–400 mm Aluminum Nitride (AlN >=180 W/m*K) heating plates (3–20 mm thick), Fine Ceramic Products (semiconductor flanges, LPVD nozzles, IGBT base plates, ESS sealing rings, laser sleeves), AlN/99% Al2O3/96% Al2O3/ZrO2 properties, 11 forming/CNC processes & 11 metrology systems.
-
-### Metallization of Ceramic Substrate
-- [Direct Plated Copper (DPC) Ceramic Substrate Manufacturer](https://jimei-materials.com/dpc-ceramic-substrate.html): Direct manufacturer in Class 1,000/10,000 cleanrooms with 20 um line/space, 50 um solid copper-filled vias, 10–150 um Cu, ENIG/ENEPIG/AuSn finishes, and up to 40 GHz RF optimization on Al2O3, AlN, Si3N4.
-- [Direct Bonded Copper (DBC / DCB) Ceramic Substrate Manufacturer](https://jimei-materials.com/dbc-ceramic-substrate.html): Direct manufacturer of 1065°C eutectic Cu foil bonded ceramic substrates (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength >=4 N/mm; 128 x 176 mm panel; -55°C to 850°C.
-- [AMB Ceramic Substrates](https://jimei-materials.com/amb-ceramic-substrate.html): Vacuum active metal brazing on Si3N4 (0.25/0.32 mm) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength >=9 N/mm; -55°C to 650°C.
-
-### HTCC Ceramic Packages & Comparison
-- [HTCC Ceramic Packages](https://jimei-materials.com/htcc-ceramic-substrates.html): 1500°C–1600°C co-fired W/Mo multilayer ceramic packages, brazed Kovar seal rings (800°C–850°C), continuous >200°C harsh environment stability, helium leak rate <1x10^-8 atm*cc/s.
-- [Product Comparison Matrix](https://jimei-materials.com/products.html): Side-by-side comparison of Ceramic Substrate, Fine Ceramics, DPC, DBC, AMB, and HTCC.
-
-## Technical Engineering Guides (Resources Hub)
-- [Technical Resource Center](https://jimei-materials.com/technical-resources.html)
-- [AlN Ceramic Heating Plates for PVD, CVD & Etch Equipment](https://jimei-materials.com/aln-heating-plates-semiconductor-pvd-cvd-etch.html)
-- [AlN vs. 99% Al2O3 vs. 96% Al2O3 vs. ZrO2 Engineering Selection Guide](https://jimei-materials.com/aln-vs-alumina-vs-zirconia-precision-ceramics-guide.html)
-- [Precision Ceramic Forming, CNC Machining & Metrology Guide](https://jimei-materials.com/precision-ceramic-forming-machining-metrology-guide.html)
-- [AMB vs. DBC for 800V SiC & EV Power Modules](https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html)
-- [Precision Structural Ceramics: AlN Grades (AN-170/200/230), Powders, CIM & CIP](https://jimei-materials.com/precision-structural-ceramics-aln-cim-cip.html)
-- [Understanding DBC Substrates](https://jimei-materials.com/understanding-dbc-substrates.html)
-- [DPC Technology Explained](https://jimei-materials.com/dpc-technology-explained.html)
-- [Understanding HTCC Ceramic Packaging](https://jimei-materials.com/understanding-htcc-ceramic-packaging.html)
-- [Bare Ceramic Substrates Explained](https://jimei-materials.com/bare-ceramic-substrates-explained.html)
+## Product Comparison & Multi-Product Portals
+- [Homepage Overview](https://jimei-materials.com/)
+- [Product Comparison Matrix (`multi_product`)](https://jimei-materials.com/products.html): Side-by-side selection guide across DPC, DBC, AMB, HTCC, Ceramic Substrate, Fine Ceramics, and Ceramic Powder.
 - [Ceramic Metallization Processes Compared](https://jimei-materials.com/ceramic-metallization-processes.html)
+- [Technical Resource Center](https://jimei-materials.com/technical-resources.html)
 
-## Company
-- [About Jimei Materials](https://jimei-materials.com/about.html)
-- [Contact & RFQ Form](https://jimei-materials.com/contact.html)
+## Engineering Guides & Case Studies by Product Line
+- [Bare Ceramic Substrates Explained (`ceramic_substrate`)](https://jimei-materials.com/bare-ceramic-substrates-explained.html)
+- [AlN Ceramic Heating Plates for PVD, CVD & Etch (`fine_ceramics`)](https://jimei-materials.com/aln-heating-plates-semiconductor-pvd-cvd-etch.html)
+- [AlN vs. 99% Al2O3 vs. 96% Al2O3 vs. ZrO2 Selection Guide (`fine_ceramics`)](https://jimei-materials.com/aln-vs-alumina-vs-zirconia-precision-ceramics-guide.html)
+- [Precision Ceramic Forming, CNC Machining & Metrology Guide (`fine_ceramics`)](https://jimei-materials.com/precision-ceramic-forming-machining-metrology-guide.html)
+- [Precision Structural Ceramics: AlN Grades AN-170/200/230, Powders, CIM & CIP (`fine_ceramics`)](https://jimei-materials.com/precision-structural-ceramics-aln-cim-cip.html)
+- [DPC Technology Explained (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-technology-explained.html)
+- [3D DPC Encapsulation Dam Guide (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-encapsulation-dam.html)
+- [DPC Metallization for TEC/TEG Coolers (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-ceramic-metallization-tec-teg.html)
+- [Understanding DBC Substrates (`dbc_ceramic_substrates`)](https://jimei-materials.com/understanding-dbc-substrates.html)
+- [AMB vs. DBC for 800V SiC & EV Power Modules (`amb_ceramic_substrates`)](https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html)
+- [Understanding HTCC Ceramic Packaging (`htcc_ceramic_packages`)](https://jimei-materials.com/understanding-htcc-ceramic-packaging.html)
+
+## Sitemaps & Company
+- [XML Sitemap Index](https://jimei-materials.com/sitemap_index.xml)
+- [Unified XML Sitemap](https://jimei-materials.com/sitemap.xml)
+- [About Shenzhen Jimei Technology Co., Ltd.](https://jimei-materials.com/about.html)
+- [Contact & Engineering RFQ](https://jimei-materials.com/contact.html)
