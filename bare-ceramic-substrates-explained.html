@@ -232,48 +232,60 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://jimei-materials.com/bare-ceramic-substrates-explained.html"
-        },
-        "headline": "Bare Ceramic Substrates: Applications & Advantages",
-        "description": "Technical overview of bare ceramic substrates (alumina & AlN) for IGBTs, laser diodes, and thermoelectric coolers. High thermal conductivity and reliable packaging solutions.",
-        "image": [
-            "https://jimei-materials.com/img/BareCeramic/Alumina/Alumina2.webp",
-            "https://jimei-materials.com/img/BareCeramic/Alumina/Alumina1.webp"
-        ],
-        "author": {
-            "@type": "Organization",
-            "name": "Jimei Materials Engineering Team",
-            "url": "https://jimei-materials.com"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Shenzhen Jimei Technology Co., Ltd.",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://jimei-materials.com/img/logo.webp",
-                "width": 160,
-                "height": 45
+        "@graph": [
+            {
+                "@type": "Article",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://jimei-materials.com/bare-ceramic-substrates-explained.html"
+                },
+                "headline": "Bare Ceramic Substrates: Applications & Advantages",
+                "description": "Technical overview of bare ceramic substrates (alumina & AlN) for IGBTs, laser diodes, and thermoelectric coolers. High thermal conductivity and reliable packaging solutions.",
+                "image": [
+                    "https://jimei-materials.com/img/BareCeramic/Alumina/Alumina2.webp",
+                    "https://jimei-materials.com/img/BareCeramic/Alumina/Alumina1.webp"
+                ],
+                "author": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials Engineering Team",
+                    "url": "https://jimei-materials.com"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Shenzhen Jimei Technology Co., Ltd.",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://jimei-materials.com/img/logo.webp",
+                        "width": 160,
+                        "height": 45
+                    }
+                },
+                "datePublished": "2024-01-25T00:00:00+00:00",
+                "dateModified": "2024-01-25T00:00:00+00:00",
+                "articleSection": "Technical Resources",
+                "keywords": "bare ceramic substrates, alumina substrates, aluminum nitride substrates, ceramic thermal management, IGBT module substrate, laser diode packaging, thermoelectric cooler substrate",
+                "inLanguage": "en-US",
+                "wordCount": 1250,
+                "timeRequired": "PT6M",
+                "speakable": {
+                    "@type": "SpeakableSpecification",
+                    "xpath": [
+                        "/html/head/title",
+                        "/html/body/main//h1",
+                        "/html/body/main//h2[1]",
+                        "/html/body/main//p[1]"
+                    ]
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Ceramic Substrate", "item": "https://jimei-materials.com/bare-ceramic-substrates.html" },
+                    { "@type": "ListItem", "position": 3, "name": "Bare Ceramic Substrates Explained", "item": "https://jimei-materials.com/bare-ceramic-substrates-explained.html" }
+                ]
             }
-        },
-        "datePublished": "2024-01-25T00:00:00+00:00",
-        "dateModified": "2024-01-25T00:00:00+00:00",
-        "articleSection": "Technical Resources",
-        "keywords": "bare ceramic substrates, alumina substrates, aluminum nitride substrates, ceramic thermal management, IGBT module substrate, laser diode packaging, thermoelectric cooler substrate",
-        "inLanguage": "en-US",
-        "wordCount": 1250,
-        "timeRequired": "PT6M",
-        "speakable": {
-            "@type": "SpeakableSpecification",
-            "xpath": [
-                "/html/head/title",
-                "/html/body/main//h1",
-                "/html/body/main//h2[1]",
-                "/html/body/main//p[1]"
-            ]
-        }
+        ]
     }
     </script>
     
@@ -447,7 +459,7 @@
                                      class="article-img img-fluid" 
                                      width="800" 
                                      height="400"
-                                     loading="lazy"
+                                     fetchpriority="high"
                                      decoding="async">
                                 <figcaption class="mt-2 text-muted small">High-precision bare ceramic substrate for electronics applications</figcaption>
                             </figure>

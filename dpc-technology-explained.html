@@ -302,48 +302,60 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "TechArticle",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://jimei-materials.com/dpc-technology-explained.html"
-        },
-        "headline": "DPC Technology Explained: Revolutionizing Advanced Packaging",
-        "description": "Direct Plated Copper (DPC) technology is transforming advanced packaging for semiconductors and optoelectronics. Learn about precision copper patterning, high interfacial adhesion, and thermal management advantages.",
-        "image": [
-            "https://jimei-materials.com/img/MetalCeramics/DPC/DPC4.webp",
-            "https://jimei-materials.com/img/MetalCeramics/DPC/DPC3.webp"
-        ],
-        "author": {
-            "@type": "Organization",
-            "name": "Jimei Materials R&D Department",
-            "url": "https://jimei-materials.com"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Shenzhen Jimei Technology Co., Ltd.",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://jimei-materials.com/img/logo.webp",
-                "width": 160,
-                "height": 45
+        "@graph": [
+            {
+                "@type": "TechArticle",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://jimei-materials.com/dpc-technology-explained.html"
+                },
+                "headline": "DPC Technology Explained: Revolutionizing Advanced Packaging",
+                "description": "Direct Plated Copper (DPC) technology is transforming advanced packaging for semiconductors and optoelectronics. Learn about precision copper patterning, high interfacial adhesion, and thermal management advantages.",
+                "image": [
+                    "https://jimei-materials.com/img/MetalCeramics/DPC/DPC4.webp",
+                    "https://jimei-materials.com/img/MetalCeramics/DPC/DPC3.webp"
+                ],
+                "author": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials R&D Department",
+                    "url": "https://jimei-materials.com"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Shenzhen Jimei Technology Co., Ltd.",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://jimei-materials.com/img/logo.webp",
+                        "width": 160,
+                        "height": 45
+                    }
+                },
+                "datePublished": "2024-01-20T00:00:00+00:00",
+                "dateModified": "2024-01-20T00:00:00+00:00",
+                "articleSection": "DPC Technology",
+                "keywords": "DPC technology, Direct Plated Copper, semiconductor packaging, optoelectronics, ceramic substrates, thermal management, copper patterning, advanced packaging solutions",
+                "inLanguage": "en-US",
+                "wordCount": 1500,
+                "timeRequired": "PT10M",
+                "speakable": {
+                    "@type": "SpeakableSpecification",
+                    "xpath": [
+                        "/html/head/title",
+                        "/html/body/main//h1",
+                        "/html/body/main//h2[1]",
+                        "/html/body/main//p[1]"
+                    ]
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "DPC Ceramic Substrates", "item": "https://jimei-materials.com/dpc-ceramic-substrate.html" },
+                    { "@type": "ListItem", "position": 3, "name": "DPC Technology Explained", "item": "https://jimei-materials.com/dpc-technology-explained.html" }
+                ]
             }
-        },
-        "datePublished": "2024-01-20T00:00:00+00:00",
-        "dateModified": "2024-01-20T00:00:00+00:00",
-        "articleSection": "DPC Technology",
-        "keywords": "DPC technology, Direct Plated Copper, semiconductor packaging, optoelectronics, ceramic substrates, thermal management, copper patterning, advanced packaging solutions",
-        "inLanguage": "en-US",
-        "wordCount": 1500,
-        "timeRequired": "PT10M",
-        "speakable": {
-            "@type": "SpeakableSpecification",
-            "xpath": [
-                "/html/head/title",
-                "/html/body/main//h1",
-                "/html/body/main//h2[1]",
-                "/html/body/main//p[1]"
-            ]
-        }
+        ]
     }
     </script>
     
@@ -507,7 +519,7 @@
                                      class="article-img img-fluid" 
                                      width="450" 
                                      height="450"
-                                     loading="lazy"
+                                     fetchpriority="high"
                                      decoding="async">
                                 <figcaption class="mt-2 text-muted small">DPC technology enables fine-pitch copper patterning on ceramic substrates for advanced packaging applications</figcaption>
                             </figure>

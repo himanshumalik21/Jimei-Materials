@@ -283,48 +283,60 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "TechArticle",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://jimei-materials.com/understanding-dbc-substrates.html"
-        },
-        "headline": "Understanding DBC Substrates: Complete Technical Guide",
-        "description": "Complete technical guide to Direct Bonded Copper (DBC) substrates for power electronics, thermal management, and semiconductor packaging applications.",
-        "image": [
-            "https://jimei-materials.com/img/Article1/DBC1.jpeg",
-            "https://jimei-materials.com/img/Article1/DBC2.png"
-        ],
-        "author": {
-            "@type": "Organization",
-            "name": "Jimei Materials Engineering Team",
-            "url": "https://jimei-materials.com"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Shenzhen Jimei Technology Co., Ltd.",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://jimei-materials.com/img/logo.webp",
-                "width": 160,
-                "height": 45
+        "@graph": [
+            {
+                "@type": "TechArticle",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://jimei-materials.com/understanding-dbc-substrates.html"
+                },
+                "headline": "Understanding DBC Substrates: Complete Technical Guide",
+                "description": "Complete technical guide to Direct Bonded Copper (DBC) substrates for power electronics, thermal management, and semiconductor packaging applications.",
+                "image": [
+                    "https://jimei-materials.com/img/Article1/DBC1.jpeg",
+                    "https://jimei-materials.com/img/Article1/DBC2.png"
+                ],
+                "author": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials Engineering Team",
+                    "url": "https://jimei-materials.com"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Shenzhen Jimei Technology Co., Ltd.",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://jimei-materials.com/img/logo.webp",
+                        "width": 160,
+                        "height": 45
+                    }
+                },
+                "datePublished": "2024-01-15T00:00:00+00:00",
+                "dateModified": "2024-01-15T00:00:00+00:00",
+                "articleSection": "DBC Technology",
+                "keywords": "Direct Bonded Copper, DBC substrates, power electronics, thermal management, ceramic substrates, IGBT modules, semiconductor packaging",
+                "inLanguage": "en-US",
+                "wordCount": 1200,
+                "timeRequired": "PT8M",
+                "speakable": {
+                    "@type": "SpeakableSpecification",
+                    "xpath": [
+                        "/html/head/title",
+                        "/html/body/main//h1",
+                        "/html/body/main//h2[1]",
+                        "/html/body/main//p[1]"
+                    ]
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "DBC Ceramic Substrates", "item": "https://jimei-materials.com/dbc-ceramic-substrate.html" },
+                    { "@type": "ListItem", "position": 3, "name": "Understanding DBC Substrates", "item": "https://jimei-materials.com/understanding-dbc-substrates.html" }
+                ]
             }
-        },
-        "datePublished": "2024-01-15T00:00:00+00:00",
-        "dateModified": "2024-01-15T00:00:00+00:00",
-        "articleSection": "DBC Technology",
-        "keywords": "Direct Bonded Copper, DBC substrates, power electronics, thermal management, ceramic substrates, IGBT modules, semiconductor packaging",
-        "inLanguage": "en-US",
-        "wordCount": 1200,
-        "timeRequired": "PT8M",
-        "speakable": {
-            "@type": "SpeakableSpecification",
-            "xpath": [
-                "/html/head/title",
-                "/html/body/main//h1",
-                "/html/body/main//h2[1]",
-                "/html/body/main//p[1]"
-            ]
-        }
+        ]
     }
     </script>
     
@@ -488,7 +500,7 @@
                                      class="article-img img-fluid" 
                                      width="450" 
                                      height="400"
-                                     loading="lazy"
+                                     fetchpriority="high"
                                      decoding="async">
                                 <figcaption class="mt-2 text-muted small">Direct Bonded Copper substrate structure showing ceramic core and copper layers</figcaption>
                             </figure>

@@ -257,48 +257,60 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "TechArticle",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://jimei-materials.com/dpc-encapsulation-dam.html"
-        },
-        "headline": "Direct Plated Copper Encapsulation Dam for Power Electronics",
-        "description": "DPC encapsulation dams provide low thermal resistance and mechanical robustness for power electronics packaging. Direct Plated Copper solutions for high-reliability applications.",
-        "image": [
-            "https://jimei-materials.com/articles/encapsulation-dam.webp",
-            "https://jimei-materials.com/img/MetalCeramics/DPC/DPC2.webp"
-        ],
-        "author": {
-            "@type": "Organization",
-            "name": "Jimei Materials Engineering Team",
-            "url": "https://jimei-materials.com"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Shenzhen Jimei Technology Co., Ltd.",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://jimei-materials.com/img/logo.webp",
-                "width": 160,
-                "height": 45
+        "@graph": [
+            {
+                "@type": "TechArticle",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://jimei-materials.com/dpc-encapsulation-dam.html"
+                },
+                "headline": "Direct Plated Copper Encapsulation Dam for Power Electronics",
+                "description": "DPC encapsulation dams provide low thermal resistance and mechanical robustness for power electronics packaging. Direct Plated Copper solutions for high-reliability applications.",
+                "image": [
+                    "https://jimei-materials.com/articles/encapsulation-dam.webp",
+                    "https://jimei-materials.com/img/MetalCeramics/DPC/DPC2.webp"
+                ],
+                "author": {
+                    "@type": "Organization",
+                    "name": "Jimei Materials Engineering Team",
+                    "url": "https://jimei-materials.com"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Shenzhen Jimei Technology Co., Ltd.",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://jimei-materials.com/img/logo.webp",
+                        "width": 160,
+                        "height": 45
+                    }
+                },
+                "datePublished": "2024-02-01T00:00:00+00:00",
+                "dateModified": "2024-02-01T00:00:00+00:00",
+                "articleSection": "Application Notes",
+                "keywords": "DPC encapsulation dam, Direct Plated Copper, power electronics packaging, thermal management, semiconductor protection, high reliability packaging",
+                "inLanguage": "en-US",
+                "wordCount": 1600,
+                "timeRequired": "PT7M",
+                "speakable": {
+                    "@type": "SpeakableSpecification",
+                    "xpath": [
+                        "/html/head/title",
+                        "/html/body/main//h1",
+                        "/html/body/main//h2[1]",
+                        "/html/body/main//p[1]"
+                    ]
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "DPC Ceramic Substrates", "item": "https://jimei-materials.com/dpc-ceramic-substrate.html" },
+                    { "@type": "ListItem", "position": 3, "name": "DPC Encapsulation Dam", "item": "https://jimei-materials.com/dpc-encapsulation-dam.html" }
+                ]
             }
-        },
-        "datePublished": "2024-02-01T00:00:00+00:00",
-        "dateModified": "2024-02-01T00:00:00+00:00",
-        "articleSection": "Application Notes",
-        "keywords": "DPC encapsulation dam, Direct Plated Copper, power electronics packaging, thermal management, semiconductor protection, high reliability packaging",
-        "inLanguage": "en-US",
-        "wordCount": 1600,
-        "timeRequired": "PT7M",
-        "speakable": {
-            "@type": "SpeakableSpecification",
-            "xpath": [
-                "/html/head/title",
-                "/html/body/main//h1",
-                "/html/body/main//h2[1]",
-                "/html/body/main//p[1]"
-            ]
-        }
+        ]
     }
     </script>
     
@@ -469,7 +481,7 @@
                                      class="article-img img-fluid" 
                                      width="800" 
                                      height="400"
-                                     loading="lazy"
+                                     fetchpriority="high"
                                      decoding="async">
                                 <figcaption class="mt-2 text-muted small">Direct Plated Copper encapsulation dam for high-reliability power module packaging</figcaption>
                             </figure>
