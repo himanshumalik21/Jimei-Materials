@@ -165,11 +165,15 @@
       ? "We use privacy-safe analytics cookies (disabled by default in EEA/UK/CH) to measure technical documentation and product interest equally across product lines—without advertising trackers."
       : "We collect privacy-safe first-party analytics (no ad personalization) to improve our ceramic engineering resources. You may opt out at any time.";
 
+    var policyHref = (window.JimeiTaxonomy && /^\/(en-us|en-ca|fr-ca|en-gb|de-de|fr-fr|es-es|it-it|nl-nl|ja-jp|ko-kr)\//i.test(window.location.pathname))
+      ? "../privacy-policy.html"
+      : "./privacy-policy.html";
+
     banner.innerHTML =
       '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">' +
         '<div style="flex:1 1 380px;">' +
           '<div style="font-weight:700;color:#ffffff;margin-bottom:4px;">Privacy &amp; Analytics Preferences (' + ctx.market_region + ')</div>' +
-          '<div style="color:#cbd5e1;">' + copyText + ' <a href="./privacy-policy.html" style="color:#38bdf8;text-decoration:underline;">Privacy Policy</a></div>' +
+          '<div style="color:#cbd5e1;">' + copyText + ' <a href="' + policyHref + '" style="color:#38bdf8;text-decoration:underline;">Privacy Policy</a></div>' +
         '</div>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
           '<button type="button" id="jmConsentReject" style="background:transparent;color:#e2e8f0;border:1px solid #64748b;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer;">Decline Analytics</button>' +

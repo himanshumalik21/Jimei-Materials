@@ -83,12 +83,18 @@
     "understanding-htcc-ceramic-packaging": "htcc_ceramic_packages"
   };
 
+  function extractUrlLocalePrefix(rawPath) {
+    var m = (rawPath || window.location.pathname || "/").toLowerCase().match(/^\/(en-us|en-ca|fr-ca|en-gb|de-de|fr-fr|es-es|it-it|nl-nl|ja-jp|ko-kr)(?:\/|$)/);
+    return m ? m[1] : null;
+  }
+
   function normalizeSlug(rawPath) {
     var path = (rawPath || window.location.pathname || "/").split("?")[0].split("#")[0].toLowerCase();
     path = path.replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "");
     if (!path || path === "index") return "index";
-    // Strip optional locale prefixes like /en-us/dpc-ceramic-substrate -> dpc-ceramic-substrate
-    path = path.replace(/^(en|de|fr|ja|ko)(?:-[a-z]{2})?\//i, "");
+    // Strip optional locale prefixes across all 11 supported international subdirectories
+    path = path.replace(/^(en|de|fr|es|it|nl|ja|ko)(?:-[a-z]{2})?(?:\/|$)/i, "");
+    path = path.replace(/\/index$/i, "");
     return path || "index";
   }
 
@@ -118,11 +124,30 @@
     return fallback || "multi_product";
   }
 
+  var SUBDIR_TO_MARKET = {
+    "en-us": { market: "US", locale: "en-US" },
+    "en-ca": { market: "CA", locale: "en-CA" },
+    "fr-ca": { market: "CA", locale: "fr-CA" },
+    "en-gb": { market: "UK", locale: "en-GB" },
+    "de-de": { market: "EU", locale: "de-DE" },
+    "fr-fr": { market: "EU", locale: "fr-FR" },
+    "es-es": { market: "EU", locale: "es-ES" },
+    "it-it": { market: "EU", locale: "it-IT" },
+    "nl-nl": { market: "EU", locale: "nl-NL" },
+    "ja-jp": { market: "JP", locale: "ja-JP" },
+    "ko-kr": { market: "KR", locale: "ko-KR" }
+  };
+
   function detectMarketRegion() {
     var params = new URLSearchParams(window.location.search);
     var override = (params.get("jm_region") || "").toUpperCase();
     if (["US", "CA", "EU", "UK", "JP", "KR", "OTHER"].indexOf(override) !== -1) {
       return override;
+    }
+
+    var subdir = extractUrlLocalePrefix(window.location.pathname);
+    if (subdir && SUBDIR_TO_MARKET[subdir]) {
+      return SUBDIR_TO_MARKET[subdir].market;
     }
 
     var tz = "";
@@ -169,6 +194,11 @@
     var params = new URLSearchParams(window.location.search);
     var override = params.get("jm_locale");
     if (override) return override;
+
+    var subdir = extractUrlLocalePrefix(window.location.pathname);
+    if (subdir && SUBDIR_TO_MARKET[subdir]) {
+      return SUBDIR_TO_MARKET[subdir].locale;
+    }
 
     var metaLocale = document.querySelector('meta[name="jm:locale"]');
     if (metaLocale && metaLocale.content) return metaLocale.content;

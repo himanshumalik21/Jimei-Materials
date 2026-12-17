@@ -38,8 +38,11 @@
 - [AMB vs. DBC for 800V SiC & EV Power Modules (`amb_ceramic_substrates`)](https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html)
 - [Understanding HTCC Ceramic Packaging (`htcc_ceramic_packages`)](https://jimei-materials.com/understanding-htcc-ceramic-packaging.html)
 
-## Sitemaps & Company
-- [XML Sitemap Index](https://jimei-materials.com/sitemap_index.xml)
-- [Unified XML Sitemap](https://jimei-materials.com/sitemap.xml)
+## Sitemaps, Regional Editions & Company
+- [XML Sitemap Index (`sitemap_index.xml`)](https://jimei-materials.com/sitemap_index.xml)
+- [Unified XML Sitemap (`sitemap.xml`)](https://jimei-materials.com/sitemap.xml)
+- [USA (en-US)](https://jimei-materials.com/en-us/) | [Canada (en-CA)](https://jimei-materials.com/en-ca/) | [Canada Français (fr-CA)](https://jimei-materials.com/fr-ca/) | [UK (en-GB)](https://jimei-materials.com/en-gb/)
+- [Deutschland (de-DE)](https://jimei-materials.com/de-de/) | [France (fr-FR)](https://jimei-materials.com/fr-fr/) | [España (es-ES)](https://jimei-materials.com/es-es/) | [Italia (it-IT)](https://jimei-materials.com/it-it/) | [Nederland (nl-NL)](https://jimei-materials.com/nl-nl/)
+- [日本 (ja-JP)](https://jimei-materials.com/ja-jp/) | [대한민국 (ko-KR)](https://jimei-materials.com/ko-kr/)
 - [About Shenzhen Jimei Technology Co., Ltd.](https://jimei-materials.com/about.html)
 - [Contact & Engineering RFQ](https://jimei-materials.com/contact.html)

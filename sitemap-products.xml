@@ -4,7 +4,18 @@
     <loc>https://jimei-materials.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/"/>
-    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/"/>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -12,55 +23,37 @@
     <loc>https://jimei-materials.com/products.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/products.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/products.html"/>
-    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/products.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/products.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/products.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/products.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/products.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/products.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/products.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/products.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/products.html"/>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://jimei-materials.com/dpc-ceramic-substrate.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/dpc-ceramic-substrate.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/dpc-ceramic-substrate.html"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://jimei-materials.com/dbc-ceramic-substrate.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/dbc-ceramic-substrate.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/dbc-ceramic-substrate.html"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://jimei-materials.com/amb-ceramic-substrate.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/amb-ceramic-substrate.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/amb-ceramic-substrate.html"/>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://jimei-materials.com/htcc-ceramic-substrates.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/htcc-ceramic-substrates.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/htcc-ceramic-substrates.html"/>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jimei-materials.com/ceramic-powder.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/ceramic-powder.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/ceramic-powder.html"/>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://jimei-materials.com/precision-ceramic-products.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/precision-ceramic-products.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/precision-ceramic-products.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/ceramic-powder.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/ceramic-powder.html"/>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -68,8 +61,114 @@
     <loc>https://jimei-materials.com/bare-ceramic-substrates.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/bare-ceramic-substrates.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/bare-ceramic-substrates.html"/>
-    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/bare-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/bare-ceramic-substrates.html"/>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jimei-materials.com/precision-ceramic-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/precision-ceramic-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/precision-ceramic-products.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jimei-materials.com/dpc-ceramic-substrate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/dpc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/dpc-ceramic-substrate.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jimei-materials.com/dbc-ceramic-substrate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/dbc-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/dbc-ceramic-substrate.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jimei-materials.com/amb-ceramic-substrate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/amb-ceramic-substrate.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/amb-ceramic-substrate.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jimei-materials.com/htcc-ceramic-substrates.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimei-materials.com/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://jimei-materials.com/en-us/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jimei-materials.com/en-ca/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jimei-materials.com/fr-ca/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://jimei-materials.com/en-gb/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://jimei-materials.com/de-de/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://jimei-materials.com/fr-fr/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://jimei-materials.com/es-es/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://jimei-materials.com/it-it/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://jimei-materials.com/nl-nl/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://jimei-materials.com/ja-jp/htcc-ceramic-substrates.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://jimei-materials.com/ko-kr/htcc-ceramic-substrates.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
   </url>
 </urlset>
