@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mo-Mn Ceramic Metallization Guide: Chemistry &amp; Brazing | Jimei</title>
+
+    <meta name="description" content="Engineering guide to Molybdenum-Manganese (Mo-Mn) ceramic metallization: wet H2 reaction chemistry, glass migration on Al2O3, Ni sintering, and BAg-8 brazing.">
+    <meta name="keywords" content="Mo-Mn ceramic metallization guide, Molybdenum Manganese metallizing chemistry, wet hydrogen sintering alumina, ceramic to metal brazing BAg-8, nickel barrier sintering, ASTM F19 tensile pull, hermetic alumina feedthrough">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Jimei Materials">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html">
+    <link rel="alternate" hreflang="en" href="https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html">
+    <link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html">
+    <meta property="og:title" content="Mo-Mn Ceramic Metallization Guide: Chemistry &amp; Brazing | Jimei">
+    <meta property="og:description" content="Engineering guide to Molybdenum-Manganese (Mo-Mn) ceramic metallization: wet H2 reaction chemistry, glass migration on Al2O3, Ni sintering, and BAg-8 brazing.">
+    <meta property="og:image" content="https://jimei-materials.com/img/Article3/momn-brazing-cross-section.webp">
+    <meta property="og:image:width" content="900">
+    <meta property="og:image:height" content="486">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-19T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-19T00:00:00+00:00">
+    <meta property="article:author" content="Jimei Materials Engineering Team">
+    <meta property="article:section" content="Ceramic Metallization">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html">
+    <meta name="twitter:title" content="Mo-Mn Ceramic Metallization Guide: Chemistry &amp; Brazing | Jimei">
+    <meta name="twitter:description" content="Engineering guide to Molybdenum-Manganese (Mo-Mn) ceramic metallization: wet H2 reaction chemistry, glass migration on Al2O3, Ni sintering, and BAg-8 brazing.">
+    <meta name="twitter:image" content="https://jimei-materials.com/img/Article3/momn-brazing-cross-section.webp">
+
+    <!-- Performance & Preconnect Hints -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://api.web3forms.com">
+    <link rel="preload" href="img/logo.webp" as="image" type="image/webp">
+    <link rel="preload" href="img/Article3/momn-brazing-cross-section.webp" as="image" type="image/webp">
+
+    <!-- Bootstrap 5 CSS & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/industrial-theme.css">
+
+    <style>
+        :root { --primary: #28495a; --secondary: #1a6b8a; --light: #f8f9fa; }
+        img { max-width: 100%; height: auto; }
+        .page-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); padding: 110px 0 60px; color: white; position: relative; }
+        .page-header h1 { font-size: clamp(1.75rem, 3.8vw, 2.65rem); font-weight: 800; margin-bottom: 1rem; }
+        .breadcrumb { background: transparent; padding: 0; margin-bottom: 1rem; }
+        .breadcrumb-item a { color: rgba(255,255,255,0.9); text-decoration: none; }
+        .breadcrumb-item.active { color: #ffffff; font-weight: 500; }
+        .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.5); }
+        .article-content { line-height: 1.75; font-size: 1.07rem; color: #334155; }
+        .article-content h2 { color: var(--primary); margin-top: 2.5rem; margin-bottom: 1.15rem; font-weight: 700; font-size: 1.65rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.45rem; }
+        .article-content h3 { color: var(--secondary); margin-top: 1.75rem; margin-bottom: 0.85rem; font-weight: 600; font-size: 1.25rem; }
+        .feature-highlight { background: linear-gradient(135deg, rgba(40,73,90,0.05) 0%, rgba(26,107,138,0.05) 100%); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 1.5rem; margin: 1.75rem 0; }
+        .infographic-wrapper { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(0,0,0,0.04); text-align: center; }
+        .infographic-caption { font-size: 0.9rem; color: #64748b; margin-top: 0.85rem; text-align: left; }
+        .process-flow-step { background: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid var(--secondary); border-radius: 8px; padding: 1.15rem 1.35rem; margin-bottom: 1rem; }
+        .step-num-badge { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; background: var(--secondary); color: #fff; border-radius: 50%; font-weight: 700; font-size: 0.85rem; margin-right: 0.65rem; }
+    </style>
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://jimei-materials.com/#organization",
+                "name": "Shenzhen Jimei Technology Co., Ltd.",
+                "url": "https://jimei-materials.com/",
+                "logo": "https://jimei-materials.com/img/logo.webp"
+            },
+            {
+                "@type": "TechArticle",
+                "@id": "https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html#article",
+                "headline": "Mo-Mn Ceramic Metallization Engineering Guide: Reaction Chemistry, Wet H2 Sintering & Hermetic Brazing",
+                "description": "Engineering guide to Molybdenum-Manganese (Mo-Mn) ceramic metallization: wet H2 reaction chemistry, glass migration on Al2O3, Ni sintering, and BAg-8 brazing.",
+                "image": ["https://jimei-materials.com/img/Article3/momn-brazing-cross-section.webp"],
+                "author": { "@type": "Organization", "name": "Jimei Materials Engineering Team", "url": "https://jimei-materials.com/" },
+                "publisher": { "@id": "https://jimei-materials.com/#organization" },
+                "datePublished": "2026-12-19T00:00:00+00:00",
+                "dateModified": "2026-12-19T00:00:00+00:00",
+                "articleSection": "Ceramic Metallization",
+                "keywords": "Mo-Mn ceramic metallization, Molybdenum Manganese metallizing, wet hydrogen firing, BAg-8 silver copper brazing, alumina glass phase migration",
+                "inLanguage": "en-US",
+                "timeRequired": "PT10M"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Technical Resources", "item": "https://jimei-materials.com/technical-resources.html" },
+                    { "@type": "ListItem", "position": 3, "name": "Mo-Mn Ceramic Metallization Guide", "item": "https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html" }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script src="js/consent-datalayer.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MF30RCX51H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MF30RCX51H', { 'anonymize_ip': true, 'allow_google_signals': false, 'restricted_data_processing': true });
+    </script>
+</head>
+
+<body class="d-flex flex-column h-100">
+    <!-- Topbar -->
+    <div class="jm-topbar py-1 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fas fa-check-circle text-info me-1"></i> ISO 9001 &amp; ISO 14001 Certified Ceramic Manufacturer</span>
+                <span><i class="fas fa-microchip text-info me-1"></i> Ceramic Powder, Substrates, Fine Ceramics, Metallization (DPC/DBC/AMB/W) &amp; HTCC</span>
+            </div>
+            <div>
+                <a href="mailto:sales@jimei-materials.com" class="me-3"><i class="fas fa-envelope text-info me-1"></i> sales@jimei-materials.com</a>
+                <a href="tel:+8614745373293"><i class="fas fa-phone-alt text-info me-1"></i> +86-147-4537-3293</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-jm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html" aria-label="Jimei Materials Home">
+                <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials Logo" width="110" height="52" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+                        <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                            <li><a class="dropdown-item" href="./ceramic-powder.html">Ceramic Powder</a></li>
+                            <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Ceramic Substrate</a></li>
+                            <li><a class="dropdown-item" href="./precision-ceramic-products.html">Fine Ceramics</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li class="dropdown-header small text-uppercase text-muted">Metallization of Ceramic Substrate</li>
+                            <li><a class="dropdown-item" href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./mo-mn-tungsten-ceramic-metallization.html">Mo-Mn &amp; Tungsten Metallization</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
+                            <li><a class="dropdown-item" href="./products.html">Product Comparison</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="./technical-resources.html">Resources</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-jm-primary btn-sm" href="./contact.html"><i class="fas fa-file-invoice me-1"></i> Request a Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-shrink-0">
+        <header class="page-header" role="banner">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="./technical-resources.html">Technical Resources</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Mo-Mn Metallization Guide</li>
+                    </ol>
+                </nav>
+                <h1>Mo-Mn Ceramic Metallization Engineering Guide: Reaction Chemistry, Wet H₂ Sintering &amp; Brazing</h1>
+                <div class="mt-3 text-white">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <p class="lead mb-2">How controlled moist-hydrogen sintering turns molybdenum-manganese paste and alumina grain boundaries into an 80–120+ MPa vacuum-tight ceramic-to-metal interface.</p>
+                        </div>
+                        <div class="col-md-4 text-md-end small text-white-50">
+                            <span>Published: <time datetime="2026-12-19">December 19, 2026</time></span><br>
+                            <span>Read time: 10 minutes | Process Metallurgy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <article class="article-content">
+
+                        <div class="feature-highlight">
+                            <h2 class="h5 fw-bold mb-2 text-primary"><i class="fas fa-flask me-2"></i> Engineering Summary</h2>
+                            <p class="mb-0">
+                                Molybdenum-Manganese (Mo-Mn) metallization remains the industrial benchmark for joining precision structural alumina (92%–96% Al₂O₃) to Kovar, copper, and stainless steel hardware. Unlike planar foil-bonding processes (<a href="./dbc-ceramic-substrate.html" class="fw-semibold">DBC</a> and <a href="./amb-ceramic-substrate.html" class="fw-semibold">AMB</a>), Mo-Mn operates on three-dimensional collars, bores, and end faces, creating a sintered refractory skeleton interlocked with aluminosilicate glass that survives 780°C–950°C brazing and holds helium leak tightness below <strong>1 &times; 10⁻⁹ atm&middot;cc/s</strong>.
+                            </p>
+                        </div>
+
+                        <h2>1. Why Mo-Mn Dominates Structural Ceramic-to-Metal Joining</h2>
+                        <p>
+                            High-voltage DC contactors, X-ray tube envelopes, microwave magnetron windows, and ultra-high vacuum (UHV) electrical feedthroughs require metal flanges bonded directly onto thick cylindrical or stepped alumina insulators. Direct soldering onto ceramic fails due to non-wetting and weak mechanical strength, while polymer adhesives outgas in vacuum and degrade above 200°C.
+                        </p>
+                        <p>
+                            The Mo-Mn process solves this by metallizing only the intended sealing surfaces after the ceramic body has already been sintered and precision diamond-ground to final tolerance. Because firing temperatures (1350°C–1500°C) remain safely below alumina's sintering/softening threshold (~1600°C+), existing concentricity, flatness, and bore dimensions stay intact while building a refractory anchor layer ready for silver-copper eutectic brazing.
+                        </p>
+
+                        <div class="infographic-wrapper my-4">
+                            <img src="img/Article3/momn-brazing-cross-section.webp" class="img-fluid rounded" alt="Cross-section stack-up of Mo-Mn ceramic metallization layer, nickel barrier, BAg-8 braze, and Kovar flange" width="900" height="486" fetchpriority="high" decoding="async">
+                            <div class="infographic-caption">
+                                Figure 1: Cross-sectional metallurgical stack-up from sintered 92%–96% Al₂O₃ grain boundaries through the MnO-silicate reaction zone, sintered Mo network, diffused nickel barrier, BAg-8 braze fillet, and Kovar/OFHC copper flange.
+                            </div>
+                        </div>
+
+                        <h2>2. Wet-Hydrogen Reaction Chemistry &amp; Glass-Phase Migration</h2>
+                        <p>
+                            Successful Mo-Mn adhesion hinges on two tightly coupled chemical events during furnace firing: selective oxidation of manganese in a moist reducing atmosphere and controlled liquid-phase glass wetting.
+                        </p>
+                        <ul>
+                            <li><strong>Paste Formulation (~80Mo : 20Mn):</strong> Submicron molybdenum particles (typically 1.5–3.0 &mu;m) provide the high-melting-point refractory conductive frame, while 15%–25% metallic manganese (or MnO₂) acts as the reactive ceramic coupling agent. For low-glass ceramics (&gt;97% Al₂O₃), controlled glass frit (SiO₂-CaO-MgO-Al₂O₃) or TiO₂ additives are blended directly into the paste.</li>
+                            <li><strong>Dew-Point Window (+20°C to +35°C):</strong> Firing takes place in wet N₂/H₂ (forming gas bubbled through temperature-controlled water). Under this controlled partial oxygen pressure, thermodynamic equilibrium keeps molybdenum purely metallic while selectively oxidizing manganese into reactive <strong>MnO</strong>.</li>
+                            <li><strong>Liquid Phase Interlocking:</strong> Between 1350°C and 1480°C, MnO reacts with silica, calcia, and alumina already present in the ceramic's intergranular glassy phase to form a low-viscosity manganese aluminosilicate melt and crystalline <strong>MnO&middot;Al₂O₃</strong> spinel. Capillary forces pull this molten glass upward into the pores of the sintering molybdenum skeleton, locking the metal chemically and mechanically into the ceramic grain structure upon cooling.</li>
+                        </ul>
+
+                        <h2>3. Ceramic Purity Rules: Why 92%–96% Al₂O₃ Differs from 99.6% Al₂O₃</h2>
+                        <p>
+                            Engineers specifying Mo-Mn frequently overlook the role of ceramic grain-boundary glass content. Standard <strong>92% and 95%–96% Al₂O₃</strong> formulations contain 4%–8% intentionally engineered CaO-MgO-SiO₂ glassy phases. During wet-H₂ firing, this secondary phase migrates smoothly into the metallization voids, consistently delivering <strong>80–120+ MPa ASTM F19 tensile pull strength</strong> with cohesive fracture inside the alumina body rather than interfacial peeling.
+                        </p>
+                        <p>
+                            By contrast, ultra-pure <strong>99.5%–99.6% Al₂O₃</strong> and flux-free <strong>Aluminum Nitride (AlN)</strong> lack sufficient native silicate glass. Applying unmodified 80Mo:20Mn ink to 99.6% alumina results in incomplete glass infiltration and weak peel adhesion. For 99%+ alumina or AlN components requiring hard brazing, engineers must specify either glass-modified Mo-Mn inks or switch to <a href="./tungsten-ceramic-metallization-guide.html" class="fw-semibold text-primary">Refractory Tungsten (W) Metallization</a> or vacuum <a href="./amb-ceramic-substrate.html" class="fw-semibold text-primary">Active Metal Brazing (AMB)</a>.
+                        </p>
+
+                        <h2>4. Process Sequence &amp; Why Nickel Barrier Sintering Is Mandatory</h2>
+                        <div class="process-flow-step">
+                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">1</span> Ultrasonic Clean &amp; Burnout</h3>
+                            <p class="mb-0 small text-secondary">Machined Al₂O₃ rings and plates undergo alkaline/ultrasonic degreasing and thermal pre-bake (~900°C air) to eliminate machining oils or handling residues from porous grain pockets.</p>
+                        </div>
+                        <div class="process-flow-step">
+                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">2</span> Precision Screen Printing / Roller Coating</h3>
+                            <p class="mb-0 small text-secondary">Planar pads and rings are screen-printed (15–25 &mu;m wet deposit for 10–20 &mu;m fired thickness), while cylindrical OD/ID bores receive automated rotary blade or roller transfer coating with clean un-metallized creepage margins.</p>
+                        </div>
+                        <div class="process-flow-step">
+                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">3</span> Wet-H₂ / N₂ Pusher Furnace Sintering (1350°C–1500°C)</h3>
+                            <p class="mb-0 small text-secondary">Binder burnout occurs cleanly below 600°C, followed by soaking at peak temperature under tightly monitored dew point to drive Mo necking and Mn-silicate glass infiltration without blistering.</p>
+                        </div>
+                        <div class="process-flow-step">
+                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">4</span> Electrolytic Nickel Plating (2–5 &mu;m) &amp; 850°C H₂ Diffusion Sinter</h3>
+                            <p class="mb-0 small text-secondary">Molten silver-copper braze cannot wet bare molybdenum surfaces. Plating 2–5 &mu;m of high-purity nickel (or double Ni-plate + sinter cycles) followed by an ~850°C H₂ sinter eliminates hydrogen embrittlement, diffuses Ni slightly into the Mo skeleton, and presents a continuous solderable/brazable face that prevents molten Ag-Cu from eroding into the glass interface.</p>
+                        </div>
+
+                        <h2>5. Braze Alloy &amp; Counter-Metal Pairing Rules</h2>
+                        <div class="table-responsive my-4">
+                            <table class="table table-bordered align-middle small">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Metal Counterpart</th>
+                                        <th>CTE (ppm/K)</th>
+                                        <th>Recommended Braze</th>
+                                        <th>Design Consideration vs. Al₂O₃ (~7.2 ppm/K)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold">Kovar (Fe-29Ni-17Co)</td>
+                                        <td>5.2 – 5.8</td>
+                                        <td>BAg-8 (72Ag-28Cu, 780°C)</td>
+                                        <td>Closest thermal match; minimal hoop tension; industry default for feedthrough sleeves &amp; frames.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Alloy 42 / Fe-Ni</td>
+                                        <td>4.5 – 6.0</td>
+                                        <td>BAg-8 / Cu-Ag-Pd</td>
+                                        <td>Used for lead pins and relay terminals; maintain thin flexible lip (&le;0.5 mm wall) on large IDs.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">OFHC Copper</td>
+                                        <td>16.8 – 17.5</td>
+                                        <td>BAg-8 / BAg-8a</td>
+                                        <td>High ductility absorbs strain; use stepped thin-wall Cu skirts or balanced sandwich seals to prevent ceramic spalling.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">304L / 316L Stainless</td>
+                                        <td>16.0 – 17.3</td>
+                                        <td>Ni-plated + BAg-8 / Au-Ni</td>
+                                        <td>High stiffness demands flexible Kovar transition ring (ceramic &rarr; Kovar &rarr; stainless flange) for diameters &gt;15 mm.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h2>6. DFM Checklist Before Releasing Drawings</h2>
+                        <ul>
+                            <li><strong>Maintain Creepage &amp; Edge Pullback:</strong> Keep &ge;0.30–0.50 mm pullback from unchamfered sharp ceramic corners to prevent meniscus paste overflow and flashover arcs during HV hi-pot testing.</li>
+                            <li><strong>Avoid Over-Thick Firing (&gt;25 &mu;m):</strong> Excessive paste thickness causes incomplete glass infiltration up to the top skin, resulting in superficial Ni delamination under tensile pull testing.</li>
+                            <li><strong>Avoid Bare Stainless-to-Alumina Butt Seals:</strong> For rigid CF flanges above 15 mm diameter, interpose a thin Kovar expansion sleeve (~0.4–0.6 mm wall) rather than brazing rigid stainless steel straight to ceramic.</li>
+                            <li><strong>Specify Acceptance Tests Explicitly:</strong> Call out target plating thickness (e.g., 3–5 &mu;m Ni), helium fine leak limit (&lt;1&times;10⁻⁹ atm&middot;cc/s), and ASTM F19 witness tensile coupon qualification on production lots.</li>
+                        </ul>
+
+                        <div class="card border-primary bg-light mt-5">
+                            <div class="card-body p-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                                <div>
+                                    <h3 class="h5 fw-bold text-primary mb-1">Need Custom Mo-Mn Metallized Ceramics or Brazed Assemblies?</h3>
+                                    <p class="small text-secondary mb-0">Explore full specifications, ceramic purities, and RFQ support on our dedicated Mo-Mn &amp; Tungsten manufacturing page.</p>
+                                </div>
+                                <a href="./mo-mn-tungsten-ceramic-metallization.html" class="btn btn-jm-primary">View Mo-Mn &amp; W Specs &rarr;</a>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-top">
+                            <h3 class="h5 fw-bold mb-3">Related Engineering Guides</h3>
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./tungsten-ceramic-metallization-guide.html" class="text-decoration-none text-dark">Tungsten Ceramic Metallization Guide</a></h4>
+                                        <p class="small text-muted mb-0">Co-fired vs. post-fired W on AlN &amp; 99% Al₂O₃, CTE matching &amp; Ni/Au plating.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./ceramic-metallization-processes.html" class="text-decoration-none text-dark">Ceramic Metallization Overview</a></h4>
+                                        <p class="small text-muted mb-0">Comparing DPC, DBC, AMB, Mo-Mn, and Tungsten side by side.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./understanding-htcc-ceramic-packaging.html" class="text-decoration-none text-dark">Understanding HTCC Packaging</a></h4>
+                                        <p class="small text-muted mb-0">Multilayer co-fired W/Mo ceramic enclosures with brazed Kovar rings.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Industrial Footer -->
+    <footer class="jm-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="110" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
+                    <p class="small text-slate-400 mb-3">
+                        Shenzhen Jimei Technology Co., Ltd. is a direct manufacturer focused on Ceramic Powder, Ceramic Substrates, Fine Ceramics, Metallization of Ceramic Substrates (DPC, DBC, AMB, Mo-Mn/W), and HTCC Ceramic Packages for global semiconductor, power electronics, RF, and vacuum systems.
+                    </p>
+                    <div class="small text-slate-400">
+                        <i class="fas fa-certificate text-info me-1"></i> ISO 9001:2015 &amp; ISO 14001:2015 Certified
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Product Portfolio</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./ceramic-powder.html">Ceramic Powder (AlN &amp; Technical)</a></li>
+                        <li><a href="./bare-ceramic-substrates.html">Ceramic Substrate (Bare AlN, Al₂O₃, Si₃N₄)</a></li>
+                        <li><a href="./precision-ceramic-products.html">Fine Ceramics (AlN Heaters &amp; Structural)</a></li>
+                        <li><a href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
+                        <li><a href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
+                        <li><a href="./mo-mn-tungsten-ceramic-metallization.html">Mo-Mn &amp; Tungsten Metallization</a></li>
+                        <li><a href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Resources &amp; Company</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./products.html">Product Comparison Matrix</a></li>
+                        <li><a href="./technical-resources.html">Technical Resource Hub</a></li>
+                        <li><a href="./mo-mn-ceramic-metallization-guide.html">Mo-Mn Metallization Guide</a></li>
+                        <li><a href="./tungsten-ceramic-metallization-guide.html">Tungsten Metallization Guide</a></li>
+                        <li><a href="./about.html">About Jimei Materials</a></li>
+                        <li><a href="./contact.html">Request Engineering Quote</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Direct Contact</h5>
+                    <div class="jm-footer-contact-item"><i class="fas fa-envelope"></i><div><div class="text-white small fw-bold">Sales &amp; Engineering RFQ</div><a href="mailto:sales@jimei-materials.com">sales@jimei-materials.com</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-phone-alt"></i><div><div class="text-white small fw-bold">Direct Phone</div><a href="tel:+8614745373293">+86-147-4537-3293</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-map-marker-alt"></i><div class="small"><span class="text-white fw-bold">Factory Address:</span><br>First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, 518104, China</div></div>
+                </div>
+            </div>
+            <div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+                <div>&copy; 2026 Shenzhen Jimei Technology Co., Ltd. All Rights Reserved.</div>
+                <div class="d-flex gap-3">
+                    <a href="./privacy-policy.html">Privacy Policy</a>
+                    <a href="./terms-of-service.html">Terms of Service</a>
+                    <a href="./sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/main.min.js"></script>
+    <script defer src="js/analytics.js"></script>
+</body>
+</html>

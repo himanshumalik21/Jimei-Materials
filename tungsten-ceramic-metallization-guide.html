@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tungsten Ceramic Metallization: Co-Fired vs Post-Fired | Jimei</title>
+
+    <meta name="description" content="Technical comparison of co-fired (1500-1600°C) vs post-fired tungsten (W) ceramic metallization on AlN & Al2O3, CTE matching (~4.5 ppm/K), and Ni/Au finishes.">
+    <meta name="keywords" content="tungsten ceramic metallization, co-fired tungsten ceramic, post-fired thick film tungsten, AlN tungsten metallization, refractory W paste Al2O3, tungsten via filling HTCC, embedded tungsten heater AlN">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Jimei Materials">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://jimei-materials.com/tungsten-ceramic-metallization-guide.html">
+    <link rel="alternate" hreflang="en" href="https://jimei-materials.com/tungsten-ceramic-metallization-guide.html">
+    <link rel="alternate" hreflang="x-default" href="https://jimei-materials.com/tungsten-ceramic-metallization-guide.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jimei-materials.com/tungsten-ceramic-metallization-guide.html">
+    <meta property="og:title" content="Tungsten Ceramic Metallization: Co-Fired vs Post-Fired | Jimei">
+    <meta property="og:description" content="Technical comparison of co-fired (1500-1600°C) vs post-fired tungsten (W) ceramic metallization on AlN & Al2O3, CTE matching (~4.5 ppm/K), and Ni/Au finishes.">
+    <meta property="og:image" content="https://jimei-materials.com/img/Article3/tungsten-cofired-vs-postfired.webp">
+    <meta property="og:image:width" content="900">
+    <meta property="og:image:height" content="486">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-19T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-19T00:00:00+00:00">
+    <meta property="article:author" content="Jimei Materials Engineering Team">
+    <meta property="article:section" content="Ceramic Metallization">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jimei-materials.com/tungsten-ceramic-metallization-guide.html">
+    <meta name="twitter:title" content="Tungsten Ceramic Metallization: Co-Fired vs Post-Fired | Jimei">
+    <meta name="twitter:description" content="Technical comparison of co-fired (1500-1600°C) vs post-fired tungsten (W) ceramic metallization on AlN & Al2O3, CTE matching (~4.5 ppm/K), and Ni/Au finishes.">
+    <meta name="twitter:image" content="https://jimei-materials.com/img/Article3/tungsten-cofired-vs-postfired.webp">
+
+    <!-- Performance & Preconnect Hints -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://api.web3forms.com">
+    <link rel="preload" href="img/logo.webp" as="image" type="image/webp">
+    <link rel="preload" href="img/Article3/tungsten-cofired-vs-postfired.webp" as="image" type="image/webp">
+
+    <!-- Bootstrap 5 CSS & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/industrial-theme.css">
+
+    <style>
+        :root { --primary: #28495a; --secondary: #1a6b8a; --light: #f8f9fa; }
+        img { max-width: 100%; height: auto; }
+        .page-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); padding: 110px 0 60px; color: white; position: relative; }
+        .page-header h1 { font-size: clamp(1.75rem, 3.8vw, 2.65rem); font-weight: 800; margin-bottom: 1rem; }
+        .breadcrumb { background: transparent; padding: 0; margin-bottom: 1rem; }
+        .breadcrumb-item a { color: rgba(255,255,255,0.9); text-decoration: none; }
+        .breadcrumb-item.active { color: #ffffff; font-weight: 500; }
+        .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.5); }
+        .article-content { line-height: 1.75; font-size: 1.07rem; color: #334155; }
+        .article-content h2 { color: var(--primary); margin-top: 2.5rem; margin-bottom: 1.15rem; font-weight: 700; font-size: 1.65rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.45rem; }
+        .article-content h3 { color: var(--secondary); margin-top: 1.75rem; margin-bottom: 0.85rem; font-weight: 600; font-size: 1.25rem; }
+        .feature-highlight { background: linear-gradient(135deg, rgba(40,73,90,0.05) 0%, rgba(26,107,138,0.05) 100%); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 1.5rem; margin: 1.75rem 0; }
+        .infographic-wrapper { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(0,0,0,0.04); text-align: center; }
+        .infographic-caption { font-size: 0.9rem; color: #64748b; margin-top: 0.85rem; text-align: left; }
+    </style>
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://jimei-materials.com/#organization",
+                "name": "Shenzhen Jimei Technology Co., Ltd.",
+                "url": "https://jimei-materials.com/",
+                "logo": "https://jimei-materials.com/img/logo.webp"
+            },
+            {
+                "@type": "TechArticle",
+                "@id": "https://jimei-materials.com/tungsten-ceramic-metallization-guide.html#article",
+                "headline": "Tungsten (W) Ceramic Metallization: Co-Fired vs. Post-Fired Processes for AlN, Al2O3 & Hermetic Packaging",
+                "description": "Technical comparison of co-fired (1500-1600°C) vs post-fired tungsten (W) ceramic metallization on AlN & Al2O3, CTE matching (~4.5 ppm/K), and Ni/Au finishes.",
+                "image": ["https://jimei-materials.com/img/Article3/tungsten-cofired-vs-postfired.webp"],
+                "author": { "@type": "Organization", "name": "Jimei Materials Engineering Team", "url": "https://jimei-materials.com/" },
+                "publisher": { "@id": "https://jimei-materials.com/#organization" },
+                "datePublished": "2026-12-19T00:00:00+00:00",
+                "dateModified": "2026-12-19T00:00:00+00:00",
+                "articleSection": "Ceramic Metallization",
+                "keywords": "tungsten ceramic metallization, co-fired W vs post-fired W, AlN tungsten metallizing, refractory conductor CTE, Ni Au tungsten plating",
+                "inLanguage": "en-US",
+                "timeRequired": "PT9M"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimei-materials.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Technical Resources", "item": "https://jimei-materials.com/technical-resources.html" },
+                    { "@type": "ListItem", "position": 3, "name": "Tungsten Ceramic Metallization Guide", "item": "https://jimei-materials.com/tungsten-ceramic-metallization-guide.html" }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script src="js/consent-datalayer.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MF30RCX51H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MF30RCX51H', { 'anonymize_ip': true, 'allow_google_signals': false, 'restricted_data_processing': true });
+    </script>
+</head>
+
+<body class="d-flex flex-column h-100">
+    <!-- Topbar -->
+    <div class="jm-topbar py-1 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="fas fa-check-circle text-info me-1"></i> ISO 9001 &amp; ISO 14001 Certified Ceramic Manufacturer</span>
+                <span><i class="fas fa-microchip text-info me-1"></i> Ceramic Powder, Substrates, Fine Ceramics, Metallization (DPC/DBC/AMB/W) &amp; HTCC</span>
+            </div>
+            <div>
+                <a href="mailto:sales@jimei-materials.com" class="me-3"><i class="fas fa-envelope text-info me-1"></i> sales@jimei-materials.com</a>
+                <a href="tel:+8614745373293"><i class="fas fa-phone-alt text-info me-1"></i> +86-147-4537-3293</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-jm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html" aria-label="Jimei Materials Home">
+                <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials Logo" width="110" height="52" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+                        <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                            <li><a class="dropdown-item" href="./ceramic-powder.html">Ceramic Powder</a></li>
+                            <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Ceramic Substrate</a></li>
+                            <li><a class="dropdown-item" href="./precision-ceramic-products.html">Fine Ceramics</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li class="dropdown-header small text-uppercase text-muted">Metallization of Ceramic Substrate</li>
+                            <li><a class="dropdown-item" href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
+                            <li><a class="dropdown-item" href="./mo-mn-tungsten-ceramic-metallization.html">Mo-Mn &amp; Tungsten Metallization</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
+                            <li><a class="dropdown-item" href="./products.html">Product Comparison</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="./technical-resources.html">Resources</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-jm-primary btn-sm" href="./contact.html"><i class="fas fa-file-invoice me-1"></i> Request a Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-shrink-0">
+        <header class="page-header" role="banner">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="./technical-resources.html">Technical Resources</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Tungsten Metallization Guide</li>
+                    </ol>
+                </nav>
+                <h1>Tungsten (W) Ceramic Metallization: Co-Fired vs. Post-Fired Processes for AlN &amp; Al₂O₃</h1>
+                <div class="mt-3 text-white">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <p class="lead mb-2">Matching tungsten's ~4.5 ppm/K thermal expansion and 3422°C melting point to Aluminum Nitride wafer heaters, co-fired HTCC packages, and high-purity alumina feedthroughs.</p>
+                        </div>
+                        <div class="col-md-4 text-md-end small text-white-50">
+                            <span>Published: <time datetime="2026-12-19">December 19, 2026</time></span><br>
+                            <span>Read time: 9 minutes | Process Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <article class="article-content">
+
+                        <div class="feature-highlight">
+                            <h2 class="h5 fw-bold mb-2 text-primary"><i class="fas fa-cogs me-2"></i> Engineering Summary</h2>
+                            <p class="mb-0">
+                                While copper-based metallization (<a href="./dpc-ceramic-substrate.html" class="fw-semibold">DPC</a>, <a href="./dbc-ceramic-substrate.html" class="fw-semibold">DBC</a>, and <a href="./amb-ceramic-substrate.html" class="fw-semibold">AMB</a>) excels at high-current low-resistance routing, copper melts at 1085°C and expands nearly 4&times; faster than Aluminum Nitride (AlN). <strong>Tungsten (W)</strong>—with a 3422°C melting point and a ~4.5 ppm/K coefficient of thermal expansion virtually identical to AlN and silicon—enables monolithic 1600°C co-firing inside multilayer ceramics as well as robust post-fired braze pads on glass-free ceramics.
+                            </p>
+                        </div>
+
+                        <h2>1. Why Tungsten Occupies a Unique Place in Ceramic Metallization</h2>
+                        <p>
+                            Selecting a metallization metal becomes critical once a ceramic assembly experiences either internal co-sintering above 1500°C or continuous service temperatures past 500°C. Pure tungsten satisfies three engineering constraints simultaneously:
+                        </p>
+                        <ul>
+                            <li><strong>Refractory Co-Sintering Window (1500°C–1850°C):</strong> Tungsten stays solid through both alumina (~1550°C–1600°C) and aluminum nitride (~1750°C–1850°C) densification cycles without melting, volatilizing, or softening.</li>
+                            <li><strong>Near-Zero Thermal Mismatch on AlN:</strong> AlN substrates expand at ~4.5–4.7 ppm/K; tungsten expands at ~4.5 ppm/K. This near-exact match suppresses interface shear cracking across thick multi-hundred-millimeter <a href="./precision-ceramic-products.html" class="fw-semibold">AlN wafer heaters</a> and electrostatic chucks cycled from room temperature to &gt;600°C.</li>
+                            <li><strong>Silicate-Free Bonding Option:</strong> Unlike classic <a href="./mo-mn-ceramic-metallization-guide.html" class="fw-semibold">Mo-Mn thick films</a> that depend on native glassy SiO₂-CaO phases in 92%–96% Al₂O₃, tungsten metallization bonds effectively onto 99.6% alumina and yttria-sintered AlN.</li>
+                        </ul>
+
+                        <div class="infographic-wrapper my-4">
+                            <img src="img/Article3/tungsten-cofired-vs-postfired.webp" class="img-fluid rounded" alt="Side-by-side comparison of Co-Fired Tungsten vs Post-Fired Thick-Film Tungsten ceramic metallization" width="900" height="486" fetchpriority="high" decoding="async">
+                            <div class="infographic-caption">
+                                Figure 1: Co-Fired Tungsten metallization on green ceramic tape (left) versus Post-Fired surface Tungsten metallization on pre-sintered Al₂O₃/AlN plates (right).
+                            </div>
+                        </div>
+
+                        <h2>2. Co-Fired Tungsten vs. Post-Fired Tungsten: Choosing the Right Route</h2>
+                        <div class="table-responsive my-4">
+                            <table class="table table-bordered align-middle small">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Attribute</th>
+                                        <th class="text-primary">Mode A: Co-Fired Tungsten</th>
+                                        <th class="text-primary">Mode B: Post-Fired Thick-Film Tungsten</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold">Ceramic Starting State</td>
+                                        <td>Unfired ("green") Al₂O₃ or AlN tape-cast sheets</td>
+                                        <td>Pre-sintered, diamond-ground dense Al₂O₃ or AlN blanks</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Firing Profile</td>
+                                        <td>1500°C–1600°C+ reducing H₂/N₂ (Al₂O₃) or dry N₂ (AlN)</td>
+                                        <td>1400°C–1550°C forming gas / controlled atmosphere</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Dimensional Shrinkage</td>
+                                        <td>15%–20% X/Y linear shrinkage during sintering (matched paste/tape shrink rate)</td>
+                                        <td>Near-zero ceramic shrinkage (&plusmn;0.02–0.05 mm feature registration possible)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">3D Buried Routing &amp; Vias</td>
+                                        <td class="text-success fw-bold">Yes — full multilayer traces, planes &amp; hermetic filled vias</td>
+                                        <td>Surface &amp; edge metallization only (or pre-drilled through-holes)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Primary Hardware</td>
+                                        <td><a href="./htcc-ceramic-substrates.html" class="fw-semibold">HTCC hermetic packages</a>, embedded AlN heaters, RF waveguides</td>
+                                        <td>HV AlN shaft terminal pads, X-ray tubes, machined alumina collars</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h2>3. Co-Fired Shrinkage Matching &amp; Paste Formulation</h2>
+                        <p>
+                            The primary engineering discipline in co-fired tungsten processing is matching the sintering shrinkage curve of the metallic tungsten ink to the surrounding green ceramic tape. Bare submicron tungsten begins necking earlier (~1100°C–1300°C) than alumina or AlN densification (~1450°C–1750°C). Without inorganic retarders—such as micron Al₂O₃ or AlN ceramic filler additions mixed directly into the tungsten paste—internal traces will densify prematurely, creating camber, micro-delamination along layer interfaces, or cracked buried vias.
+                        </p>
+                        <p>
+                            When properly balanced, co-firing produces a graded mechanical lock where ceramic grains grow around the sintered tungsten particles, creating impervious via walls capable of passing <strong>&lt;1 &times; 10⁻⁸ atm&middot;cc/s</strong> helium leak checks even after repeated thermal shock.
+                        </p>
+
+                        <h2>4. Post-Fired Tungsten on Aluminum Nitride (AlN)</h2>
+                        <p>
+                            Aluminum Nitride is chemically reactive toward silica-rich glasses and moisture at high temperature. Standard Mo-Mn pastes containing lead-free silicate glasses oxidize AlN surfaces into foamy Al₂O₃/AlON pockets accompanied by nitrogen gas outgassing—causing porous blisters inside the metallization.
+                        </p>
+                        <p>
+                            To metallize sintered AlN cleanly for terminal pins, thermocouple wells, or RF mounts, post-fired tungsten pastes replace volatile silicates with refractory yttria-aluminate (Y₂O₃-Al₂O₃) or rare-earth oxide binders fired in dry N₂ / forming gas at 1450°C–1550°C. This preserves AlN's 170–230 W/m&middot;K thermal conductivity while anchoring durable brazing pads directly onto CNC-finished AlN heaters and structural blocks.
+                        </p>
+
+                        <h2>5. Surface Finishing: Electrolytic Ni, Sintering &amp; Gold Plating</h2>
+                        <p>
+                            Raw sintered tungsten oxidizes rapidly in air above ~400°C and exhibits very low bulk conductivity (~5.3 &mu;&Omega;&middot;cm versus Cu at 1.7 &mu;&Omega;&middot;cm; typical sheet resistance 8–15 m&Omega;/&square;). Consequently, exposed surface pads nearly always require barrier plating:
+                        </p>
+                        <ol>
+                            <li><strong>Electroless or Electrolytic Nickel (2.0–5.0 &mu;m):</strong> Provides corrosion passivity, promotes solder/braze wetting, and blocks intermetallic grain-boundary migration during 780°C–850°C Kovar or copper brazing.</li>
+                            <li><strong>~850°C Hydrogen Diffusion Anneal:</strong> For hermetic braze pads, sintering the Ni strike locks nickel atoms into the sintered W surface so plated layers never blister under thermal outgassing.</li>
+                            <li><strong>Electroplated Gold (0.5–3.0 &mu;m):</strong> Applied over nickel when assemblies require Au-wire bonding (&ge;1.5 &mu;m soft Au), AuSn eutectic die attach, or long-shelf-life solderability in military and space environments.</li>
+                        </ol>
+
+                        <h2>6. Electrical &amp; Geometric Trade-Offs vs. DPC, DBC &amp; AMB</h2>
+                        <p>
+                            Because sintered tungsten sheet resistance (8–15 m&Omega;/&square;) is roughly 15–30&times; higher than thick DBC/AMB copper foil, tungsten is rarely chosen for carrying 50A–200A switching currents across flat power module traces. Instead, engineers pair <a href="./mo-mn-tungsten-ceramic-metallization.html" class="fw-semibold text-primary">Tungsten and Mo-Mn metallization</a> with thick <a href="./dbc-ceramic-substrate.html" class="fw-semibold">DBC</a> or <a href="./amb-ceramic-substrate.html" class="fw-semibold">AMB</a> substrates selectively—assigning copper foil to high-current power switching while reserving tungsten and Mo-Mn for sealed hermetic feedthroughs, embedded heaters, and extreme-temperature structural terminals.
+                        </p>
+
+                        <div class="card border-primary bg-light mt-5">
+                            <div class="card-body p-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                                <div>
+                                    <h3 class="h5 fw-bold text-primary mb-1">Evaluate Tungsten &amp; Mo-Mn Metallization for Your Assembly</h3>
+                                    <p class="small text-secondary mb-0">Submit Gerber, STEP, or DXF files for DFM review across AlN, 92%–99.6% Al₂O₃, and Kovar-brazed hardware.</p>
+                                </div>
+                                <a href="./mo-mn-tungsten-ceramic-metallization.html" class="btn btn-jm-primary">View Mo-Mn &amp; W Page &rarr;</a>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-top">
+                            <h3 class="h5 fw-bold mb-3">Related Engineering Guides</h3>
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./mo-mn-ceramic-metallization-guide.html" class="text-decoration-none text-dark">Mo-Mn Ceramic Metallization Guide</a></h4>
+                                        <p class="small text-muted mb-0">Wet-H₂ dew point reaction chemistry &amp; BAg-8 brazing on alumina rings.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./understanding-htcc-ceramic-packaging.html" class="text-decoration-none text-dark">Understanding HTCC Ceramic Packaging</a></h4>
+                                        <p class="small text-muted mb-0">Co-fired green tape routing, stepped wire-bond shelves &amp; seal rings.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-light p-3">
+                                        <h4 class="h6 fw-bold mb-1"><a href="./aln-heating-plates-semiconductor-pvd-cvd-etch.html" class="text-decoration-none text-dark">AlN Heating Plates for PVD/CVD</a></h4>
+                                        <p class="small text-muted mb-0">Co-fired refractory tungsten resistors inside high-uniformity AlN chucks.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Industrial Footer -->
+    <footer class="jm-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="img/logo.webp" onerror="this.onerror=null; this.src='img/jimei-logo.png';" alt="Jimei Materials" width="110" height="52" class="footer-logo mb-3 bg-white p-2 rounded">
+                    <p class="small text-slate-400 mb-3">
+                        Shenzhen Jimei Technology Co., Ltd. is a direct manufacturer focused on Ceramic Powder, Ceramic Substrates, Fine Ceramics, Metallization of Ceramic Substrates (DPC, DBC, AMB, Mo-Mn/W), and HTCC Ceramic Packages for global semiconductor, power electronics, RF, and vacuum systems.
+                    </p>
+                    <div class="small text-slate-400">
+                        <i class="fas fa-certificate text-info me-1"></i> ISO 9001:2015 &amp; ISO 14001:2015 Certified
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Product Portfolio</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./ceramic-powder.html">Ceramic Powder (AlN &amp; Technical)</a></li>
+                        <li><a href="./bare-ceramic-substrates.html">Ceramic Substrate (Bare AlN, Al₂O₃, Si₃N₄)</a></li>
+                        <li><a href="./precision-ceramic-products.html">Fine Ceramics (AlN Heaters &amp; Structural)</a></li>
+                        <li><a href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
+                        <li><a href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
+                        <li><a href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
+                        <li><a href="./mo-mn-tungsten-ceramic-metallization.html">Mo-Mn &amp; Tungsten Metallization</a></li>
+                        <li><a href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Resources &amp; Company</h5>
+                    <ul class="jm-footer-links">
+                        <li><a href="./products.html">Product Comparison Matrix</a></li>
+                        <li><a href="./technical-resources.html">Technical Resource Hub</a></li>
+                        <li><a href="./mo-mn-ceramic-metallization-guide.html">Mo-Mn Metallization Guide</a></li>
+                        <li><a href="./tungsten-ceramic-metallization-guide.html">Tungsten Metallization Guide</a></li>
+                        <li><a href="./about.html">About Jimei Materials</a></li>
+                        <li><a href="./contact.html">Request Engineering Quote</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Direct Contact</h5>
+                    <div class="jm-footer-contact-item"><i class="fas fa-envelope"></i><div><div class="text-white small fw-bold">Sales &amp; Engineering RFQ</div><a href="mailto:sales@jimei-materials.com">sales@jimei-materials.com</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-phone-alt"></i><div><div class="text-white small fw-bold">Direct Phone</div><a href="tel:+8614745373293">+86-147-4537-3293</a></div></div>
+                    <div class="jm-footer-contact-item"><i class="fas fa-map-marker-alt"></i><div class="small"><span class="text-white fw-bold">Factory Address:</span><br>First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, 518104, China</div></div>
+                </div>
+            </div>
+            <div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+                <div>&copy; 2026 Shenzhen Jimei Technology Co., Ltd. All Rights Reserved.</div>
+                <div class="d-flex gap-3">
+                    <a href="./privacy-policy.html">Privacy Policy</a>
+                    <a href="./terms-of-service.html">Terms of Service</a>
+                    <a href="./sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/main.min.js"></script>
+    <script defer src="js/analytics.js"></script>
+</body>
+</html>

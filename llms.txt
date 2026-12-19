@@ -1,15 +1,15 @@
 # Shenzhen Jimei Technology Co., Ltd. (Jimei Materials)
 
-> Direct manufacturer giving equal engineering priority to 7 product lines: Ceramic Powder, Ceramic Substrate, Fine Ceramics, DPC Ceramic Substrates, DBC Ceramic Substrates, AMB Ceramic Substrates, and HTCC Ceramic Packages — serving OEM and OSAT buyers across the USA, Europe (EU + UK + EFTA), Japan, South Korea, and Canada.
+> Direct manufacturer giving equal engineering priority to 8 product lines: Ceramic Powder, Ceramic Substrate, Fine Ceramics, DPC Ceramic Substrates, DBC Ceramic Substrates, AMB Ceramic Substrates, Mo-Mn & Tungsten Ceramic Metallization, and HTCC Ceramic Packages — serving OEM and OSAT buyers across the USA, Europe (EU + UK + EFTA), Japan, South Korea, Canada, Australia, Vietnam, and India.
 
 - Canonical Site: https://jimei-materials.com/
 - Manufacturer: Shenzhen Jimei Technology Co., Ltd.
 - Facility Address: First Industrial Zone, Haosan Linpokeng, Xinqiao Street, Bao'an District, Shenzhen, 518104, China
 - Certifications: ISO 9001:2015, ISO 14001:2015
-- Target Markets: USA, Germany & Europe (EU + UK + EFTA), Japan, South Korea, Canada
+- Target Markets: USA, Germany & Europe (EU + UK + EFTA), Japan, South Korea, Canada, Australia, Vietnam, India
 - Inquiries & RFQ: sales@jimei-materials.com | +86-147-4537-3293 | [Contact & RFQ Form](https://jimei-materials.com/contact.html)
 
-## Equal-Weight Product Line Hubs (7 Canonical Categories)
+## Equal-Weight Product Line Hubs (8 Canonical Categories)
 
 1. [Ceramic Powder (`ceramic_powder`)](https://jimei-materials.com/ceramic-powder.html): High-purity Aluminum Nitride (AlN) synthesis (1,000 tons/yr) via carbothermal reduction & SHS — H-E/H-G/H-B raw powders (D50 1.2–1.5 um, O < 0.75–0.90 wt%, Fe < 5–30 ppm), HGS-80 granulated powder (5 wt% Y2O3, D50 80–90 um), and F10–F150 spherical TIM fillers (5–155 um).
 2. [Ceramic Substrate (`ceramic_substrate`)](https://jimei-materials.com/bare-ceramic-substrates.html): Uncoated tape-cast (0.15–2.0 mm) and dry-pressed (up to phi 300 mm, 1.5–20 mm) AlN-170/200/230 (LFA 203.8 & 232.1 W/m*K), 96%/99.6% Al2O3, ZTA (>=600 MPa), and Si3N4 (>=700 MPa, 0.2–0.32 mm) wafers with Ra <= 0.03 um optical polish and +-0.02 mm laser micro-via drilling.
@@ -17,11 +17,12 @@
 4. [DPC Ceramic Substrates (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-ceramic-substrate.html): Direct Plated Copper (DPC) thin-film magnetron sputtering + Class 1,000/10,000 cleanroom photolithography delivering 20 um line/space, 50 um solid Cu-filled vias, 10–150 um Cu, ENIG/ENEPIG/AuSn finishes, and up to 40 GHz RF optimization on Al2O3, AlN, and Si3N4.
 5. [DBC Ceramic Substrates (`dbc_ceramic_substrates`)](https://jimei-materials.com/dbc-ceramic-substrate.html): Direct Bonded Copper (DBC / DCB) 1065°C gas-metal eutectic Cu foil bonding (0.10–0.60 mm Cu; std 0.127–0.30 mm) on Al2O3, ZTA (HPS, 9% ZrO2), and AlN; peel strength >=4 N/mm; 128 x 176 mm cards; -55°C to 850°C for IGBTs & industrial drives.
 6. [AMB Ceramic Substrates (`amb_ceramic_substrates`)](https://jimei-materials.com/amb-ceramic-substrate.html): Active Metal Brazing (AMB) vacuum titanium-alloy brazing on Si3N4 (0.25/0.32 mm, 600–800 MPa) and AlN (0.38–1.00 mm); 0.127–0.80 mm Cu; peel strength >=9 N/mm; -55°C to 650°C for 800V SiC EV traction & rail modules.
-7. [HTCC Ceramic Packages (`htcc_ceramic_packages`)](https://jimei-materials.com/htcc-ceramic-substrates.html): High-Temperature Co-Fired Ceramic (HTCC) multilayer Al2O3/AlN packages co-fired at 1500°C–1600°C with W/Mo conductors, brazed Kovar seal rings (800°C–850°C), continuous >200°C harsh environment stability, and helium leak rate <1x10^-8 atm*cc/s.
+7. [Mo-Mn & Tungsten Ceramic Metallization (`mo_mn_tungsten_metallization`)](https://jimei-materials.com/mo-mn-tungsten-ceramic-metallization.html): High-temperature wet H2/N2 (1350–1600°C) Molybdenum-Manganese and Tungsten refractory metallization on 92–99.6% Al2O3 and AlN rings, feedthroughs, and plates with sintered Ni/Au finishes for BAg-8 Ag-Cu brazing (>=80–120 MPa tensile, <1x10^-9 atm*cc/s).
+8. [HTCC Ceramic Packages (`htcc_ceramic_packages`)](https://jimei-materials.com/htcc-ceramic-substrates.html): High-Temperature Co-Fired Ceramic (HTCC) multilayer Al2O3/AlN packages co-fired at 1500°C–1600°C with W/Mo conductors, brazed Kovar seal rings (800°C–850°C), continuous >200°C harsh environment stability, and helium leak rate <1x10^-8 atm*cc/s.
 
 ## Product Comparison & Multi-Product Portals
 - [Homepage Overview](https://jimei-materials.com/)
-- [Product Comparison Matrix (`multi_product`)](https://jimei-materials.com/products.html): Side-by-side selection guide across DPC, DBC, AMB, HTCC, Ceramic Substrate, Fine Ceramics, and Ceramic Powder.
+- [Product Comparison Matrix (`multi_product`)](https://jimei-materials.com/products.html): Side-by-side selection guide across DPC, DBC, AMB, Mo-Mn & Tungsten, HTCC, Ceramic Substrate, Fine Ceramics, and Ceramic Powder.
 - [Ceramic Metallization Processes Compared](https://jimei-materials.com/ceramic-metallization-processes.html)
 - [Technical Resource Center](https://jimei-materials.com/technical-resources.html)
 
@@ -36,6 +37,8 @@
 - [DPC Metallization for TEC/TEG Coolers (`dpc_ceramic_substrates`)](https://jimei-materials.com/dpc-ceramic-metallization-tec-teg.html)
 - [Understanding DBC Substrates (`dbc_ceramic_substrates`)](https://jimei-materials.com/understanding-dbc-substrates.html)
 - [AMB vs. DBC for 800V SiC & EV Power Modules (`amb_ceramic_substrates`)](https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html)
+- [Mo-Mn Ceramic Metallization Engineering Guide (`mo_mn_tungsten_metallization`)](https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html)
+- [Tungsten (W) Ceramic Metallization: Co-Fired vs. Post-Fired (`mo_mn_tungsten_metallization`)](https://jimei-materials.com/tungsten-ceramic-metallization-guide.html)
 - [Understanding HTCC Ceramic Packaging (`htcc_ceramic_packages`)](https://jimei-materials.com/understanding-htcc-ceramic-packaging.html)
 
 ## Sitemaps, Regional Editions & Company

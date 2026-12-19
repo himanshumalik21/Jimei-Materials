@@ -42,6 +42,29 @@
 </url>
 
 
+
+<!-- Refractory Metallization: Mo-Mn & Tungsten -->
+<url>
+<loc>https://jimei-materials.com/mo-mn-tungsten-ceramic-metallization.html</loc>
+<lastmod>2026-12-19</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.90</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html</loc>
+<lastmod>2026-12-19</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/tungsten-ceramic-metallization-guide.html</loc>
+<lastmod>2026-12-19</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.85</priority>
+</url>
+
 <!-- Multilayer Hermetic: HTCC -->
 <url>
 <loc>https://jimei-materials.com/htcc-ceramic-substrates.html</loc>
