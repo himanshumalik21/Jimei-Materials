@@ -50,25 +50,39 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/article.min.css">
     <link rel="stylesheet" href="css/industrial-theme.css">
 
     <style>
         :root { --primary: #28495a; --secondary: #1a6b8a; --light: #f8f9fa; }
         img { max-width: 100%; height: auto; }
-        .page-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); padding: 110px 0 60px; color: white; position: relative; }
-        .page-header h1 { font-size: clamp(1.75rem, 3.8vw, 2.65rem); font-weight: 800; margin-bottom: 1rem; }
+        .page-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); padding: 56px 0 48px; color: white; position: relative; overflow: hidden; }
+        .page-header::before { content: ''; position: absolute; inset: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0,0V100H1000V0C800,50 600,75 400,50S200,25 0,0Z" fill="rgba(255,255,255,0.05)"/></svg>'); background-size: cover; pointer-events: none; }
+        .page-header .container { position: relative; z-index: 1; }
+        .page-header h1 { font-size: clamp(1.75rem, 3.6vw, 2.65rem); font-weight: 800; margin-bottom: 1rem; line-height: 1.2; color: #ffffff; }
         .breadcrumb { background: transparent; padding: 0; margin-bottom: 1rem; }
-        .breadcrumb-item a { color: rgba(255,255,255,0.9); text-decoration: none; }
+        .breadcrumb-item a { color: rgba(255,255,255,0.88); text-decoration: none; }
+        .breadcrumb-item a:hover { color: #ffffff; text-decoration: underline; }
         .breadcrumb-item.active { color: #ffffff; font-weight: 500; }
-        .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.5); }
+        .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.55); }
+        .article-meta { background: rgba(15, 37, 55, 0.35); border-left: 4px solid #38bdf8; border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; }
+        .article-navigation { border-top: 1px solid #dee2e6; border-bottom: 1px solid #dee2e6; padding: 1.25rem 0; background: #ffffff; }
         .article-content { line-height: 1.75; font-size: 1.07rem; color: #334155; }
-        .article-content h2 { color: var(--primary); margin-top: 2.5rem; margin-bottom: 1.15rem; font-weight: 700; font-size: 1.65rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.45rem; }
+        .article-content p { margin-bottom: 1.2rem; }
+        .article-content ul, .article-content ol { padding-left: 1.5rem; margin-bottom: 1.4rem; }
+        .article-content li { margin-bottom: 0.65rem; }
+        .article-content sub, .article-content sup { font-size: 72%; line-height: 0; position: relative; vertical-align: baseline; }
+        .article-content sup { top: -0.45em; }
+        .article-content sub { bottom: -0.22em; }
+        .article-content h2 { color: var(--primary); margin-top: 2.5rem; margin-bottom: 1.15rem; font-weight: 700; font-size: 1.6rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.45rem; }
         .article-content h3 { color: var(--secondary); margin-top: 1.75rem; margin-bottom: 0.85rem; font-weight: 600; font-size: 1.25rem; }
-        .feature-highlight { background: linear-gradient(135deg, rgba(40,73,90,0.05) 0%, rgba(26,107,138,0.05) 100%); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 1.5rem; margin: 1.75rem 0; }
+        .feature-highlight { background: linear-gradient(135deg, rgba(40,73,90,0.05) 0%, rgba(26,107,138,0.05) 100%); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 1.5rem; margin: 0 0 2rem; }
         .infographic-wrapper { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(0,0,0,0.04); text-align: center; }
         .infographic-caption { font-size: 0.9rem; color: #64748b; margin-top: 0.85rem; text-align: left; }
         .process-flow-step { background: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid var(--secondary); border-radius: 8px; padding: 1.15rem 1.35rem; margin-bottom: 1rem; }
-        .step-num-badge { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; background: var(--secondary); color: #fff; border-radius: 50%; font-weight: 700; font-size: 0.85rem; margin-right: 0.65rem; }
+        .process-flow-step p { margin-bottom: 0; }
+        .step-num-badge { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: var(--secondary); color: #fff; border-radius: 50%; font-weight: 700; font-size: 0.85rem; margin-right: 0.65rem; }
+        .comparison-table th { background-color: var(--primary); color: #ffffff; font-weight: 600; }
     </style>
 
     <!-- Structured Data JSON-LD -->
@@ -174,11 +188,11 @@
                         <li class="breadcrumb-item active" aria-current="page">Mo-Mn Metallization Guide</li>
                     </ol>
                 </nav>
-                <h1>Mo-Mn Ceramic Metallization Engineering Guide: Reaction Chemistry, Wet H₂ Sintering &amp; Brazing</h1>
-                <div class="mt-3 text-white">
-                    <div class="row align-items-center">
+                <h1>Mo-Mn Ceramic Metallization Engineering Guide: Reaction Chemistry, Wet H<sub>2</sub> Sintering &amp; Brazing</h1>
+                <div class="article-meta mt-4 text-white">
+                    <div class="row align-items-center g-2">
                         <div class="col-md-8">
-                            <p class="lead mb-2">How controlled moist-hydrogen sintering turns molybdenum-manganese paste and alumina grain boundaries into an 80–120+ MPa vacuum-tight ceramic-to-metal interface.</p>
+                            <p class="mb-0">How controlled moist-hydrogen sintering turns molybdenum-manganese paste and alumina grain boundaries into a &ge;80–120 MPa vacuum-tight ceramic-to-metal interface.</p>
                         </div>
                         <div class="col-md-4 text-md-end small text-white-50">
                             <span>Published: <time datetime="2026-12-19">December 19, 2026</time></span><br>
@@ -189,15 +203,31 @@
             </div>
         </header>
 
+        <section class="article-navigation">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-4 text-start">
+                        <a href="ceramic-metallization-processes.html" class="btn btn-outline-primary btn-sm">Previous</a>
+                    </div>
+                    <div class="col-4 text-center">
+                        <a href="technical-resources.html" class="btn btn-outline-secondary btn-sm">All Resources</a>
+                    </div>
+                    <div class="col-4 text-end">
+                        <a href="tungsten-ceramic-metallization-guide.html" class="btn btn-outline-primary btn-sm">Next</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <div class="container py-5">
             <div class="row justify-content-center">
                 <div class="col-lg-10">
                     <article class="article-content">
 
                         <div class="feature-highlight">
-                            <h2 class="h5 fw-bold mb-2 text-primary"><i class="fas fa-flask me-2"></i> Engineering Summary</h2>
+                            <h2 class="h5 fw-bold mb-2 text-primary border-0 mt-0 pt-0"><i class="fas fa-flask me-2"></i> Engineering Summary</h2>
                             <p class="mb-0">
-                                Molybdenum-Manganese (Mo-Mn) metallization remains the industrial benchmark for joining precision structural alumina (92%–96% Al₂O₃) to Kovar, copper, and stainless steel hardware. Unlike planar foil-bonding processes (<a href="./dbc-ceramic-substrate.html" class="fw-semibold">DBC</a> and <a href="./amb-ceramic-substrate.html" class="fw-semibold">AMB</a>), Mo-Mn operates on three-dimensional collars, bores, and end faces, creating a sintered refractory skeleton interlocked with aluminosilicate glass that survives 780°C–950°C brazing and holds helium leak tightness below <strong>1 &times; 10⁻⁹ atm&middot;cc/s</strong>.
+                                Molybdenum-Manganese (Mo-Mn) metallization remains the industrial benchmark for joining precision structural alumina (92%–96% Al<sub>2</sub>O<sub>3</sub>) to Kovar, copper, and stainless steel hardware. Unlike planar foil-bonding processes (<a href="./dbc-ceramic-substrate.html" class="fw-semibold">DBC</a> and <a href="./amb-ceramic-substrate.html" class="fw-semibold">AMB</a>), Mo-Mn operates on three-dimensional collars, bores, and end faces, creating a sintered refractory skeleton interlocked with aluminosilicate glass that survives 780°C–950°C brazing and holds helium leak tightness below <strong>1 &times; 10<sup>-9</sup> atm&middot;cc/s</strong>.
                             </p>
                         </div>
 
@@ -206,13 +236,13 @@
                             High-voltage DC contactors, X-ray tube envelopes, microwave magnetron windows, and ultra-high vacuum (UHV) electrical feedthroughs require metal flanges bonded directly onto thick cylindrical or stepped alumina insulators. Direct soldering onto ceramic fails due to non-wetting and weak mechanical strength, while polymer adhesives outgas in vacuum and degrade above 200°C.
                         </p>
                         <p>
-                            The Mo-Mn process solves this by metallizing only the intended sealing surfaces after the ceramic body has already been sintered and precision diamond-ground to final tolerance. Because firing temperatures (1350°C–1500°C) remain safely below alumina's sintering/softening threshold (~1600°C+), existing concentricity, flatness, and bore dimensions stay intact while building a refractory anchor layer ready for silver-copper eutectic brazing.
+                            The Mo-Mn process solves this by metallizing only the intended sealing surfaces after the ceramic body has already been sintered and precision diamond-ground to final tolerance. Because firing temperatures (1350°C–1500°C) remain safely below alumina's sintering/softening threshold (~1600°C), existing concentricity, flatness, and bore dimensions stay intact while building a refractory anchor layer ready for silver-copper eutectic brazing.
                         </p>
 
                         <div class="infographic-wrapper my-4">
-                            <img src="img/Article3/momn-brazing-cross-section.webp" class="img-fluid rounded" alt="Cross-section stack-up of Mo-Mn ceramic metallization layer, nickel barrier, BAg-8 braze, and Kovar flange" width="900" height="486" fetchpriority="high" decoding="async">
+                            <img src="img/Article3/momn-brazing-cross-section.webp" class="img-fluid rounded" alt="Cross-section stack-up of Mo-Mn ceramic metallization layer, nickel barrier, BAg-8 braze, and Kovar flange" width="1040" height="560" fetchpriority="high" decoding="async">
                             <div class="infographic-caption">
-                                Figure 1: Cross-sectional metallurgical stack-up from sintered 92%–96% Al₂O₃ grain boundaries through the MnO-silicate reaction zone, sintered Mo network, diffused nickel barrier, BAg-8 braze fillet, and Kovar/OFHC copper flange.
+                                Figure 1: Cross-sectional metallurgical stack-up from sintered 92%–96% Al<sub>2</sub>O<sub>3</sub> grain boundaries through the MnO-silicate reaction zone, sintered Mo network, diffused nickel barrier, BAg-8 braze fillet, and Kovar/OFHC copper flange.
                             </div>
                         </div>
 
@@ -221,46 +251,46 @@
                             Successful Mo-Mn adhesion hinges on two tightly coupled chemical events during furnace firing: selective oxidation of manganese in a moist reducing atmosphere and controlled liquid-phase glass wetting.
                         </p>
                         <ul>
-                            <li><strong>Paste Formulation (~80Mo : 20Mn):</strong> Submicron molybdenum particles (typically 1.5–3.0 &mu;m) provide the high-melting-point refractory conductive frame, while 15%–25% metallic manganese (or MnO₂) acts as the reactive ceramic coupling agent. For low-glass ceramics (&gt;97% Al₂O₃), controlled glass frit (SiO₂-CaO-MgO-Al₂O₃) or TiO₂ additives are blended directly into the paste.</li>
-                            <li><strong>Dew-Point Window (+20°C to +35°C):</strong> Firing takes place in wet N₂/H₂ (forming gas bubbled through temperature-controlled water). Under this controlled partial oxygen pressure, thermodynamic equilibrium keeps molybdenum purely metallic while selectively oxidizing manganese into reactive <strong>MnO</strong>.</li>
-                            <li><strong>Liquid Phase Interlocking:</strong> Between 1350°C and 1480°C, MnO reacts with silica, calcia, and alumina already present in the ceramic's intergranular glassy phase to form a low-viscosity manganese aluminosilicate melt and crystalline <strong>MnO&middot;Al₂O₃</strong> spinel. Capillary forces pull this molten glass upward into the pores of the sintering molybdenum skeleton, locking the metal chemically and mechanically into the ceramic grain structure upon cooling.</li>
+                            <li><strong>Paste Formulation (~80Mo : 20Mn):</strong> Submicron molybdenum particles (typically 1.5–3.0 &mu;m) provide the high-melting-point refractory conductive frame, while 15%–25% metallic manganese (or MnO<sub>2</sub>) acts as the reactive ceramic coupling agent. For low-glass ceramics (&gt;97% Al<sub>2</sub>O<sub>3</sub>), controlled glass frit (SiO<sub>2</sub>-CaO-MgO-Al<sub>2</sub>O<sub>3</sub>) or TiO<sub>2</sub> additives are blended directly into the paste.</li>
+                            <li><strong>Dew-Point Window (+20°C to +35°C):</strong> Firing takes place in wet N<sub>2</sub>/H<sub>2</sub> (forming gas bubbled through temperature-controlled water). Under this controlled partial oxygen pressure, thermodynamic equilibrium keeps molybdenum purely metallic while selectively oxidizing manganese into reactive <strong>MnO</strong>.</li>
+                            <li><strong>Liquid Phase Interlocking:</strong> Between 1350°C and 1480°C, MnO reacts with silica, calcia, and alumina already present in the ceramic's intergranular glassy phase to form a low-viscosity manganese aluminosilicate melt and crystalline <strong>MnO&middot;Al<sub>2</sub>O<sub>3</sub></strong> spinel. Capillary forces pull this molten glass upward into the pores of the sintering molybdenum skeleton, locking the metal chemically and mechanically into the ceramic grain structure upon cooling.</li>
                         </ul>
 
-                        <h2>3. Ceramic Purity Rules: Why 92%–96% Al₂O₃ Differs from 99.6% Al₂O₃</h2>
+                        <h2>3. Ceramic Purity Rules: Why 92%–96% Al<sub>2</sub>O<sub>3</sub> Differs from 99.6% Al<sub>2</sub>O<sub>3</sub></h2>
                         <p>
-                            Engineers specifying Mo-Mn frequently overlook the role of ceramic grain-boundary glass content. Standard <strong>92% and 95%–96% Al₂O₃</strong> formulations contain 4%–8% intentionally engineered CaO-MgO-SiO₂ glassy phases. During wet-H₂ firing, this secondary phase migrates smoothly into the metallization voids, consistently delivering <strong>80–120+ MPa ASTM F19 tensile pull strength</strong> with cohesive fracture inside the alumina body rather than interfacial peeling.
+                            Engineers specifying Mo-Mn frequently overlook the role of ceramic grain-boundary glass content. Standard <strong>92% and 95%–96% Al<sub>2</sub>O<sub>3</sub></strong> formulations contain 4%–8% intentionally engineered CaO-MgO-SiO<sub>2</sub> glassy phases. During wet-H<sub>2</sub> firing, this secondary phase migrates smoothly into the metallization voids, consistently delivering <strong>&ge;80–120 MPa ASTM F19 tensile pull strength</strong> with cohesive fracture inside the alumina body rather than interfacial peeling.
                         </p>
                         <p>
-                            By contrast, ultra-pure <strong>99.5%–99.6% Al₂O₃</strong> and flux-free <strong>Aluminum Nitride (AlN)</strong> lack sufficient native silicate glass. Applying unmodified 80Mo:20Mn ink to 99.6% alumina results in incomplete glass infiltration and weak peel adhesion. For 99%+ alumina or AlN components requiring hard brazing, engineers must specify either glass-modified Mo-Mn inks or switch to <a href="./tungsten-ceramic-metallization-guide.html" class="fw-semibold text-primary">Refractory Tungsten (W) Metallization</a> or vacuum <a href="./amb-ceramic-substrate.html" class="fw-semibold text-primary">Active Metal Brazing (AMB)</a>.
+                            By contrast, ultra-pure <strong>99.5%–99.6% Al<sub>2</sub>O<sub>3</sub></strong> and flux-free <strong>Aluminum Nitride (AlN)</strong> lack sufficient native silicate glass. Applying unmodified 80Mo:20Mn ink to 99.6% alumina results in incomplete glass infiltration and weak peel adhesion. For 99%+ alumina or AlN components requiring hard brazing, engineers must specify either glass-modified Mo-Mn inks or switch to <a href="./tungsten-ceramic-metallization.html" class="fw-semibold text-primary">Refractory Tungsten (W) Metallization</a> or vacuum <a href="./amb-ceramic-substrate.html" class="fw-semibold text-primary">Active Metal Brazing (AMB)</a>.
                         </p>
 
                         <h2>4. Process Sequence &amp; Why Nickel Barrier Sintering Is Mandatory</h2>
                         <div class="process-flow-step">
-                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">1</span> Ultrasonic Clean &amp; Burnout</h3>
-                            <p class="mb-0 small text-secondary">Machined Al₂O₃ rings and plates undergo alkaline/ultrasonic degreasing and thermal pre-bake (~900°C air) to eliminate machining oils or handling residues from porous grain pockets.</p>
+                            <h3 class="h6 fw-bold mb-1 mt-0 text-primary"><span class="step-num-badge">1</span> Ultrasonic Clean &amp; Burnout</h3>
+                            <p class="mb-0 small text-secondary">Machined Al<sub>2</sub>O<sub>3</sub> rings and plates undergo alkaline/ultrasonic degreasing and thermal pre-bake (~900°C air) to eliminate machining oils or handling residues from porous grain pockets.</p>
                         </div>
                         <div class="process-flow-step">
-                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">2</span> Precision Screen Printing / Roller Coating</h3>
+                            <h3 class="h6 fw-bold mb-1 mt-0 text-primary"><span class="step-num-badge">2</span> Precision Screen Printing / Roller Coating</h3>
                             <p class="mb-0 small text-secondary">Planar pads and rings are screen-printed (15–25 &mu;m wet deposit for 10–20 &mu;m fired thickness), while cylindrical OD/ID bores receive automated rotary blade or roller transfer coating with clean un-metallized creepage margins.</p>
                         </div>
                         <div class="process-flow-step">
-                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">3</span> Wet-H₂ / N₂ Pusher Furnace Sintering (1350°C–1500°C)</h3>
+                            <h3 class="h6 fw-bold mb-1 mt-0 text-primary"><span class="step-num-badge">3</span> Wet-H<sub>2</sub> / N<sub>2</sub> Pusher Furnace Sintering (1350°C–1500°C)</h3>
                             <p class="mb-0 small text-secondary">Binder burnout occurs cleanly below 600°C, followed by soaking at peak temperature under tightly monitored dew point to drive Mo necking and Mn-silicate glass infiltration without blistering.</p>
                         </div>
                         <div class="process-flow-step">
-                            <h3 class="h6 fw-bold mb-1 text-primary"><span class="step-num-badge">4</span> Electrolytic Nickel Plating (2–5 &mu;m) &amp; 850°C H₂ Diffusion Sinter</h3>
-                            <p class="mb-0 small text-secondary">Molten silver-copper braze cannot wet bare molybdenum surfaces. Plating 2–5 &mu;m of high-purity nickel (or double Ni-plate + sinter cycles) followed by an ~850°C H₂ sinter eliminates hydrogen embrittlement, diffuses Ni slightly into the Mo skeleton, and presents a continuous solderable/brazable face that prevents molten Ag-Cu from eroding into the glass interface.</p>
+                            <h3 class="h6 fw-bold mb-1 mt-0 text-primary"><span class="step-num-badge">4</span> Electrolytic Nickel Plating (2–5 &mu;m) &amp; 850°C H<sub>2</sub> Diffusion Sinter</h3>
+                            <p class="mb-0 small text-secondary">Molten silver-copper braze cannot wet bare molybdenum surfaces. Plating 2–5 &mu;m of high-purity nickel (or double Ni-plate + sinter cycles) followed by an ~850°C H<sub>2</sub> sinter eliminates hydrogen embrittlement, diffuses Ni slightly into the Mo skeleton, and presents a continuous solderable/brazable face that prevents molten Ag-Cu from eroding into the glass interface.</p>
                         </div>
 
                         <h2>5. Braze Alloy &amp; Counter-Metal Pairing Rules</h2>
                         <div class="table-responsive my-4">
-                            <table class="table table-bordered align-middle small">
-                                <thead class="table-light">
+                            <table class="table table-bordered align-middle small comparison-table">
+                                <thead>
                                     <tr>
                                         <th>Metal Counterpart</th>
                                         <th>CTE (ppm/K)</th>
                                         <th>Recommended Braze</th>
-                                        <th>Design Consideration vs. Al₂O₃ (~7.2 ppm/K)</th>
+                                        <th>Design Consideration vs. Al<sub>2</sub>O<sub>3</sub> (~7.2 ppm/K)</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -297,16 +327,20 @@
                             <li><strong>Maintain Creepage &amp; Edge Pullback:</strong> Keep &ge;0.30–0.50 mm pullback from unchamfered sharp ceramic corners to prevent meniscus paste overflow and flashover arcs during HV hi-pot testing.</li>
                             <li><strong>Avoid Over-Thick Firing (&gt;25 &mu;m):</strong> Excessive paste thickness causes incomplete glass infiltration up to the top skin, resulting in superficial Ni delamination under tensile pull testing.</li>
                             <li><strong>Avoid Bare Stainless-to-Alumina Butt Seals:</strong> For rigid CF flanges above 15 mm diameter, interpose a thin Kovar expansion sleeve (~0.4–0.6 mm wall) rather than brazing rigid stainless steel straight to ceramic.</li>
-                            <li><strong>Specify Acceptance Tests Explicitly:</strong> Call out target plating thickness (e.g., 3–5 &mu;m Ni), helium fine leak limit (&lt;1&times;10⁻⁹ atm&middot;cc/s), and ASTM F19 witness tensile coupon qualification on production lots.</li>
+                            <li><strong>Specify Acceptance Tests Explicitly:</strong> Call out target plating thickness (e.g., 3–5 &mu;m Ni), helium fine leak limit (&lt;1 &times; 10<sup>-9</sup> atm&middot;cc/s), and ASTM F19 witness tensile coupon qualification on production lots.</li>
                         </ul>
 
                         <div class="card border-primary bg-light mt-5">
-                            <div class="card-body p-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
-                                <div>
-                                    <h3 class="h5 fw-bold text-primary mb-1">Need Custom Mo-Mn Metallized Ceramics or Brazed Assemblies?</h3>
-                                    <p class="small text-secondary mb-0">Explore full specifications, alumina grades, and RFQ support on our dedicated Mo-Mn Ceramic Metallization page.</p>
+                            <div class="card-body p-4">
+                                <div class="row align-items-center g-3">
+                                    <div class="col-lg-8">
+                                        <h3 class="h5 fw-bold text-primary mb-1 mt-0">Need Custom Mo-Mn Metallized Ceramics or Brazed Assemblies?</h3>
+                                        <p class="small text-secondary mb-0">Explore full specifications, alumina grades, and RFQ support on our dedicated Mo-Mn Ceramic Metallization page.</p>
+                                    </div>
+                                    <div class="col-lg-4 text-lg-end">
+                                        <a href="./mo-mn-ceramic-metallization.html" class="btn btn-jm-primary text-nowrap">View Mo-Mn Specs &rarr;</a>
+                                    </div>
                                 </div>
-                                <a href="./mo-mn-ceramic-metallization.html" class="btn btn-jm-primary">View Mo-Mn Specs &rarr;</a>
                             </div>
                         </div>
 
