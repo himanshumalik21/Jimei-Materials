@@ -249,9 +249,20 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
 .jm-topbar {
   background: var(--jm-navy-dark);
   color: var(--jm-slate-300);
-  font-size: 0.8rem;
+  font-size: 0.74rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   padding: 0.35rem 0;
+}
+
+.jm-topbar .container {
+  gap: 0.75rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 1359px) {
+  .jm-topbar .container > div:first-child > span:nth-child(2) {
+    display: none;
+  }
 }
 
 .jm-topbar a {

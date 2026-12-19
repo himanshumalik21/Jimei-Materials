@@ -260,7 +260,7 @@ document.addEventListener("DOMContentLoaded", function () {
       showAlert(
         alertContainer,
         "danger",
-        "<strong>Network Communication Notice:</strong> Unable to connect to the form processor. Your specifications have been preserved. Please copy and email your request directly to <strong>sales@jimei-materials.com</strong> or call <strong>+86-147-4537-3293</strong>."
+        "<strong>Network Communication Notice:</strong> Unable to connect to the form processor. Your specifications have been preserved. Please copy and email your request directly to <strong>sales@jimei-materials.com</strong> or call <strong>+86 188 1887 1070</strong> or <strong>+86 190 9830 9814</strong>."
       );
     } finally {
       submitBtn.disabled = false;
