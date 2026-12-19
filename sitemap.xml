@@ -45,8 +45,15 @@
 
 <!-- Refractory Metallization: Mo-Mn & Tungsten -->
 <url>
-<loc>https://jimei-materials.com/mo-mn-tungsten-ceramic-metallization.html</loc>
-<lastmod>2026-12-19</lastmod>
+<loc>https://jimei-materials.com/mo-mn-ceramic-metallization.html</loc>
+<lastmod>2026-12-20</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.90</priority>
+</url>
+
+<url>
+<loc>https://jimei-materials.com/tungsten-ceramic-metallization.html</loc>
+<lastmod>2026-12-20</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>

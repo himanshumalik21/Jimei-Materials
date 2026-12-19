@@ -43,12 +43,15 @@
     "amb-ceramic-substrate": { product_line: "amb_ceramic_substrates", content_type: "product_hub" },
     "amb-vs-dbc-sic-power-substrates": { product_line: "amb_ceramic_substrates", content_type: "comparison" },
 
-    // 7. Mo-Mn & Tungsten Ceramic Metallization
-    "mo-mn-tungsten-ceramic-metallization": { product_line: "mo_mn_tungsten_metallization", content_type: "product_hub" },
-    "mo-mn-ceramic-metallization-guide": { product_line: "mo_mn_tungsten_metallization", content_type: "blog_guide" },
-    "tungsten-ceramic-metallization-guide": { product_line: "mo_mn_tungsten_metallization", content_type: "blog_guide" },
+    // 7. Mo-Mn Ceramic Metallization
+    "mo-mn-ceramic-metallization": { product_line: "mo_mn_metallization", content_type: "product_hub" },
+    "mo-mn-ceramic-metallization-guide": { product_line: "mo_mn_metallization", content_type: "blog_guide" },
 
-    // 8. HTCC Ceramic Packages
+    // 8. Tungsten Ceramic Metallization
+    "tungsten-ceramic-metallization": { product_line: "tungsten_metallization", content_type: "product_hub" },
+    "tungsten-ceramic-metallization-guide": { product_line: "tungsten_metallization", content_type: "blog_guide" },
+
+    // 9. HTCC Ceramic Packages
     "htcc-ceramic-substrates": { product_line: "htcc_ceramic_packages", content_type: "product_hub" },
     "understanding-htcc-ceramic-packaging": { product_line: "htcc_ceramic_packages", content_type: "blog_guide" },
 
@@ -84,9 +87,10 @@
     "understanding-dbc-substrates": "dbc_ceramic_substrates",
     "amb-ceramic-substrate": "amb_ceramic_substrates",
     "amb-vs-dbc-sic-power-substrates": "amb_ceramic_substrates",
-    "mo-mn-tungsten-ceramic-metallization": "mo_mn_tungsten_metallization",
-    "mo-mn-ceramic-metallization-guide": "mo_mn_tungsten_metallization",
-    "tungsten-ceramic-metallization-guide": "mo_mn_tungsten_metallization",
+    "mo-mn-ceramic-metallization": "mo_mn_metallization",
+    "mo-mn-ceramic-metallization-guide": "mo_mn_metallization",
+    "tungsten-ceramic-metallization": "tungsten_metallization",
+    "tungsten-ceramic-metallization-guide": "tungsten_metallization",
     "htcc-ceramic-substrates": "htcc_ceramic_packages",
     "understanding-htcc-ceramic-packaging": "htcc_ceramic_packages"
   };
@@ -115,7 +119,8 @@
     if (slug.indexOf("dpc") !== -1) return "dpc_ceramic_substrates";
     if (slug.indexOf("dbc") !== -1 || slug.indexOf("dcb") !== -1) return "dbc_ceramic_substrates";
     if (slug.indexOf("amb") !== -1) return "amb_ceramic_substrates";
-    if (slug.indexOf("mo-mn") !== -1 || slug.indexOf("tungsten") !== -1) return "mo_mn_tungsten_metallization";
+    if (slug.indexOf("mo-mn") !== -1 || slug.indexOf("molybdenum") !== -1) return "mo_mn_metallization";
+    if (slug.indexOf("tungsten") !== -1) return "tungsten_metallization";
     if (slug.indexOf("htcc") !== -1) return "htcc_ceramic_packages";
     return "multi_product";
   }
@@ -129,7 +134,8 @@
     if (val.indexOf("dpc") !== -1 || val.indexOf("direct plated") !== -1) return "dpc_ceramic_substrates";
     if (val.indexOf("dbc") !== -1 || val.indexOf("direct bonded") !== -1 || val.indexOf("dcb") !== -1) return "dbc_ceramic_substrates";
     if (val.indexOf("amb") !== -1 || val.indexOf("active metal") !== -1) return "amb_ceramic_substrates";
-    if (val.indexOf("mo-mn") !== -1 || val.indexOf("molybdenum") !== -1 || val.indexOf("tungsten") !== -1) return "mo_mn_tungsten_metallization";
+    if (val.indexOf("mo-mn") !== -1 || val.indexOf("molybdenum") !== -1) return "mo_mn_metallization";
+    if (val.indexOf("tungsten") !== -1) return "tungsten_metallization";
     if (val.indexOf("htcc") !== -1) return "htcc_ceramic_packages";
     return fallback || "multi_product";
   }
