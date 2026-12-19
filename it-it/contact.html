@@ -324,7 +324,7 @@
 
                             <div id="rfqAlertContainer"></div>
 
-                            <form id="rfqForm" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" novalidate>
+                            <form id="rfqForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
                                 <!-- Web3Forms Config -->
                                 <input type="hidden" name="access_key" value="37a186c8-4229-4101-ae8e-a480e50b9942">
                                 <input type="hidden" name="subject" value="New Engineering RFQ / Inquiry — Jimei Materials">
@@ -439,15 +439,15 @@
                                     <div class="col-12">
                                         <label class="jm-form-label">Technical Requirements <span class="req">*</span></label>
                                         <textarea name="technical_specs" class="form-control jm-form-control" rows="3" placeholder="Specify line/space (e.g. 20µm), via requirements (PTH / solid filled), operating frequency, thermal targets, surface finish (ENIG/ENEPIG), or tolerances..." required></textarea>
-                                        <div class="invalid-feedback">Please describe your technical requirements or enter 'See attached drawing'.</div>
+                                        <div class="invalid-feedback">Please describe your technical requirements or reference your emailed drawing.</div>
                                     </div>
 
-                                    <!-- 10. Upload Drawing (Gerber, DXF, STEP, PDF) -->
+                                    <!-- 10. Engineering Drawings via Direct Email -->
                                     <div class="col-12">
-                                        <label class="jm-form-label">Upload Drawing (Gerber / DXF / STEP / PDF)</label>
-                                        <input type="file" name="attachment" class="form-control jm-form-control" multiple accept=".zip,.rar,.7z,.pdf,.step,.stp,.dxf,.gerber,.gbr">
-                                        <div class="jm-form-hint">
-                                            <i class="fas fa-paperclip me-1 text-primary"></i> Accepted: <code>.zip, .rar, .7z, .pdf, .step, .dxf, .gerber</code> (Max 10MB). For larger packages or signed NDAs, email directly to <a href="mailto:sales@jimei-materials.com" class="fw-bold">sales@jimei-materials.com</a>.
+                                        <div class="jm-drawing-box">
+                                            <i class="fas fa-envelope-open-text text-primary fa-2x mb-2"></i>
+                                            <div class="fw-bold small">Sending CAD Drawings (Gerber / DXF / STEP / PDF)?</div>
+                                            <p class="text-muted small mb-0">Engineering files and drawings are sent directly via email to <a href="mailto:sales@jimei-materials.com" class="fw-bold text-primary">sales@jimei-materials.com</a>.</p>
                                         </div>
                                     </div>
 
