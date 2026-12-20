@@ -19,20 +19,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const referrer = document.referrer || "direct";
   const pagePath = window.location.pathname || "/";
 
-  // 2. Outbound Contact Engagement Tracking (Reduces False 100% Bounce Rates)
-  document.querySelectorAll('a[href^="mailto:"], a[href^="tel:"]').forEach(link => {
-    link.addEventListener("click", function () {
-      if (typeof gtag === "function") {
-        gtag("event", "contact_click", {
-          event_category: "engagement",
-          event_label: this.getAttribute("href"),
-          source_page: pagePath
-        });
-      }
-    });
-  });
-
-  // 3. Form Setup & Handling
+  // Form Setup & Handling
   const rfqForm = document.getElementById("rfqForm") || document.getElementById("form");
   if (!rfqForm) return;
 
@@ -65,8 +52,22 @@ document.addEventListener("DOMContentLoaded", function () {
   const alertContainer = document.getElementById("rfqAlertContainer") || createAlertContainer(rfqForm);
   const pageLoadTime = Date.now();
 
+  function trackRfq(eventName, parameters = {}) {
+    const payload = Object.assign({ lead_method: "rfq_form", source_page: pagePath }, parameters);
+    if (window.JimeiAnalytics && typeof window.JimeiAnalytics.emitEvent === "function") {
+      window.JimeiAnalytics.emitEvent(eventName, payload);
+    } else if (typeof gtag === "function" && !window["ga-disable-G-MF30RCX51H"]) {
+      gtag("event", eventName, payload);
+    }
+  }
+
+  rfqForm.addEventListener("input", function () {
+    trackRfq("rfq_start");
+  }, { once: true });
+
   rfqForm.addEventListener("submit", async function (e) {
     e.preventDefault();
+    if (submitBtn.disabled) return;
     hideAlert(alertContainer);
 
     // Validate required fields
@@ -168,6 +169,7 @@ document.addEventListener("DOMContentLoaded", function () {
     appendHiddenField(rfqForm, "source_page", pagePath);
     appendHiddenField(rfqForm, "utm_source", utmSource);
     appendHiddenField(rfqForm, "utm_medium", utmMedium);
+    appendHiddenField(rfqForm, "utm_campaign", utmCampaign);
     appendHiddenField(rfqForm, "referrer", referrer);
 
     // Disable button & trigger Loading State
@@ -195,7 +197,7 @@ document.addEventListener("DOMContentLoaded", function () {
         rfqForm.reset();
         rfqForm.classList.remove("was-validated");
 
-        // Fire Standardized Equal-Weightage Conversion Events (organic_conversion + generate_lead)
+        // Record a lead only after Web3Forms accepts the submission.
         const baseCtx = (window.JimeiTaxonomy && typeof window.JimeiTaxonomy.getContext === "function")
           ? window.JimeiTaxonomy.getContext()
           : {
@@ -207,12 +209,12 @@ document.addEventListener("DOMContentLoaded", function () {
               page_locale: document.documentElement.getAttribute("lang") || "en-US",
               traffic_intent: "direct"
             };
-        const leadProductLine = (window.JimeiTaxonomy && typeof window.JimeiTaxonomy.mapSelectToProductLine === "function")
+        const selectedTechnology = rfqForm.querySelector('select[name="technology"]');
+        const leadProductLine = (selectedTechnology && window.JimeiTaxonomy)
           ? window.JimeiTaxonomy.mapSelectToProductLine(tech, baseCtx.product_line)
           : baseCtx.product_line;
         const conversionPayload = {
           product_line: leadProductLine !== "corporate" && leadProductLine !== "multi_product" ? leadProductLine : baseCtx.product_line,
-          landing_product_line: baseCtx.product_line,
           lead_product_line: leadProductLine,
           product_id: baseCtx.product_id,
           page_slug: baseCtx.page_slug,
@@ -221,29 +223,15 @@ document.addEventListener("DOMContentLoaded", function () {
           page_locale: baseCtx.page_locale,
           traffic_intent: baseCtx.traffic_intent,
           conversion_type: "rfq_submit",
-          ceramic_material: material,
-          project_stage: stage,
-          is_organic_search: baseCtx.traffic_intent === "organic_search",
-          is_ai_search: baseCtx.traffic_intent === "ai_search_referral",
-          value: 1,
-          currency: "USD",
-          technology: tech,
-          source_page: pagePath
+          ceramic_material: rfqForm.querySelector('select[name="ceramic_material"]') ? material : undefined,
+          project_stage: rfqForm.querySelector('select[name="target_stage"]') ? stage : undefined,
+          application_category: rfqForm.querySelector('select[name="application"]') ? app : undefined,
+          quantity_band: rfqForm.querySelector('select[name="quantity"], select[name="quantity_phase"]') ? quantity : undefined
         };
 
-        if (window.JimeiAnalytics && typeof window.JimeiAnalytics.emitEvent === "function") {
-          window.JimeiAnalytics.emitEvent("organic_conversion", conversionPayload);
-        } else if (typeof gtag === "function") {
-          gtag("event", "organic_conversion", conversionPayload);
-        }
-
-        if (typeof gtag === "function") {
-          gtag("event", "generate_lead", Object.assign({
-            event_category: "RFQ",
-            event_label: subjectPrefix
-          }, conversionPayload));
-        }
+        trackRfq("generate_lead", conversionPayload);
       } else {
+        trackRfq("rfq_submit_error", { error_type: "provider_rejected" });
         const msg = result.message || "Failed to transmit inquiry.";
         if (msg.toLowerCase().includes("access key") || msg.toLowerCase().includes("invalid")) {
           showAlert(
@@ -256,6 +244,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
       }
     } catch (err) {
+      trackRfq("rfq_submit_error", { error_type: "request_failed" });
       console.error("Submission error:", err);
       showAlert(
         alertContainer,

@@ -6,6 +6,30 @@
 (function (window, document) {
   "use strict";
 
+  var staffPreferenceKey = "jm_staff_analytics";
+  var staffHash = window.location.hash;
+  var staffMode = staffHash === "#jm-analytics-off";
+  try {
+    if (staffMode) {
+      window.localStorage.setItem(staffPreferenceKey, "off");
+    } else if (staffHash === "#jm-analytics-on") {
+      window.localStorage.removeItem(staffPreferenceKey);
+    } else {
+      staffMode = window.localStorage.getItem(staffPreferenceKey) === "off";
+    }
+  } catch (e) {
+    // The current page can still honor the link if browser storage is unavailable.
+  }
+  if (staffMode) window["ga-disable-G-MF30RCX51H"] = true;
+  if (staffHash === "#jm-analytics-off" || staffHash === "#jm-analytics-on") {
+    window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+  }
+  window.addEventListener("hashchange", function () {
+    if (window.location.hash === "#jm-analytics-off" || window.location.hash === "#jm-analytics-on") {
+      window.location.reload();
+    }
+  });
+
   var EEA_UK_CH_REGIONS = [
     "AT", "BE", "BG", "CH", "CY", "CZ", "DE", "DK", "EE", "ES",
     "FI", "FR", "GB", "GR", "HR", "HU", "IE", "IS", "IT", "LI",
@@ -129,7 +153,6 @@
     var val = String(techValue || "").toLowerCase();
     if (!val) return fallback || "multi_product";
     if (val.indexOf("powder") !== -1) return "ceramic_powder";
-    if (val.indexOf("ceramic substrate") !== -1 || val.indexOf("bare") !== -1) return "ceramic_substrate";
     if (val.indexOf("fine ceramic") !== -1 || val.indexOf("precision ceramic") !== -1 || val.indexOf("heater") !== -1) return "fine_ceramics";
     if (val.indexOf("dpc") !== -1 || val.indexOf("direct plated") !== -1) return "dpc_ceramic_substrates";
     if (val.indexOf("dbc") !== -1 || val.indexOf("direct bonded") !== -1 || val.indexOf("dcb") !== -1) return "dbc_ceramic_substrates";
@@ -137,6 +160,7 @@
     if (val.indexOf("mo-mn") !== -1 || val.indexOf("molybdenum") !== -1) return "mo_mn_metallization";
     if (val.indexOf("tungsten") !== -1) return "tungsten_metallization";
     if (val.indexOf("htcc") !== -1) return "htcc_ceramic_packages";
+    if (val.indexOf("ceramic substrate") !== -1 || val.indexOf("bare") !== -1) return "ceramic_substrate";
     return fallback || "multi_product";
   }
 
@@ -207,9 +231,6 @@
   }
 
   function detectPageLocale(marketRegion) {
-    var params = new URLSearchParams(window.location.search);
-    var override = params.get("jm_locale");
-    if (override) return override;
 
     var subdir = extractUrlLocalePrefix(window.location.pathname);
     if (subdir && SUBDIR_TO_MARKET[subdir]) {
