@@ -8,7 +8,8 @@
  *   3. deep_read              (>=75% scroll depth AND >=30s active reading)
  *   4. spec_or_asset_download (PDF, CAD, STEP, DXF, DOCX, XLSX, ZIP, CSV)
  *   5. product_cta_click      (RFQ / quote, contact sales, demo, sample, mailto, tel, product cards)
- *   6. organic_conversion     (fired from js/rfq-handler.js on verified lead submission)
+ *   6. email_click            (opens the visitor's email client)
+ *   7. generate_lead          (fired from js/rfq-handler.js after the RFQ is accepted)
  */
 (function (window, document) {
   "use strict";
@@ -57,6 +58,7 @@
 
   function emitStandardEvent(eventName, extraParams) {
     var payload = withBaseTaxonomy(extraParams);
+    if (window["ga-disable-G-MF30RCX51H"]) return payload;
     window.dataLayer = window.dataLayer || [];
     // Push clean GTM-compatible mirror object for Tag Assistant & GTM variable debugging
     window.dataLayer.push(Object.assign({ event: "jm_" + eventName, ga4_event_name: eventName }, payload));
@@ -287,7 +289,7 @@
         emitStandardEvent("spec_or_asset_download", {
           asset_name: assetName,
           asset_format: assetFormat,
-          asset_url: href,
+          asset_url: cleanUrl,
           target_product_line: inferTargetProductLine(link, ctx.product_line)
         });
         return;
@@ -302,27 +304,39 @@
         link.classList.contains("ga-resource-cta") ||
         link.classList.contains("ga-product-card")
       );
-      var isMailOrTel = href.indexOf("mailto:") === 0 || href.indexOf("tel:") === 0;
+      var isEmail = /^mailto:/i.test(href);
+      var isPhone = /^tel:/i.test(href);
+      var isMailOrTel = isEmail || isPhone;
       var textLower = (link.textContent || "").toLowerCase();
       var isCommercialAction = isQuoteOrContact || isMailOrTel || /\b(quote|rfq|sample|demo|contact|inquiry|order|buy|specs|manufacturer)\b/.test(textLower);
 
       if (isCommercialAction && link.tagName === "A") {
         var loc = link.closest("nav") ? "navbar" : (link.closest("footer") ? "footer" : (link.closest(".jm-hero") ? "hero" : "page_body"));
         var ctaType = "product_explore";
-        if (href.indexOf("mailto:") === 0) ctaType = "email_click";
-        else if (href.indexOf("tel:") === 0) ctaType = "phone_click";
+        if (isEmail) ctaType = "email_click";
+        else if (isPhone) ctaType = "phone_click";
         else if (textLower.indexOf("sample") !== -1) ctaType = "sample_request";
         else if (textLower.indexOf("demo") !== -1) ctaType = "demo_request";
         else if (href.indexOf("contact.html") !== -1 || href === "#rfq" || textLower.indexOf("quote") !== -1 || textLower.indexOf("rfq") !== -1) ctaType = "quote_request";
         else if (textLower.indexOf("contact") !== -1 || textLower.indexOf("sales") !== -1) ctaType = "contact_sales";
 
-        var ctaLabel = (link.getAttribute("data-product") || link.getAttribute("data-label") || link.textContent || "").trim().slice(0, 80);
+        var ctaLabel = isMailOrTel
+          ? ctaType
+          : (link.getAttribute("data-product") || link.getAttribute("data-label") || link.textContent || "").trim().slice(0, 80);
+        var targetProductLine = inferTargetProductLine(link, ctx.product_line);
+        if (isEmail) {
+          emitStandardEvent("email_click", {
+            cta_location: loc,
+            target_product_line: targetProductLine,
+            source_page: window.location.pathname || "/"
+          });
+        }
         emitStandardEvent("product_cta_click", {
           cta_type: ctaType,
           cta_label: ctaLabel,
           cta_location: loc,
-          cta_url: href,
-          target_product_line: inferTargetProductLine(link, ctx.product_line)
+          cta_url: isMailOrTel ? undefined : href.split(/[?#]/)[0],
+          target_product_line: targetProductLine
         });
       }
     });
@@ -356,7 +370,7 @@
       return emitStandardEvent("spec_or_asset_download", {
         asset_name: name,
         asset_format: format || "pdf",
-        asset_url: url || "",
+        asset_url: (url || "").split(/[?#]/)[0],
         target_product_line: targetProductLine || getContext().product_line
       });
     },
