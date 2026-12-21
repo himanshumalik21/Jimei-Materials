@@ -12,11 +12,14 @@ Disallow: /includes/
 Disallow: /tmp/
 Disallow: /private/
 Disallow: /config/
+Disallow: /search
 Disallow: /search/
+Disallow: /cdn-cgi/
 Disallow: /ajax/
 Disallow: /portal.html
 Disallow: /data.enc
 Disallow: /*?s=
+Disallow: /*?q=
 Disallow: /*?redirect=
 Disallow: /*?replytocom=
 Disallow: /*?utm_
