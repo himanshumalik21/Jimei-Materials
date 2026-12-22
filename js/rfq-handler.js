@@ -11,6 +11,92 @@ window.JIMEI_CONFIG = window.JIMEI_CONFIG || {
 };
 
 document.addEventListener("DOMContentLoaded", function () {
+  var RFQ_I18N = {
+    en: {
+      required: "Please complete all required fields marked with an asterisk (*).",
+      sending: "Transmitting RFQ to Engineering...",
+      success: "<strong>Inquiry Received Successfully!</strong> Thank you for your inquiry. Our Shenzhen engineering team reviews submitted specifications and drawings and responds promptly. Please email Gerber, DXF, STEP, or PDF drawings (or request a mutual NDA) directly to <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Notice:</strong> Submission service is currently processing in standby mode. Your entered specifications have been preserved. Please email your details directly to <strong>sales@jimei-materials.com</strong> for immediate review.",
+      errorPrefix: "Submission Error:",
+      errorSuffix: "Your entered parameters have been preserved.",
+      network: "<strong>Network Communication Notice:</strong> Unable to connect to the form processor. Your specifications have been preserved. Please copy and email your request directly to <strong>sales@jimei-materials.com</strong> or call <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Product / Drawing Interest: "
+    },
+    de: {
+      required: "Bitte füllen Sie alle mit einem Sternchen (*) markierten Pflichtfelder aus.",
+      sending: "Anfrage wird an das Engineering-Team übermittelt...",
+      success: "<strong>Anfrage erfolgreich übermittelt!</strong> Vielen Dank für Ihre technische Anfrage. Unser Ingenieurteam in Shenzhen prüft Ihre Spezifikationen umgehend. Bitte senden Sie Gerber-, DXF-, STEP- oder PDF-Zeichnungen (oder eine NDA-Anforderung) direkt an <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Hinweis:</strong> Der Formularservice befindet sich vorübergehend im Standby-Modus. Ihre Angaben bleiben erhalten – bitte senden Sie Ihre Anfrage direkt an <strong>sales@jimei-materials.com</strong>.",
+      errorPrefix: "Übermittlungsfehler:",
+      errorSuffix: "Ihre eingegebenen Parameter wurden beibehalten.",
+      network: "<strong>Verbindungshinweis:</strong> Keine Verbindung zum Formularserver. Ihre Eingaben bleiben erhalten. Bitte senden Sie Ihre Anfrage direkt an <strong>sales@jimei-materials.com</strong> oder telefonisch an <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Produkt- / Zeichnungsinteresse: "
+    },
+    fr: {
+      required: "Veuillez remplir tous les champs obligatoires marqués d'un astérisque (*).",
+      sending: "Transmission de la demande d'ingénierie en cours...",
+      success: "<strong>Demande envoyée avec succès !</strong> Merci pour votre demande technique. Notre équipe d'ingénierie à Shenzhen étudie vos spécifications. Veuillez envoyer vos plans Gerber, DXF, STEP ou PDF (ou une demande de NDA) à <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Avis :</strong> Le service de formulaire est momentanément en veille. Vos données sont conservées : veuillez envoyer votre demande à <strong>sales@jimei-materials.com</strong>.",
+      errorPrefix: "Erreur d'envoi :",
+      errorSuffix: "Vos paramètres saisis ont été conservés.",
+      network: "<strong>Avis réseau :</strong> Impossible de joindre le serveur de formulaire. Vos données sont conservées. Veuillez écrire directement à <strong>sales@jimei-materials.com</strong> ou appeler le <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Produit / Plan souhaité : "
+    },
+    es: {
+      required: "Por favor complete todos los campos obligatorios marcados con un asterisco (*).",
+      sending: "Enviando solicitud técnica al equipo de ingeniería...",
+      success: "<strong>¡Solicitud recibida correctamente!</strong> Gracias por su consulta. Nuestro equipo de ingeniería en Shenzhen revisará sus especificaciones. Envíe planos Gerber, DXF, STEP o PDF (o solicitud de NDA) directamente a <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Aviso:</strong> El servicio de envío está en modo de espera. Sus datos se han conservado; envíe su solicitud directamente a <strong>sales@jimei-materials.com</strong>.",
+      errorPrefix: "Error de envío:",
+      errorSuffix: "Sus parámetros introducidos se han conservado.",
+      network: "<strong>Aviso de conexión:</strong> No se pudo conectar con el procesador del formulario. Sus datos se conservan. Envíe su solicitud a <strong>sales@jimei-materials.com</strong> o llame al <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Producto / Plano de interés: "
+    },
+    it: {
+      required: "Si prega di compilare tutti i campi obbligatori contrassegnati con asterisco (*).",
+      sending: "Invio della richiesta tecnica al team di ingegneria...",
+      success: "<strong>Richiesta inviata con successo!</strong> Grazie per averci contattato. Il nostro team tecnico a Shenzhen esaminerà le vostre specifiche. Inviate disegni Gerber, DXF, STEP o PDF (o richieste NDA) a <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Avviso:</strong> Il servizio di invio è temporaneamente in standby. I dati inseriti sono stati conservati: inviate la richiesta a <strong>sales@jimei-materials.com</strong>.",
+      errorPrefix: "Errore di invio:",
+      errorSuffix: "I parametri inseriti sono stati conservati.",
+      network: "<strong>Avviso di rete:</strong> Impossibile contattare il server del modulo. I vostri dati sono stati conservati. Scrivete a <strong>sales@jimei-materials.com</strong> o chiamate <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Prodotto / Disegno richiesto: "
+    },
+    nl: {
+      required: "Vul alle verplichte velden met een asterisk (*) in.",
+      sending: "Offerteaanvraag wordt verzonden naar Engineering...",
+      success: "<strong>Aanvraag succesvol ontvangen!</strong> Hartelijk dank voor uw technische aanvraag. Ons engineeringteam in Shenzhen beoordeelt uw specificaties. Stuur Gerber-, DXF-, STEP- of PDF-tekeningen (of een NDA-verzoek) rechtstreeks naar <strong>sales@jimei-materials.com</strong>.",
+      standby: "<strong>Let op:</strong> De formulierservice staat tijdelijk in stand-by. Uw gegevens zijn bewaard; stuur uw aanvraag rechtstreeks naar <strong>sales@jimei-materials.com</strong>.",
+      errorPrefix: "Verzendfout:",
+      errorSuffix: "Uw ingevulde gegevens zijn bewaard gebleven.",
+      network: "<strong>Netwerkmelding:</strong> Kan geen verbinding maken met de formulierserver. Uw gegevens zijn bewaard. Stuur uw aanvraag naar <strong>sales@jimei-materials.com</strong> of bel <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong>.",
+      productPrefix: "Product / Tekening referentie: "
+    },
+    ja: {
+      required: "必須項目（*印）をすべてご入力ください。",
+      sending: "技術見積依頼（RFQ）を送信しています...",
+      success: "<strong>お問い合わせを受け付けました。</strong> 深圳の技術チームが仕様を確認のうえ回答いたします。Gerber / DXF / STEP / PDF図面やNDAのご希望は <strong>sales@jimei-materials.com</strong> 宛てに直接ご送付ください。",
+      standby: "<strong>お知らせ：</strong> 送信サービスは現在スタンバイ状態です。入力内容は保持されていますので、<strong>sales@jimei-materials.com</strong> まで直接メールでお送りください。",
+      errorPrefix: "送信エラー：",
+      errorSuffix: "入力された技術仕様は保持されています。",
+      network: "<strong>通信エラー：</strong> フォームサーバーに接続できませんでした。入力内容は保持されていますので、<strong>sales@jimei-materials.com</strong> または <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong> まで直接ご連絡ください。",
+      productPrefix: "対象製品・図面参照："
+    },
+    ko: {
+      required: "필수 입력 항목(*)을 모두 작성해 주세요.",
+      sending: "엔지니어링 견적 요청(RFQ)을 전송 중입니다...",
+      success: "<strong>문의가 정상적으로 접수되었습니다.</strong> 선전 엔지니어링 팀이 사양을 검토 후 신속히 회신드립니다. Gerber, DXF, STEP, PDF 도면 및 NDA 요청은 <strong>sales@jimei-materials.com</strong> 으로 직접 발송해 주세요.",
+      standby: "<strong>안내:</strong> 폼 전송 서비스가 일시 대기 상태입니다. 입력하신 사양은 유지되었으며 <strong>sales@jimei-materials.com</strong> 으로 직접 전달하실 수 있습니다.",
+      errorPrefix: "전송 오류:",
+      errorSuffix: "입력하신 사양 정보는 유지되었습니다.",
+      network: "<strong>네트워크 안내:</strong> 폼 서버에 연결할 수 없습니다. 입력 내용은 유지되었으니 <strong>sales@jimei-materials.com</strong> 또는 <strong>+86 188 1887 1070</strong> / <strong>+86 190 9830 9814</strong> 로 직접 연락해 주세요.",
+      productPrefix: "문의 제품 / 도면 항목: "
+    }
+  };
+  var htmlLangRaw = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
+  var langBase = htmlLangRaw.split("-")[0];
+  var L = RFQ_I18N[langBase] || RFQ_I18N.en;
+
   // 1. Automatic UTM & Source Tracking on All Links and Forms
   const urlParams = new URLSearchParams(window.location.search);
   const utmSource = urlParams.get("utm_source") || "";
@@ -44,7 +130,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (productParam) {
     const specsBox = rfqForm.querySelector('textarea[name="technical_specs"]');
     if (specsBox && !specsBox.value) {
-      specsBox.value = `Product Inquiry: ${productParam.replace(/-/g, " ")}\n`;
+      specsBox.value = L.productPrefix + productParam.replace(/-/g, " ") + "\n";
     }
   }
 
@@ -74,7 +160,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!rfqForm.checkValidity()) {
       e.stopPropagation();
       rfqForm.classList.add("was-validated");
-      showAlert(alertContainer, "danger", "Please complete all required fields marked with an asterisk (*).");
+      showAlert(alertContainer, "danger", L.required);
       return;
     }
 
@@ -175,7 +261,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Disable button & trigger Loading State
     const originalBtnText = submitBtn.innerHTML;
     submitBtn.disabled = true;
-    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Transmitting RFQ to Engineering...';
+    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>' + L.sending;
 
     try {
       const formData = new FormData(rfqForm);
@@ -192,7 +278,7 @@ document.addEventListener("DOMContentLoaded", function () {
         showAlert(
           alertContainer,
           "success",
-          "<strong>Inquiry Received Successfully!</strong> Thank you for your inquiry. Our engineering team reviews submitted specifications and drawings and responds as quickly as possible. If you have confidential CAD files or drawings, you may also email them directly to <strong>sales@jimei-materials.com</strong>."
+          L.success
         );
         rfqForm.reset();
         rfqForm.classList.remove("was-validated");
@@ -237,10 +323,10 @@ document.addEventListener("DOMContentLoaded", function () {
           showAlert(
             alertContainer,
             "warning",
-            "<strong>Notice:</strong> Submission service is currently processing in standby mode. Your entered specifications have been preserved. Please email your details directly to <strong>sales@jimei-materials.com</strong> for immediate review."
+            L.standby
           );
         } else {
-          showAlert(alertContainer, "danger", `<strong>Submission Error:</strong> ${msg}. Your entered parameters have been preserved.`);
+          showAlert(alertContainer, "danger", `<strong>${L.errorPrefix}</strong> ${msg}. ${L.errorSuffix}`);
         }
       }
     } catch (err) {
@@ -249,7 +335,7 @@ document.addEventListener("DOMContentLoaded", function () {
       showAlert(
         alertContainer,
         "danger",
-        "<strong>Network Communication Notice:</strong> Unable to connect to the form processor. Your specifications have been preserved. Please copy and email your request directly to <strong>sales@jimei-materials.com</strong> or call <strong>+86 188 1887 1070</strong> or <strong>+86 190 9830 9814</strong>."
+        L.network
       );
     } finally {
       submitBtn.disabled = false;

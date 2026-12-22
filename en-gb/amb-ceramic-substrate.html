@@ -236,12 +236,12 @@
                             <li><a class="dropdown-item" href="./bare-ceramic-substrates.html">Ceramic Substrate</a></li>
                             <li><a class="dropdown-item" href="./precision-ceramic-products.html">Fine Ceramics</a></li>
                             <li><hr class="dropdown-divider"></li>
-                            <li class="dropdown-header small text-uppercase text-muted">Metallization of Ceramic Substrate</li>
+                            <li class="dropdown-header small text-uppercase text-muted">Metallisation of Ceramic Substrate</li>
                             <li><a class="dropdown-item" href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
                             <li><a class="dropdown-item" href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
                             <li><a class="dropdown-item" href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
-                            <li><a class="dropdown-item" href="./mo-mn-ceramic-metallization.html">Mo-Mn Ceramic Metallization</a></li>
-                            <li><a class="dropdown-item" href="./tungsten-ceramic-metallization.html">Tungsten Ceramic Metallization</a></li>
+                            <li><a class="dropdown-item" href="./mo-mn-ceramic-metallization.html">Mo-Mn Ceramic Metallisation</a></li>
+                            <li><a class="dropdown-item" href="./tungsten-ceramic-metallization.html">Tungsten Ceramic Metallisation</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
                             <li><a class="dropdown-item" href="./products.html">Product Comparison</a></li>
@@ -324,7 +324,7 @@
                         <span class="badge jm-badge-cyan mb-2">Process Science</span>
                         <h2 class="h2 fw-bold mb-3">Vacuum Active Metal Brazing Mechanism</h2>
                         <p class="text-secondary">
-                            While Direct Bonded Copper (DBC) relies on a Cu-O eutectic reaction that best suits oxide ceramics or pre-oxidized surfaces, <strong>Active Metal Brazing (AMB)</strong> screen-prints an active element brazing paste (containing <strong>Ti / Zr</strong> reactive constituents) between bulk copper foil and non-oxide ceramics—specifically <strong>Aluminum Nitride (AlN)</strong> and <strong>Silicon Nitride (Si₃N₄)</strong>—before vacuum brazing at high temperature.
+                            While Direct Bonded Copper (DBC) relies on a Cu-O eutectic reaction that best suits oxide ceramics or pre-oxidized surfaces, <strong>Active Metal Brazing (AMB)</strong> screen-prints an active element brazing paste (containing <strong>Ti / Zr</strong> reactive constituents) between bulk copper foil and non-oxide ceramics—specifically <strong>Aluminium Nitride (AlN)</strong> and <strong>Silicon Nitride (Si₃N₄)</strong>—before vacuum brazing at high temperature.
                         </p>
                         <p class="text-secondary">
                             During vacuum brazing, active elements chemically react with the ceramic surface to form a continuous reaction layer (e.g., TiN / TiSiₓ) that permanently wets the ceramic and joins it to oxygen-free copper (57 &times; 10⁶ S/m conductivity). This produces peel strength exceeding <strong>&ge;9 N/mm (&ge;90 N/cm)</strong>, surface roughness controlled to <strong>Ra &le; 0.8 &mu;m / Rz &le; 4 &mu;m</strong>, and symmetric warpage held within <strong>&le; 3&permil;</strong>.
@@ -409,8 +409,9 @@
                                         <li><strong>0.38 mm AlN:</strong> 0.127, 0.20, 0.25 mm Cu</li>
                                         <li><strong>0.50 mm AlN:</strong> 0.127, 0.20, 0.25, 0.30 mm Cu</li>
                                         <li><strong>0.635 mm AlN:</strong> 0.127, 0.20, 0.25, 0.30 mm Cu</li>
-                                        <li><strong>1.00 mm AlN:</strong> 0.127–0.30 mm std (up to 0.40 mm Cu)</li>
+                                        <li><strong>1.00 mm AlN:</strong> 0.127–0.30 mm std (up to 0.40 mm Cu DFM)</li>
                                     </ul>
+                                    <span class="d-block mt-2 text-muted fst-italic">AlN-AMB max Cu is 0.40 mm; patterned line/space limits scale with copper thickness and are verified during DFM review.</span>
                                 </div>
                             </div>
                             <div class="col-md-4">
@@ -420,7 +421,7 @@
                                         <li><strong>0.25 mm Si₃N₄:</strong> 0.20, 0.30, 0.40 mm Cu</li>
                                         <li><strong>0.32 mm Si₃N₄:</strong> 0.20, 0.30, 0.40, 0.50, 0.80 mm Cu</li>
                                     </ul>
-                                    <span class="d-block mt-2 text-muted fst-italic">0.50–0.80 mm Cu on 0.32 mm Si₃N₄ supports extreme-ampacity EV traction &amp; DC charging modules.</span>
+                                    <span class="d-block mt-2 text-muted fst-italic">0.50–0.80 mm Cu applies to 0.32 mm Si₃N₄ AMB stackups; final trace geometry &amp; creepage tolerances are subject to DFM review. See our <a href="../amb-vs-dbc-sic-power-substrates.html" class="fw-semibold">AMB vs. DBC Selection Guide</a>.</span>
                                 </div>
                             </div>
                             <div class="col-md-4">
@@ -568,7 +569,7 @@
                 <div class="text-center max-w-700 mx-auto mb-4">
                     <span class="badge jm-badge-cyan mb-2">Ceramic Base Materials</span>
                     <h2 class="h2 fw-bold">Si₃N₄ &amp; AlN Platforms for Active Metal Brazing</h2>
-                    <p class="text-muted">Precision-ground Silicon Nitride and Aluminum Nitride ceramic cores prior to active metal brazing and circuit etching.</p>
+                    <p class="text-muted">Precision-ground Silicon Nitride and Aluminium Nitride ceramic cores prior to active metal brazing and circuit etching.</p>
                 </div>
                 <div class="row g-4 justify-content-center">
                     <div class="col-md-4">
@@ -763,7 +764,7 @@
                                         <label class="jm-form-label">Ceramic Base Material</label>
                                         <select name="ceramic_material" class="form-select jm-form-select">
                                             <option value="Si3N4 (Silicon Nitride AMB)" selected>Si₃N₄ (Silicon Nitride)</option>
-                                            <option value="AlN (Aluminum Nitride AMB)">AlN (Aluminum Nitride)</option>
+                                            <option value="AlN (Aluminum Nitride AMB)">AlN (Aluminium Nitride)</option>
                                             <option value="Not Sure / Engineering Review">Not Sure / Recommend</option>
                                         </select>
                                     </div>
@@ -869,8 +870,8 @@
                         <li><a href="./dpc-ceramic-substrate.html">DPC Ceramic Substrates</a></li>
                         <li><a href="./dbc-ceramic-substrate.html">DBC Ceramic Substrates</a></li>
                         <li><a href="./amb-ceramic-substrate.html">AMB Ceramic Substrates</a></li>
-                        <li><a href="./mo-mn-ceramic-metallization.html">Mo-Mn Ceramic Metallization</a></li>
-                        <li><a href="./tungsten-ceramic-metallization.html">Tungsten Ceramic Metallization</a></li>
+                        <li><a href="./mo-mn-ceramic-metallization.html">Mo-Mn Ceramic Metallisation</a></li>
+                        <li><a href="./tungsten-ceramic-metallization.html">Tungsten Ceramic Metallisation</a></li>
                         <li><a href="./htcc-ceramic-substrates.html">HTCC Ceramic Packages</a></li>
                     </ul>
                 </div>
@@ -912,7 +913,8 @@
                     </div>
                 </div>
             </div>
-<div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+<div class="jm-locale-bar border-top border-secondary border-opacity-25 pt-3 mt-4 mb-2 small d-flex flex-wrap align-items-center gap-2"><span class="text-white fw-semibold me-1"><i class="fas fa-globe me-1"></i>Editions:</span> <a href="../amb-ceramic-substrate.html" hreflang="en" class="text-slate-300 text-decoration-none">Global (EN)</a> <span class="text-secondary">|</span> <a href="../en-us/amb-ceramic-substrate.html" hreflang="en-US" class="text-slate-300 text-decoration-none">USA</a> <span class="text-secondary">|</span> <a href="../en-ca/amb-ceramic-substrate.html" hreflang="en-CA" class="text-slate-300 text-decoration-none">Canada (EN)</a> <span class="text-secondary">|</span> <a href="../fr-ca/amb-ceramic-substrate.html" hreflang="fr-CA" class="text-slate-300 text-decoration-none">Canada (FR)</a> <span class="text-secondary">|</span> <a href="../en-gb/amb-ceramic-substrate.html" hreflang="en-GB" class="fw-bold text-info text-decoration-underline">UK</a> <span class="text-secondary">|</span> <a href="../de-de/amb-ceramic-substrate.html" hreflang="de-DE" class="text-slate-300 text-decoration-none">DE</a> <span class="text-secondary">|</span> <a href="../fr-fr/amb-ceramic-substrate.html" hreflang="fr-FR" class="text-slate-300 text-decoration-none">FR</a> <span class="text-secondary">|</span> <a href="../es-es/amb-ceramic-substrate.html" hreflang="es-ES" class="text-slate-300 text-decoration-none">ES</a> <span class="text-secondary">|</span> <a href="../it-it/amb-ceramic-substrate.html" hreflang="it-IT" class="text-slate-300 text-decoration-none">IT</a> <span class="text-secondary">|</span> <a href="../nl-nl/amb-ceramic-substrate.html" hreflang="nl-NL" class="text-slate-300 text-decoration-none">NL</a> <span class="text-secondary">|</span> <a href="../ja-jp/amb-ceramic-substrate.html" hreflang="ja-JP" class="text-slate-300 text-decoration-none">JP</a> <span class="text-secondary">|</span> <a href="../ko-kr/amb-ceramic-substrate.html" hreflang="ko-KR" class="text-slate-300 text-decoration-none">KR</a></div>
+            <div class="jm-footer-bottom d-flex flex-wrap justify-content-between align-items-center">
                 <div>&copy; 2026 Shenzhen Jimei Technology Co., Ltd. All Rights Reserved.</div>
                 <div class="d-flex gap-3">
                     <a href="../privacy-policy.html">Privacy Policy</a>
