@@ -4,7 +4,7 @@
 <!-- Homepage -->
 <url>
 <loc>https://jimei-materials.com/</loc>
-<lastmod>2026-12-14</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.00</priority>
 </url>
@@ -12,7 +12,7 @@
 <!-- Products Hub & Comparison -->
 <url>
 <loc>https://jimei-materials.com/products.html</loc>
-<lastmod>2026-12-14</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.95</priority>
 </url>
@@ -20,7 +20,7 @@
 <!-- Direct Plated Copper: DPC -->
 <url>
 <loc>https://jimei-materials.com/dpc-ceramic-substrate.html</loc>
-<lastmod>2026-12-14</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.95</priority>
 </url>
@@ -28,7 +28,7 @@
 <!-- Power Electronics: DBC -->
 <url>
 <loc>https://jimei-materials.com/dbc-ceramic-substrate.html</loc>
-<lastmod>2026-12-14</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>
@@ -36,7 +36,7 @@
 <!-- High-Reliability Brazed Power: AMB -->
 <url>
 <loc>https://jimei-materials.com/amb-ceramic-substrate.html</loc>
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>
@@ -46,28 +46,28 @@
 <!-- Refractory Metallization: Mo-Mn & Tungsten -->
 <url>
 <loc>https://jimei-materials.com/mo-mn-ceramic-metallization.html</loc>
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/tungsten-ceramic-metallization.html</loc>
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/mo-mn-ceramic-metallization-guide.html</loc>
-<lastmod>2026-12-19</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/tungsten-ceramic-metallization-guide.html</loc>
-<lastmod>2026-12-19</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
@@ -75,7 +75,7 @@
 <!-- Multilayer Hermetic: HTCC -->
 <url>
 <loc>https://jimei-materials.com/htcc-ceramic-substrates.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.90</priority>
 </url>
@@ -83,7 +83,7 @@
 <!-- Ceramic Powder -->
 <url>
 <loc>https://jimei-materials.com/ceramic-powder.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.95</priority>
 </url>
@@ -91,28 +91,28 @@
 <!-- Precision Ceramic Products & Guides -->
 <url>
 <loc>https://jimei-materials.com/precision-ceramic-products.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.95</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/aln-heating-plates-semiconductor-pvd-cvd-etch.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/aln-vs-alumina-vs-zirconia-precision-ceramics-guide.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/precision-ceramic-forming-machining-metrology-guide.html</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
@@ -120,7 +120,7 @@
 <!-- Bare Ceramics -->
 <url>
 <loc>https://jimei-materials.com/bare-ceramic-substrates.html</loc>
-<lastmod>2026-12-07</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.95</priority>
 </url>
@@ -128,35 +128,35 @@
 <!-- Informational / Educational Content -->
 <url>
 <loc>https://jimei-materials.com/understanding-dbc-substrates.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/dpc-technology-explained.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/ceramic-metallization-processes.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/bare-ceramic-substrates-explained.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/understanding-htcc-ceramic-packaging.html</loc>
-<lastmod>2026-09-28</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.80</priority>
 </url>
@@ -164,28 +164,28 @@
 <!-- Technical Applications -->
 <url>
 <loc>https://jimei-materials.com/amb-vs-dbc-sic-power-substrates.html</loc>
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/precision-structural-ceramics-aln-cim-cip.html</loc>
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/dpc-encapsulation-dam.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.75</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/dpc-ceramic-metallization-tec-teg.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.75</priority>
 </url>
@@ -193,21 +193,21 @@
 <!-- Supporting Pages -->
 <url>
 <loc>https://jimei-materials.com/technical-resources.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.70</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/about.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.70</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/contact.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.85</priority>
 </url>
@@ -215,21 +215,21 @@
 <!-- Legal & Utility Pages -->
 <url>
 <loc>https://jimei-materials.com/privacy-policy.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>yearly</changefreq>
 <priority>0.30</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/terms-of-service.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>yearly</changefreq>
 <priority>0.30</priority>
 </url>
 
 <url>
 <loc>https://jimei-materials.com/sitemap.html</loc>
-<lastmod>2026-09-24</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.40</priority>
 </url>

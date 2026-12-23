@@ -30,6 +30,88 @@
     }
   });
 
+  // Explicit ?lang= query routing (historical ?lang=ko / ?lang=de etc.) without automatic IP/GeoIP redirects
+  var LANG_QUERY_PREFIX_MAP = {
+    "en": "",
+    "en-us": "/en-us",
+    "en_us": "/en-us",
+    "en-ca": "/en-ca",
+    "en_ca": "/en-ca",
+    "fr-ca": "/fr-ca",
+    "fr_ca": "/fr-ca",
+    "en-gb": "/en-gb",
+    "en_gb": "/en-gb",
+    "en-uk": "/en-gb",
+    "de": "/de-de",
+    "de-de": "/de-de",
+    "de_de": "/de-de",
+    "fr": "/fr-fr",
+    "fr-fr": "/fr-fr",
+    "fr_fr": "/fr-fr",
+    "es": "/es-es",
+    "es-es": "/es-es",
+    "es_es": "/es-es",
+    "it": "/it-it",
+    "it-it": "/it-it",
+    "it_it": "/it-it",
+    "nl": "/nl-nl",
+    "nl-nl": "/nl-nl",
+    "nl_nl": "/nl-nl",
+    "ja": "/ja-jp",
+    "jp": "/ja-jp",
+    "ja-jp": "/ja-jp",
+    "ja_jp": "/ja-jp",
+    "ko": "/ko-kr",
+    "kr": "/ko-kr",
+    "ko-kr": "/ko-kr",
+    "ko_kr": "/ko-kr"
+  };
+
+  var LOCALE_SUPPORTED_SLUGS = {
+    "index": true,
+    "products": true,
+    "ceramic-powder": true,
+    "bare-ceramic-substrates": true,
+    "precision-ceramic-products": true,
+    "dpc-ceramic-substrate": true,
+    "dbc-ceramic-substrate": true,
+    "amb-ceramic-substrate": true,
+    "mo-mn-ceramic-metallization": true,
+    "tungsten-ceramic-metallization": true,
+    "htcc-ceramic-substrates": true,
+    "about": true,
+    "contact": true
+  };
+
+  function resolveExplicitLangRedirect(searchStr, pathnameStr, hashStr) {
+    try {
+      var params = new URLSearchParams(searchStr || "");
+      var rawLang = (params.get("lang") || "").trim().toLowerCase();
+      if (!rawLang || !Object.prototype.hasOwnProperty.call(LANG_QUERY_PREFIX_MAP, rawLang)) {
+        return null;
+      }
+      var targetPrefix = LANG_QUERY_PREFIX_MAP[rawLang];
+      var cleanPath = (pathnameStr || "/").replace(/^(?:\/(en-us|en-ca|fr-ca|en-gb|de-de|fr-fr|es-es|it-it|nl-nl|ja-jp|ko-kr))(?=\/|$)/i, "") || "/";
+      var bareSlug = cleanPath.replace(/^\/+|\/+$/g, "").replace(/\.html$/i, "") || "index";
+      var destFile = LOCALE_SUPPORTED_SLUGS[bareSlug] ? (bareSlug === "index" ? "/" : "/" + bareSlug + ".html") : "/";
+      var destPath = targetPrefix ? (targetPrefix + destFile) : destFile;
+      params.delete("lang");
+      var remainingQs = params.toString();
+      var fullDest = destPath + (remainingQs ? "?" + remainingQs : "") + (hashStr || "");
+      if (fullDest === (pathnameStr || "/") + (searchStr || "") + (hashStr || "")) {
+        return null;
+      }
+      return fullDest;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  var langRedirectTarget = resolveExplicitLangRedirect(window.location.search, window.location.pathname, window.location.hash);
+  if (langRedirectTarget && window.location && typeof window.location.replace === "function") {
+    window.location.replace(langRedirectTarget);
+  }
+
   var EEA_UK_CH_REGIONS = [
     "AT", "BE", "BG", "CH", "CY", "CZ", "DE", "DK", "EE", "ES",
     "FI", "FR", "GB", "GR", "HR", "HU", "IE", "IS", "IT", "LI",
@@ -419,6 +501,7 @@
     normalizeSlug: normalizeSlug,
     inferProductLine: inferProductLine,
     mapSelectToProductLine: mapSelectToProductLine,
+    resolveExplicitLangRedirect: resolveExplicitLangRedirect,
     getContext: resolveContext
   };
 })(window, document);
